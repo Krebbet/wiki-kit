@@ -50,3 +50,4 @@ SWE-Cycle (arXiv 2605.13139) extends the Pro paradigm by adding Env (environment
 - [[airs-bench]] — sister benchmark for autonomous research agents (full scientific pipeline); Pro is the coding-agent peer.
 - [[evaluation/swe-cycle]] — extends Pro with Env+TestGen phases, builds partly on Pro instances, and raises a contamination challenge.
 - [[conflicts/swe-bench-contamination]] — open conflict between Pro's contamination-resistance claim and SWE-Cycle's contamination filtering findings.
+- [[evaluation/spec-test-coverage-gap]] — (2026-11-29) a judge panel flags 35% of public Pro tasks as overspecified (single preprint, not execution-checked on Pro).

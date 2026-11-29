@@ -28,11 +28,17 @@ This conflict is unresolved. Key considerations:
 
 Resolution rule: escalate to curator ruling once Liang et al. 2025 is ingested and its contamination detection methodology can be assessed against Pro's sourcing claims.
 
+## Separate axis: test validity (2026-11-29, supports neither position)
+
+[[evaluation/spec-test-coverage-gap]] flags 35% of public SWE-bench Pro tasks and 23% of Verified as having tests stricter than the task states (Pro false-flag rate unmeasured, execution checks on Verified only). This says nothing about contamination, but it is a second reason to treat absolute scores and rankings as directional. Status unchanged.
+
 ## Source
 
 - `raw/research/weekly-2026-05-18/02-swe-cycle.md`
+- `raw/research/weekly-2026-11-29/05-spec-test-coverage-gap.md`
 
 ## Related
 
 - [[evaluation/swe-cycle]] — source of Position A; SWE-Cycle applies the contamination filter in its dataset construction pipeline.
 - [[evaluation/swe-bench-pro]] — source of Position B; contamination-resistant sourcing is Pro's primary differentiator claim.
+- [[evaluation/spec-test-coverage-gap]] — test-validity axis.

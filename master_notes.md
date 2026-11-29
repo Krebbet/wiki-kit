@@ -208,3 +208,10 @@ A standalone `audit_links.py` tool in `tools/` would be the right home for this 
 **Observation:** `poetry` was not on PATH in the non-interactive shell (lives in `~/.local/bin`) and the project's venv had never been created (`ModuleNotFoundError: httpx`), so all capture tools failed until `poetry install` ran.
 **Implication:** weekly-brief step 4 should first run `export PATH=$HOME/.local/bin:$PATH; poetry run python -c "import httpx"` and `poetry install` on failure.
 **Status:** open
+
+### 2026-11-29 — weekly-brief snippets call bare `poetry`, which is not on PATH in non-interactive shells
+
+**Scope:** kit
+**Observation:** Recurrence of the 2026-11-22 PATH problem: `poetry: command not found` on the first capture call; `~/.local/bin` had to be exported by hand.
+**Implication:** Add `export PATH="$HOME/.local/bin:$PATH"` to weekly-brief step 0 (and the cron line).
+**Status:** open

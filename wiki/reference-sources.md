@@ -70,6 +70,7 @@ These are high-signal writeups from the labs shipping frontier agent products. W
 | Anthropic Alignment Blog | https://alignment.anthropic.com | Anthropic Fellows/alignment research on agent oversight, monitor evasion, multi-agent behaviour (e.g. welfare-regard, captured 2026-11-08). Index page is directly fetchable. | 2026-11-08 | probation |
 | NeurIPS 2026 virtual site | https://neurips.cc/virtual/2026 | Accepted-paper abstracts (agent memory, evaluation) fetchable by `capture_url`; source of Forge Decision Context. New watch 2026-11-15. | 2026-11-15 | probation |
 | releases.sh coding-agents digest | https://releases.sh/collections/coding-agents | Weekly AI-generated digests of coding-agent changelogs (Cursor, Cognition); secondary, good for spotting vendor changelog URLs. New watch 2026-11-15. | 2026-11-15 | probation |
+| claude.dev blog | https://claude.dev/blog/ | Claude Code engineering posts (code review, verification). New watch 2026-11-29. | 2026-11-29 | probation |
 
 ## GitHub awesome-lists
 
@@ -156,6 +157,7 @@ Added 2026-09-13. General-purpose AI/ML news sites that publish original technic
 |---|---|---|---|---|
 | MarkTechPost | https://www.marktechpost.com | Technical writeups on model/agent releases with architecture-level detail (KV-cache mechanisms, training recipes, benchmark tables); sole source for 2 of 5 captures in the 2026-09-13 sweep (Cognition SWE-2, DeepSeek-V4.1-Flash). New watch, probation pending a second high-signal week. | 2026-09-13 | probation |
 | Emergent.sh news | https://emergent.sh/news | Quick write-ups of fresh arXiv agent/memory papers (sole source for MEMOIR capture, 2026-11-22); secondary, numbers unverified. New watch 2026-11-22. | 2026-11-22 | probation |
+| Hugging Face daily papers | https://huggingface.co/api/daily_papers | Dated paper feed with upvotes and code links (`?date=`). New watch 2026-11-29. | 2026-11-29 | probation |
 
 ## Standards & spec repositories
 

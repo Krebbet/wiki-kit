@@ -66,3 +66,4 @@ The change, not the author, sets the tier (classifier); a second classifier can 
 - [[deployments/devin-security-swarm]]
 - [[case-studies/anthropic-claude-code-postmortem]]
 - [[case-studies/willison-vibe-agentic-convergence]]
+- [[deployments/claude-ship]] — (2026-11-29) productized version, including policy-gated agent approval.

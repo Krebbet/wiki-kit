@@ -166,6 +166,8 @@ No such comparison exists in the captured sources. Until one does, the wiki keep
 
 [[memory/memoir]] (secondary-source, unverified) reports merging memories only after a judge confirms evidence preservation — a hybrid between extraction and verbatim storage. Baseline is bare cosine, not raw RAG, so it does not resolve the conflict.
 
+**2026-11-29 update:** the primary paper (arXiv 2611.07631) is now captured. It compares against Mem0, Mem0g and Zep (baseline numbers apparently borrowed from published results), with mixed end-to-end accuracy by backbone, and still has no raw-history or standalone BM25 baseline. The conflict stays OPEN.
+
 ## Related
 
 - [[memory-architectures]] — Positions 1 and 2 live in the *retrieval-augmented memory stores* family; Position 3 challenges the family-defining assumption that an index exists.

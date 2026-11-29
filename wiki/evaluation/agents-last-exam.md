@@ -64,3 +64,4 @@ A key calibration finding: Codex + GPT-5.5 achieves 82% on Terminal-Bench 2 but 
 - [[patterns/effective-harnesses]] — ALE's model-dominance finding supports effective-harnesses' framing that model capability is the primary lever
 - [[deployments/cognition-cloud-agents]] — long-horizon professional tasks are the target regime for cloud agent deployments; ALE is the first evaluation instrument calibrated to that regime
 - [[coding-agents/coding-agent-adoption]] — adoption data shows coding agents pervasive in new projects; ALE provides the performance ceiling for what those agents actually achieve on professional tasks
+- [[evaluation/shellbench]] — (2026-11-29) vendor-run benchmark that also finds model choice outweighs harness choice.

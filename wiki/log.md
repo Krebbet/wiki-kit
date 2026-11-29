@@ -618,3 +618,9 @@ Wiki changes: 3 new pages; 4 extensions; index.md; revisions.md; watchlist.md (1
 Autonomous `/weekly-brief` sweep for week of 2026-11-22. Web-search scan; November coverage thin. 4 captures to `raw/research/weekly-2026-11-22/`: langsmith-rebuilt-around-agent, salesforce-multi-agent-orchestration, memoir-agent-memory (secondary source, unverified), harness-policy-optimization (arXiv 2610.22791, marker). Local poetry env had to be installed first (`poetry install`).
 
 Wiki changes: 4 new pages; 6 see-also extensions; index.md; revisions.md; watchlist.md (10 entries); reference-sources.md (1 probation source); weekly-briefs/2026-11-22.md. Pre-existing uncommitted backlog left untouched. No conflict files opened; MEMOIR noted on the open verbatim-vs-extracted conflict.
+
+## [2026-11-29] weekly-brief ingest | weekly radar sweep (5 captured, 5 ingested, 10 watchlisted)
+
+Autonomous `/weekly-brief` sweep for week of 2026-11-29. Two scan agents (vendor/press; research/practitioner). 5 captures to `raw/research/weekly-2026-11-29/`: claude-ship, shellbench, memoir-paper, compaction-authorization, spec-test-coverage-gap (papers via marker on CPU). Audit clean.
+
+Wiki changes: 4 new pages; memory/memoir rewritten (the 2026-11-22 secondary-source version wrongly stated no Mem0/Zep comparison and no end-to-end accuracy); notes on three open conflicts (all still OPEN); 4 see-also lines; watchlist.md (10 entries); reference-sources.md (2 probation sources). Pre-existing uncommitted backlog left untouched.

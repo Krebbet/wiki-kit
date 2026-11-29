@@ -9,13 +9,37 @@ Surplus candidates from weekly radar sweeps that didn't make the capture cap but
 
 ---
 
+## Week of 2026-11-29
+
+Window 2026-11-22 to 2026-11-29 (older items dated). Captured: Claude Ship, ShellBench, MEMOIR primary paper, Compaction authorization, Spec-Test Coverage Gap. Items below not opened beyond scan-level listing or abstract; numbers unverified.
+
+### Verification / evaluation
+- Anthropic Messages API migration to Rust (Nov 25, anthropic.com/research) — verification as the bottleneck; production shadowing as oracle; audit found weakened assertions in ported tests
+- Transport-Safe Evaluation (arXiv 2611.30742) — one judge error rate reused across agents biases rankings
+- What Does Skill Lift Actually Measure? (arXiv 2611.33943) — negative skill-lift cells largely run noise
+
+### Harness / skills / context
+- Which Failure Does an Intervention Repair? (arXiv 2611.29290) — skill and harness gains depend on configuration
+- Letting Models Manage Their Own Context (arXiv 2611.34147) — model-driven compaction API
+- Skills over MCP, Tasks and Elicitation (Nov 24, claude.com) — MCP servers ship skills (public beta)
+
+### Memory / multi-agent
+- Components of agent memory (Nov 6, anthropic.com/research) — offline consolidation over agent logs
+- Worse Together (Nov 11, alignment.anthropic.com) — one agent per user did worse as a group than a shared agent
+
+### Standards / security
+- Personal Agent Protocol 1.0 (Nov 13, sierra.ai/blog/releasing-poppy) — released; [[patterns/personal-agent-protocol]] is stale
+- Markdown Is Not a Firewall (arXiv 2611.27112) — rules files advise, gates enforce
+
+---
+
 ## Week of 2026-11-22
 
 Window 2026-11-15 to 2026-11-22. Captured: LangSmith Agent Platform, Salesforce Agentforce Multi-Agent Orchestration, MEMOIR (secondary source), Self-HPO. Scan was web-search based; items below not opened unless noted. Search coverage of November was thin (many results undated or older).
 
 ### Memory / learning
 - Preprints.org 202611.0572 (Nov 2026) — separate durable state, retrieval, memory; study of 12 memory systems finds no dominant architecture
-- MEMOIR primary arXiv paper (Nov 5, 2026) — capture to verify the secondary-source numbers on [[memory/memoir]]
+- MEMOIR primary arXiv paper (Nov 5, 2026) — capture to verify the secondary-source numbers on [[memory/memoir]] *(captured 2026-11-29)*
 - MOSS auditable agentic memory (arXiv 2607.04391) — agent-driven retrieval over relational DB; auditability angle
 
 ### Harness self-evolution

@@ -23,3 +23,4 @@ arXiv preprint, vendor-affiliated (NVIDIA), not peer reviewed: collect-but-confi
 - [[patterns/self-gc-context]] — agent-managed context pruning.
 - [[patterns/anthropic-context-engineering]] — compaction as a long-horizon technique.
 - [[patterns/context-engineering]] — broader context-management framing.
+- [[security/compaction-authorization]] — (2026-11-29) compaction summaries as an authorization risk.

@@ -39,7 +39,10 @@ Resolution rule: escalate to curator ruling once the impossibility paper's full 
 
 **2026-10-25 note (reinforcing, not part of the conflict):** [[security/claude-duet-safety-architecture]] adds a sixth data point. Claude Duet (research-preview always-on personal agent) runs an auto-mode-derived classifier *outside* the working model, adds an outbound sensitive-information classifier on drafted messages, keeps credentials out of the model's context (single-use-key form, proxy token injection, one-time scoped cards), and isolates the browser in a separate VM. Like the earlier layers these limit what a successful injection can reach; the post concedes page text still reaches the model, and publishes no efficacy numbers (vendor-claimed, unquantified). The conflict stays OPEN.
 
+**2026-11-29 note (not part of the conflict):** [[security/compaction-authorization]] shows compaction summaries placed in the user-role slot can feed attacker data into request-derived permission policies, and argues no text-only pipeline can fully separate forged from legitimate records. It does **not** test auto mode's classifier or injection probe, so it neither confirms nor refutes 0/720; whether that classifier credits compaction summaries as user intent is an open question. Adds an authorization-input provenance layer. Status remains OPEN.
+
 ## Source
+- `raw/research/weekly-2026-11-29/04-compaction-authorization.md` (2026-11-29 note)
 - `raw/research/weekly-2026-08-09/01-anthropic-auto-mode-default.md`
 - `raw/research/weekly-2026-05-*` (prompt-injection-impossibility capture — abstract only; see [[security/prompt-injection-impossibility]] for capture provenance)
 - `raw/research/weekly-2026-08-23/03-anthropic-securing-ai-native-sdlc.md` (egress-allowlisting reinforcing data point; see [[governance/anthropic-ai-native-sdlc]])
@@ -48,6 +51,7 @@ Resolution rule: escalate to curator ruling once the impossibility paper's full 
 - `raw/research/weekly-2026-10-11/` items 02 (Nvidia), 03 (MXC), 05 (nanoMuse/Sentinel) — 2026-10-11 layered-defense note
 
 ## Related
+- [[security/compaction-authorization]] — source of the 2026-11-29 note.
 - [[governance/claude-code-auto-mode]] — source of Position A.
 - [[security/prompt-injection-impossibility]] — source of Position B; already carries an open, structurally identical conflict flag against [[security/adr-uber-mcp-detection]] for the same action-layer/injection-layer question.
 - [[security/adr-uber-mcp-detection]] — the precedent case for this exact reconciliation question; resolving one likely resolves the other.
