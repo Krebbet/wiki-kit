@@ -120,6 +120,7 @@ Consequently the source splits its own mechanisms across the sector line:
 
 ## Related
 
+- [[civil-service-legislation-and-statutory-durability]] — what statute held and did not hold in New Zealand.
 - [[personnel-economics-of-the-state]] — the base this source explicitly builds on (Finan, Olken & Pande); this page narrows that literature to the tenure/protection slice and adds a formal model plus a reform-evaluation inventory that page does not cover.
 - [[weberian-structure-and-growth]] — the empirical Weberian camp's other two papers; this page performs the entry/progression decomposition they bundle, and Rauch (1995) appears in this source's Table 1.
 - [[organizational-economics-of-the-state]] — the systems-level agenda from the same research programme; independent-agency design there is the same insulation logic applied one level up.

@@ -53,6 +53,7 @@ The honest classification: this source supplies a **structural mechanism for ins
 
 ## Related
 
+- [[court-procedure-and-judicial-timeliness]] — a court fee-check step and a large measured delay.
 - [[rational-actor-accounts-of-bureaucratic-behaviour]] — Downs's C.6 (1964) is an earlier, theory-only statement of this page's central distinction: extensive rules and inertia as a **rational** response to a bureau's decision-making and communication problems, explicitly not a pathology. Wilson's equity-versus-responsiveness tradeoff — general rules known in advance and applied uniformly, against case-by-case exception-making — is the same structural tension in plain language.
 
 - [[risk-aversion-in-large-institutions]] — the umbrella page; red tape sits on the structural side of the batch's two mechanism families, and the umbrella records that the link from rigidity to timidity is unmade.

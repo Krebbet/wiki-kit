@@ -329,3 +329,10 @@ Cloudflare challenge page.
 The arXiv monthly-list route surfaced 2611.02302, already ingested on 2026-11-03; the sweep only noticed after the
 ingest subagent flagged a duplicate. **Implication:** step 1/3 should grep `raw/research/` and `wiki/` for each
 candidate's arXiv id/URL before selection. **Scope:** kit. **Status:** open
+
+## 2026-12-01 — local-path PDF captures lose the public source URL (kit)
+**Observation:** The curl-then-`capture_pdf --src <local path>` fallback writes `url: "file:///tmp/..."` into the capture
+frontmatter, so the public URL survives only if the page writer adds it by hand (done for the IfG paper this run).
+**Implication:** give `capture_pdf` a `--source-url` option that overrides the recorded URL.
+**Scope:** kit
+**Status:** open

@@ -87,6 +87,7 @@ All are flagged by the authors as requiring "much more careful attention than ca
 
 ## Related
 
+- [[tax-authority-and-land-authority-divergence]] — formal taxing right without control of the information it needs.
 - [[meta-oversight-board-case-profile]] — this page's formal/real authority gap (D112) confirmed on a real, named institution for the first time: binding decision authority qualified at four distinct points by the funding body's own continuing judgment.
 
 - [[property-rights-theory-of-the-firm]] — the direct theoretical ancestor: Aghion & Tirole take ownership-confers-formal-control-rights as given and build the real-authority layer on top of it.

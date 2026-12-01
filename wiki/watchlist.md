@@ -1,6 +1,6 @@
 ---
 setup_approved: true
-last_reviewed: 2026-11-24
+last_reviewed: 2026-12-01
 ---
 
 # Watchlist
@@ -427,6 +427,29 @@ Thin week. 1 captured (see `wiki/weekly-briefs/2026-11-03.md`). Search surfaced 
 
 - Lodato, Mavridis & Vaccari, "The unelected hand? Bureaucratic influence and electoral accountability" (JLEO 2026) — bureaucrats under imperfect electoral accountability; test paywall.
 - Whitehall Monitor 2026 (Institute for Government) — annual primary-document view of the UK civil service; check for new data vs the 2025 capture.
+
+## Week of 2026-12-01
+
+5 captured, 5 ingested (see `wiki/weekly-briefs/2026-12-01.md`). NBER, IZA and NAO searches returned nothing dated in window; Niskanen's feed served a Cloudflare challenge.
+
+### Working-paper and preprint feeds
+
+- Perks Under Pressure? Demand Shocks and Firm Provision of Workplace Amenities (Bhuller et al., arXiv 2611.36159) — Norwegian register data; monopsony and amenities.
+- Paying for Progress: Innovation Diffusion Under Regulation (arXiv 2611.35123) — Medicare payment design and technology adoption.
+- Too Fast to Adjust: AI adoption speed and finite adjustment capacity (Levy Yeyati, arXiv 2611.38254) — retraining capacity as a shared constraint; model.
+- Unpriced Internal Externalities and Structural Inefficiency in Organizations (arXiv 2611.35139) — theory of cross-effects between organisational mechanisms.
+
+### Journals
+
+- Institutional change and persistence: what does the long-run evidence tell us? (JIE, https://www.cambridge.org/core/product/identifier/S1744137426100873) — bears on rival models of change.
+- The political nature of the firm: corporate statecraft in four American cases (JIE, https://www.cambridge.org/core/product/identifier/S1744137426100915) — firms producing institutional order.
+- Ostrom, commitment and unobserved compliance (JIE, https://www.cambridge.org/core/product/identifier/S1744137426100885) — commons monitoring and credible commitment.
+- Confucian culture and firms' professional division of labour: evidence from China (JIE, https://www.cambridge.org/core/product/identifier/S1744137426101015) — China gap; check identification.
+
+### Blogs, essays and commentary
+
+- The Office of Extraordinary Innovation (Statecraft, 12 Nov, https://www.statecraft.pub/p/the-office-of-extraordinary-innovation) — LA Metro practitioner account of reform successes and failures.
+- A New Model for Science Funding (Statecraft, 1 Dec, https://www.statecraft.pub/p/a-new-model-for-science-funding) — NSF X-Labs, a new funding institution described by its officials.
 
 ## Related
 

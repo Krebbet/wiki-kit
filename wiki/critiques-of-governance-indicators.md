@@ -75,6 +75,7 @@ That is what makes it operationalisable on a single institution rather than only
 
 ## Related
 
+- [[governance-indicators-and-their-construction]] — 2026-12-01 section: lab evidence (un-refereed) that what a corruption-perception answer tracks depends on the respondent's position in the exchange.
 - [[measurement-validity-framework]] — the batch's other critique source, **deliberately not merged with this one**; the reasons and the three-item taxonomy overlap are stated above.
 - [[governance-indicators-and-their-construction]] — the instrument this source audits, and the page carrying its 2024 self-reported margins of error, which are what the transparency half of this critique won.
 - [[does-institutions-growth-survive-identification]] — where the Kaufmann & Kraay sign reversal is logged, as an internal reversal within the affirmative camp's own toolkit.

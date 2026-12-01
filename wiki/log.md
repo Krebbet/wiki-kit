@@ -1776,3 +1776,7 @@ Thin week. 1 captured / 1 ingested (Cumming, "Owning What Can Quit", arXiv 2611.
 ## [2026-11-24] weekly-brief | thirteenth radar sweep
 
 5 captured, 5 ingested. New pages: [[colombia-rural-margin-of-territorial-peace]], [[place-based-policy-in-italys-inner-areas]], [[structural-number-of-parties]], [[democracy-epistocracy-and-information-specificity]], [[ai-and-the-organisation-of-knowledge-work-in-legal-services]]. 5 watchlisted. Camp balance: formal-theory/measurement/empirical mix, no single camp dominant. Latin America gap partly closed again (Colombia).
+
+## [2026-12-01] weekly-brief | fourteenth radar sweep
+
+5 captured, 5 ingested. New pages: [[civil-service-legislation-and-statutory-durability]], [[tax-authority-and-land-authority-divergence]], [[court-procedure-and-judicial-timeliness]], [[reorganisation-costs-and-make-or-buy-persistence]]; [[governance-indicators-and-their-construction]] extended. 10 items watchlisted. No conflicts opened. Productive: arXiv econ.GN (curl), JIE via RePEc, IfG, Statecraft and Works in Progress feeds. Broadstreet retired (no post since July).

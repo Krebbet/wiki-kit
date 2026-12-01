@@ -173,6 +173,7 @@ The **remediableness criterion**: an extant mode of organisation is presumed eff
 
 ## Related
 
+- [[reorganisation-costs-and-make-or-buy-persistence]] — setup versus switching cost of make, buy and mixed sourcing.
 - [[transaction-costs]] — the cost categories this framework economises on; Williamson operationalises at the transaction level what North states at the societal level.
 - [[what-is-an-institution]] — TCE's refusal to make the organisation a primitive is one of the three competing answers there.
 - [[credible-commitment]] — selective intervention is the intrafirm form of the same self-binding problem that ruler-shackling addresses in the polity.

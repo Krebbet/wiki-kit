@@ -140,9 +140,9 @@ slug>/` is a thin summary page, not the report body — use the direct PDF path
 | Source | Angle | Added | Status |
 |---|---|---|---|
 | VoxEU / CEPR columns | Economist-authored summaries of new institutional research | 2026-08-19 | probation — capture-blocked (2026-09-08): cepr.org Cloudflare bot-check, `--js` retry also blocked; capture-blocked (2026-09-15): a direct `cepr.org/publications/<id>` discussion-paper capture returns exit 0 but is a landing-page trap (site chrome repeating the abstract, not the paper — see `master_notes.md` 2026-09-15). Prefer a syndicated discovery mirror (e.g. Marginal Revolution's post about the paper) over the CEPR URL directly, same workaround as Mercatus below — but note the mirror alone is usually abstract-only, too thin for a full page. |
-| Broadstreet | Historical political economy, explicitly institutions-focused | 2026-08-19 | probation — dry sweep (2026-09-08), no posts in window |
+| Broadstreet | Historical political economy, explicitly institutions-focused | 2026-08-19 | retired (2026-12-01) — feed (broadstreet.blog/feed) has no post since 2026-07-17 |
 | Marginal Revolution | Discovery feed for institutional-economics papers | 2026-08-19 | active (2026-09-08) — not Cloudflare-gated; one capture this sweep |
-| Works in Progress | State capacity, regulatory design, why institutions fail to build | 2026-08-19 | active (2026-10-20) — captured |
+| Works in Progress | State capacity, regulatory design, why institutions fail to build; feed worksinprogress.news/feed | 2026-08-19 | active (2026-10-20) — captured |
 | Statecraft | Interviews on how government institutions actually operate | 2026-08-19 | probation | Noted 2026-09-29: the feed (https://www.statecraft.pub/feed) is a usable discovery channel; two posts watchlisted.
 | Institute for Government (UK) | Primary-document-grounded analysis of an administrative state | 2026-08-19 | probation |
 | Niskanen Center | State-capacity/vetocracy camp — deliberately included for balance against public-choice sources | 2026-08-19 | active (2026-08-25) |
@@ -252,6 +252,13 @@ survey subagent.
 - Twelfth sweep, 2026-11-17: thin week (4 ingested). The arXiv econ.GN monthly list (curl) again the only productive in-window feed (three captures); the fourth capture was a Besley lecture-slide deck found on IGC's site (theigc.org) via search, a new open-access route for state-capacity material (second-hand, slides only). Search returned nothing dated in window for NBER, IZA, IfG, Statecraft, JIE, Works in Progress or Marginal Revolution (unconfirmed, not dry). The poetry venv had lost httpx; `poetry install` repaired it.
 
 - Thirteenth sweep, 2026-11-24: thin week (5 ingested). The arXiv econ.GN monthly list (curl, `arxiv.org/list/econ.GN/2026-11?skip=0&show=500`) again the only productive in-window feed (four captures, filtered by title; ids grep-checked against `wiki/` and `raw/research/` first to avoid duplicates). JIE yielded one capture: the Cambridge Core `identifier/<id>/type/journal_article` URL (found via the RePEc `ideas.repec.org/a/cup/jinsec/` listing) captured cleanly with `capture_url`, full text. Search returned nothing dated in window for NBER, IZA, Statecraft, Works in Progress or Marginal Revolution (unconfirmed, not dry); IfG surfaced only its annual Whitehall Monitor. Latin America gap partly closed again by [[colombia-rural-margin-of-territorial-peace]].
+
+- Fourteenth sweep, 2026-12-01: 5 ingested. arXiv econ.GN monthly list (curl) productive (two captures); RePEc JIE
+  directory listing plus Cambridge `identifier` URLs gave two peer-reviewed captures (page titles need a
+  case-insensitive `<title>` match); IfG gave one (page by search, PDF by curl then `capture_pdf`). Fetching feeds
+  directly works for Statecraft (`statecraft.pub/feed`) and Works in Progress, and finds dated items that search
+  misses. Niskanen's feed is Cloudflare-gated. NBER and IZA searches returned nothing dated in window.
+  Broadstreet retired after three or more dry sweeps.
 
 ## Related
 

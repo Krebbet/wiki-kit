@@ -70,10 +70,19 @@ The significant share of pairwise comparisons rose from 52% (1996) to 62% (2005)
 
 Two conditions on borrowing it, both visible in WGI's own results. The estimator needs an estimate of each source's error variance, which WGI gets from cross-source disagreement across 214 countries — an analyst scoring one institution has no such sample and would have to obtain error variances another way. And the independence-of-errors assumption has to be defended, not assumed; on a single institution, several proxies drawn from the same document set or the same informants are almost certainly correlated, which is the exact failure Arndt & Oman quantify at country level.
 
+## What a perception answer reflects: respondent position (2026-12-01)
+
+**[empirical]**, narrow and provisional. Pancotto & D'Ecclesiis (arXiv 2611.36701, un-refereed) ran a repeated bribery game inside a public-goods game with 396 Venice students (297 "citizens", 99 "judges"), then asked how widespread corruption is in the country (one four-point item; only values 2-4 observed). Among judges, who accept bribes and impose punishment, a higher answer goes with more bribes accepted and more punishment inflicted (joint p = .016). Among citizens it shows no association with their bribery, contribution, punishment received or offer outcomes (joint p = .907), and effects as large as the judges' can be excluded for bribery and punishment. The difference between roles is moderate: joint p = .029 per standard deviation, .116 in original units, and driven mainly by punishment.
+
+**Limits.** Associations only, since perception was asked after play. One student lab, borderline estimates, no multiple-testing correction, and neither this analysis nor its hypotheses were preregistered (the underlying experiment was). In-game conduct is linked to a national-level belief through no demonstrated channel, and the judge role confounds what a person sees with the authority they hold.
+
+**[wiki synthesis]** This bears on how to read perception-based indicators without testing WGI or any of its sources: it adds respondent *position in the exchange* to the question in [[critiques-of-governance-indicators]] of whose perceptions are aggregated. It does not show that expert or firm surveys are invalid.
+
 ## Source
 
 - `raw/research/measuring-institutions/02-wgi-methodology.md` — Daniel Kaufmann & Aart Kraay, "The Worldwide Governance Indicators: Methodology and 2024 Update", World Bank, September 2024. https://www.worldbank.org/content/dam/sites/govindicators/doc/wgimethodologypaper.pdf
 - `raw/research/measuring-institutions/03-qog-standard-codebook.md` — *The QoG Standard Dataset 2021 Codebook*, Quality of Government Institute, University of Gothenburg (used here only as provenance: its WGI entries carry per-dimension estimate, source-count and standard-error variables and WGI's own caveat that annual re-standardisation makes the scores "not directly suitable for over-time comparisons within countries". **Sampled at roughly 3–5% of its ~2,000 variable entries.**) https://www.qogdata.pol.gu.se/dataarchive/qog_std_jan21.pdf
+- `raw/research/weekly-2026-12-01/01-corruption-perceptions-lab.md` (arXiv 2611.36701, un-refereed).
 
 ## Related
 
