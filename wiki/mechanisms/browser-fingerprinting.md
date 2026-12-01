@@ -217,12 +217,18 @@ Germany's TTDSG (Telekommunikation-Telemedien-Datenschutzgesetz) is the most rec
 
 Distinct surface from browser attributes: a passive on-path observer (ISP, VPN provider) infers the visited subpage from encrypted TCP metadata (sizes, timing, bursts); canvas/WebGL-layer defences do not cover it. Cebere et al. (CCS 2026) show HTTP/2-native client/server defences (H2PC, H2PS) and release the `wfaudit` benchmark. See [[mechanisms/http2-website-fingerprinting-defences]].
 
+## Shipping defence: AdGuard 5.6 canvas noise (Nov 2026)
+
+AdGuard Browser Extension 5.6 (v5.6.0 tagged 2026-11-23; 5.6.2 on 11-27) adds noise injection on `toDataURL`, `toBlob` and `getImageData` reads. Enabled via Tracking Protection > *Block fingerprinting*; under MV3 it needs the *Allow user scripts* permission; per-site exception `$stealth=fingerprinting`. Canvas only (WebGL, audio, fonts not shipped). Vendor claims, no independent test; per-read randomisation is the class that cross-attribute-inconsistency detection targets (above). *(synthesis)* An MV3 extension can still ship this class of defence, which qualifies capability but not the onboarding argument in [[strategies/bootstrap-strategy]]. See also [[mechanisms/web-agent-detectability]] for the detector side.
+
 ## Source
 
 - `raw/research/obfuscation-deep-dive/04-09-fingerprinting-tracing-shadows.md` — Lawall, *Fingerprinting and Tracing Shadows: The Development and Impact of Browser Fingerprinting on Digital Privacy*, arXiv 2411.12045. Origin: academic survey. Purpose: catalogue fingerprinting techniques and legal context. Trust: high.
 - `raw/research/obfuscation-deep-dive/05-10-fp-inconsistent.md` — Venugopalan, Munir, King & Ahmed, *FP-Inconsistent: Measurement and Analysis of Fingerprint Inconsistencies in Evasive Bot Traffic*, arXiv 2406.07647. Origin: academic, defender-side measurement. Purpose: demonstrate cross-attribute inconsistency as detection signal. Trust: high — novel dataset of purchased bot traffic, cross-validation disclosed.
 - `raw/research/weekly-2026-04-27/05-05-pets-2026-fingerprint-defenses.md` — PETS 2026 (PoPETs / Calgary) accepted-papers list, captured April 2026 for the fingerprint-defence cluster (Ephemeral, Dodge, PriVA-C, Schramm et al. awareness baseline, Berke et al. entropy measure, EXADPrinter Android, Song et al. multi-agent LLM attack, MV3 ad-blocker effectiveness paper). Origin: peer-reviewed venue proceedings. Purpose: defence-side research disclosure. Trust: high — peer-reviewed; artifact badges (Available / Functional / Reproduced) independently assigned by the PETS artifact committee.
 - `raw/research/weekly-2026-05-11/03-jetblue-class-action.md` — ClassAction.org coverage (April 29 2026) of *Phillips v. JetBlue Airways Corporation* (1:26-cv-02405, US District Court, filed April 22 2026). Origin: plaintiff-aligned secondary reporting on a court-filed complaint. Purpose: report case caption, class scope, named third-party vendors (PROS Holdings, FullStory), and the complaint's "clear your cache" admission anchor. Trust: case-caption / docket / vendor-naming claims are checkable against the public docket; allegations are unproven pending discovery and class certification. Used here only for the *alleged-mechanism* layer of the case (cookie / cache-based pricing); not relied on for empirical claims about fingerprinting techniques.
+
+- `raw/research/weekly-2026-11-30/04-adguard-5-6-canvas-antifingerprinting.md` — AdGuard v5.6.2 GitHub release notes (vendor changelog; claims unaudited).
 
 ## Population-scale measurement and Firefox 143 mitigations
 
@@ -238,3 +244,4 @@ Ritter et al. (CCS 2026) measure uniqueness across ~25M Firefox users: baseline 
 - [[possible-strategic-levers]]
 - [[obfuscation-strategic-readout]]
 - [[mechanisms/chatbot-contextual-leakage]] — AI chatbot UIs leak conversation titles/prompts to third-party trackers (42-platform audit)
+- [[mechanisms/web-agent-detectability]]

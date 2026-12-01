@@ -1002,3 +1002,6 @@ Week of 2026-11-16: 5 captures (pymupdf): (1) Mozilla fingerprinting-in-the-wild
 
 ## [2026-11-23] weekly-brief
 Week of 2026-11-23: thin week for released-code tools; platform/federation stream unobserved. 5 captures (pymupdf): (1) Signal blog on OS-agent screen capture; (2) face-cloak evaluation re-assessment (2611.21923); (3) WF-CNN vs FRONT padding (2611.19864, folded into http2-website-fingerprinting-defences); (4) PGPO relational-fidelity obfuscation (2611.23236, code link unverified); (5) agent-payment mandate binding (2611.25821). 9 watchlist additions. No conflicts opened.
+
+## [2026-11-30] weekly-brief
+Week of 2026-11-30: 5 captures (pymupdf for PDFs): (1) ads in MCP tool results (2611.28911); (2) BODYBENCH image cloaks vs nudification (2611.31774); (3) web-agent detectability (2611.31962, results-level only); (4) AdGuard 5.6 canvas anti-fingerprinting (folded into browser-fingerprinting); (5) Data Workers United launch. 4 new pages, 1 extended, 3 backlinks. No conflicts. platform.coop observed via wp-json (nothing in window).

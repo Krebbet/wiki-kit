@@ -1,6 +1,6 @@
 ---
 setup_approved: true
-last_reviewed: 2026-11-23
+last_reviewed: 2026-11-30
 ---
 
 # Watchlist
@@ -428,4 +428,17 @@ Format per item: `- <title> — <≤8-word tag>`. No URLs, no multi-sentence des
 - Quad9 leaves France over DNS blocking — infrastructure-for-exit squeezed
 - EFF "Voters reject ALPRs at the ballot box" (Nov 18) — empirical counter-power win; Flock organizing comic sibling
 - Pluralistic "Enshittifiers groom us for scammers" (Nov 18) — problem framing; bank blocks GrapheneOS
+
+## Recent additions (2026-11-30 weekly-brief overflow)
+
+- Wendy's / NCR Voyix menu price-coordination class action (Spokesman, Nov 24) — shared pricing software reaches restaurants
+- Retailers deny surveillance pricing to Canadian MPs (CTV, Nov 30) — headline only, unread
+- Open Food Network AI statement (Nov 30) — open-weight, local hosting, data sovereignty
+- Open Food Network v6.0.0 security release (Nov 24) — account-enumeration fix
+- arXiv 2611.29804 FORGETMENOT — agent memory visibility and post-deletion leakage; access/deletion hook
+- arXiv 2611.35260 local data-center resistance — 2,191 projects; early action wins
+- arXiv 2611.31016 CenShaper — proxy traffic shaping for censorship circumvention
+- arXiv 2611.36714 AI-crawler robots.txt blocking across startups — data release claimed
+- arXiv 2611.35481 cross-app exfiltration via mobile agents
+- arXiv 2611.28651 anti-OS-fingerprinting FreeBSD module — code released
 

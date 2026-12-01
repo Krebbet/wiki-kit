@@ -288,3 +288,8 @@ The `## Subreddits` stream in `wiki/reference-sources.md` (`r/PlatformCooperativ
 - Status: open
 - Scope: kit
 - `audit_captures` flagged 27 broken image refs for pymupdf captures although the PNGs exist under `assets/<slug>/` (path-prefix mismatch in the checker). Also: ingest subagents only read part of 1300-3400 line papers (flagged in their warnings); consider a section-aware read hint in the ingest prompt.
+
+## 2026-11-30 weekly-brief: ingest handles self-contradicting preprints; capture titles
+- Status: open
+- Scope: kit
+- `capture_pdf --engine pymupdf` writes frontmatter title "(untitled)" for arXiv PDFs. Ingest subagents that read whole papers surfaced claims contradicting the papers' own tables; asking for "limitations and inconsistencies" in the ingest prompt is worth keeping.

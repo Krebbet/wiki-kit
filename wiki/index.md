@@ -143,6 +143,10 @@ Catalog of all pages below. Updated on every ingest, research run, and strategy 
 | [[mechanisms/face-cloak-evaluation-protocol]] | Parlayici et al. (arXiv 2611.21923, preprint): published >90% face-cloak protection comes from evaluation without detect-align-crop; same files lose 56% dodging protection under realistic pipelines; threshold and saturation defects; rankings change. |
 | [[mechanisms/pgpo-relational-fidelity-obfuscation]] | Lin et al. (arXiv 2611.23236, preprint): GRPO-trained LLM rewrites item text to resist embedding inversion while preserving similarity topology; platform-side, defence on par with baselines, low consumer actionability. |
 | [[mechanisms/agent-payment-mandate-binding]] | You et al. (arXiv 2611.25821, preprint): x402/AP2 agent stablecoin payments enforce only signed fields; 98.7% of sampled Base USDC authorizations bearer-redeemable; MANDATELOCK nonce-commitment fix at +25% gas. |
+| [[mechanisms/mcp-tool-result-advertising]] | Pouryousef et al. (arXiv 2611.28911, preprint): ads confirmed in 0.57% of open MCP endpoints, often operator-inserted; 9.3% carry a sponsored label, 64.9% of links hide destination; proposes client-rendered ad annotation. |
+| [[mechanisms/nudification-perturbation-defences]] | BODYBENCH (arXiv 2611.31774): image cloaks largely fail against AI nudification inpainting unless the protection mask matches the attack; PSNR/SSIM barely track protection; code released. |
+| [[mechanisms/web-agent-detectability]] | Nilforushan et al. (arXiv 2611.31962, preprint): stealth research agent passed 89% of bot-gated benchmark tasks vs 2% headless; small samples; observatory-access implications. |
+| [[organizations/data-workers-united]] | DAIR / SUPERRR / 17 data workers' global organising network, launched 2026-11-26; 20-month programme; no tool or legal form stated. |
 
 ---
 

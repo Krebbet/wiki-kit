@@ -31,3 +31,4 @@ Consumer cloaking tools must be evaluated and optimised against detect-align-cro
 - [[mechanisms/unlearnable-trajectories]]
 - [[mechanisms/meta-raybans-nametag-surveillance]] — the threat model
 - [[counter-power/dp-audit-methodology]]
+- [[mechanisms/nudification-perturbation-defences]] — same evaluation failure for inpainting abuse

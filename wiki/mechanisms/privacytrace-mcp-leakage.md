@@ -47,3 +47,4 @@ Extends [[ghost-tool-calls]] from leakage through unauthorized speculative calls
 ## Related
 
 [[ghost-tool-calls]], [[agentic-privacy-preference-taxonomy]], [[obfuscation]], [[agent-interop-protocols]], [[browser-fingerprinting]], [[adversarial-prompt-injection-defense]], [[transparency-tools]], [[dsar-and-data-deletion]], [[the-firms-view]]
+- [[mechanisms/mcp-tool-result-advertising]] — ads inside MCP tool results
