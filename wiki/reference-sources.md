@@ -182,3 +182,10 @@ The `git checkout` step ensures the run lands on the intended weekly-brief branc
 - **NVD API and CISA KEV** — verify CVE IDs and patch status before ingest.
 - **Capture caveat:** a theregister.com article returned navigation only; use The Hacker News or CSA instead.
 - **Cron caveat:** `poetry` is in `~/.local/bin`, which may be missing from PATH in unattended runs.
+
+## Additions (2026-12-02)
+- **developers.openai.com/api/docs (guides, deprecations, pricing)** — first-party OpenAI; migration guide captured directly with `--js`.
+- **github.blog/changelog dated URLs** — directly capturable, short first-party items.
+- **dealroom.co/news, buttondown AI-funding weeklies** — funding leads; snippet-only, confirm with a primary.
+- **Capture caveat:** hpcwire.com returned a Cloudflare block page (Menlo report); `capture_url` detected it correctly.
+- **Scan caveat:** all four scan agents found almost nothing dated inside the window; re:Invent 2026 not indexed. Open aws.amazon.com/about-aws/whats-new and vendor newsrooms directly next run.

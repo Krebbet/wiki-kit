@@ -174,6 +174,14 @@ Luna beats Sonnet 5 on raw rate by ~95% both directions, but against open-weight
 
 Notion moved Business/Enterprise to two monthly pools per seat: 1,500 Standard credits (Notion picks the model via its `Auto` router) and 500 Select credits (user picks the model or runs own Custom Agents); admins buy extra workspace credits for shared agents, high-consumption models (named: Fable, Astra) and overage. New customers 2026-10-21; existing customers switch 2026-11-02. Partial BYOK (ChatGPT plans for the personal agent; Enterprise BYOK in alpha) bypasses the pools. Vendor-claimed: Auto ~90% cheaper than frontier models at "similar results" (20+ use cases, no methodology); Custom Agent runs ~30% cheaper in testing. Reading: split pools protect cheap default usage from expensive power usage, and push top-priced models into paid add-ons, so it doubles as margin control. Same direction as the Copilot credit cuts above. Also: Workday prices Agent Harness and Sana Home on consumption "Flex Credits" with no published rates (2026-10-21, vendor-stated via Constellation). See [[platforms/notion-ai]], [[platforms/workday]].
 
+## Copilot code review org-billing default (2026-12-30)
+
+GitHub changelog dated 2026-11-25 (vendor first-party): from **2026-12-30**, Copilot code review by licensed members on Copilot Business/Enterprise bills to the repository-owning **organization** by default, instead of the member's Copilot entitlement. Unset settings are the trigger; to keep today's behaviour an admin must select **Member** before then (enterprise owner where the enterprise manages the setting).
+
+- **Mechanics:** org billing requires AI Credits paid usage and, in GitHub's words, "can increase your organization's spending". Accounts without AI Credits paid usage, with a billing lock, or with no billable customer fall back to Member. Explicit Member/Organization choices and the separate setting for unlicensed members are unchanged. Until then unset settings show "Default (Member)" with a notice.
+- **Read:** another step from flat per-seat entitlement to metered AI Credits, continuing the 2026-09-01 allowance cuts above. For orgs that leave the default, seat price no longer bounds code-review cost; spend scales with review volume.
+- **Gap:** the changelog gives no per-review credit rate or spend estimate, so the size of the increase is unquantified (2026-12-02). Action: audit the setting before 2026-12-30. Comparator: [[landscape/claude-ship-2026-11]].
+
 ## Conflict-flag cross-refs
 
 - **C8** — "Coding agents = AGI for near-term enterprise tasks." GitHub's signup pause is *evidence agents are being used productively at scale by individual developers*, not just enterprise. This strengthens the C8 position A (coding agents are working). The counter (still fails on long-horizon / integration-heavy enterprise work) remains — the failure mode has shifted from "do agents work?" to "can we afford to run them?"
@@ -195,6 +203,7 @@ Notion moved Business/Enterprise to two monthly pools per seat: 1,500 Standard c
 - `raw/research/weekly-2026-09-16/10-github-copilot-credits-discussion.md` (GitHub Community Discussion #198015, checked 2026-09-16 — checked as candidate C22 corroboration, found not relevant)
 - `raw/research/weekly-2026-09-23/01-01-anthropic-opus-5-5.md` (Anthropic launch post, 2026-09-22 — Claude Opus 5.5 pricing)
 - `raw/research/weekly-2026-09-23/02-02-openai-gpt6-sol-luna.md` (VentureBeat, 2026-09-22 — GPT-6 Sol/Luna pricing, cross-vendor table)
+- `raw/research/weekly-2026-12-02/01-github-copilot-code-review-billing.md` (GitHub changelog, 2026-11-25 — Copilot code review org-billing default from 2026-12-30)
 
 Adjacent (not captured in this batch):
 - Simon Willison, "Claude Code confusion," 2026-04-22 — https://simonwillison.net/2026/Apr/22/claude-code-confusion/
@@ -217,3 +226,4 @@ Adjacent (not captured in this batch):
 - [[landscape/openai-gpt56-sol-2026-06]] (2026-07-31 pricing cut)
 - [[../platforms/notion-ai]] (2026-10-21 credit pools)
 - [[../platforms/workday]] (Flex Credits)
+- [[landscape/claude-ship-2026-11]] (competing PR review)

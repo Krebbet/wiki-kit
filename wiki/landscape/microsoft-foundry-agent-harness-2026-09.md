@@ -15,6 +15,15 @@ Microsoft's September 2026 Foundry roundup (vendor first-party, captured 2026-10
 - **Tooling churn.** `azd` extension `azure.ai.agents` beta.18 (2026-09-30) requires runtime definitions in `azure.yaml` or an explicit `$ref`, rejects legacy AgentManifest discovery, and needs azd 1.34.2+. Renamed commands, removed deploy commands and moved `beta.voiceAgents` operations are a maintenance and lock-in cost signal for beta surfaces.
 - **Not yet released.** Rubric evaluation, dataset generation and Agent Optimizer GA were only targeted for "later this month" (October 2026). That is an announced target, not a completed release.
 
+## Copilot harness preview and billing (2026-11)
+
+Follow-up, source: Redmondmag relay of Microsoft statements, 2026-11-02. Full page: [[landscape/microsoft-copilot-harness-foundry-2026-11]].
+
+- **Copilot harness, public preview (2026-11-02).** Managed execution loop and sandbox from the Copilot stack; developers supply skills, MCP tools, procedures. Harness chosen at agent creation; no switching afterwards (preview).
+- **Billing from 2026-12-01:** $0.0994/vCPU-hour, $0.0118/GiB-hour, "subject to regional and contractual variations"; runtime free until then; inference and separately billed tools charged regardless.
+- **Three tiers:** prompt agents, Copilot-harness agents, hosted agents (bring your own framework). Extends the hosted-agent protocol and pipeline material above.
+- **Resilience status change, not a conflict.** This page records hosted-agent resilience as public preview (2026-09). The 2026-11-02 article says resilience for long-running hosted agents is now generally available. Read as a preview-to-GA transition about five weeks later; the GA claim is single-source trade press, so confirm against a Foundry release note before relying on it. The reconnect-does-not-make-repeated-actions-safe caveat above is unaffected.
+
 ## Identity lifecycle caveat
 
 Routines carry identity with the project, and the Python/Java SDKs add "routine dispatch identity" and "routine authorization" arguments (2026-09). Separately, "Entra and Agent 365 lifecycle operations" were confirmed available by 2026-09-24 with **no maturity label** in the announcement (GA/preview unstated). The source's own advice: verify that an approved lifecycle change to a non-production agent affects its runtime, not just its directory record. Treat this as unverified until tested. The Azure Local extension (2609, preview) enables Kubernetes service-account-token auth by default for in-cluster inference (short-lived, audience-bound; control-plane requests not covered). A related warning on memory providers: do not treat a user ID in a prompt as an authorization decision. Category context: [[landscape/agent-identity-governance-2026-09]].
@@ -50,7 +59,8 @@ Routines are pitched as "useful automation without a separate scheduler"; Toolbo
 
 - `raw/research/weekly-2026-10-28/04-microsoft-foundry-sept-oct-2026.md` - Microsoft Foundry Blog, "What's new in Microsoft Foundry | September 2026", captured 2026-10-28. Vendor first-party; the author runs "The Handoff" weekly show.
 - Derived summary: `raw/research/weekly-2026-10-28/.ingest/04-microsoft-foundry-sept-oct-2026.summary.md`
+- `raw/research/weekly-2026-12-02/03-foundry-copilot-harness.md` - Redmondmag, 2026-11-02 (Copilot harness preview and billing; trade-press relay)
 
 ## Related
 
-[[platforms/microsoft]] [[landscape/microsoft-build-2026-06]] [[landscape/agent-identity-governance-2026-09]] [[landscape/aws-bedrock-agentcore-june-2026]] [[landscape/google-a2a-agentic-foundation-2026-08]] [[landscape/agentic-compute-pricing-2026-04]] [[landscape/openai-devday-dots-gpt61-sol-2026-09]] [[landscape/openai-microsoft-restructure-2026-04]] [[platforms/workday]]
+[[platforms/microsoft]] [[landscape/microsoft-build-2026-06]] [[landscape/agent-identity-governance-2026-09]] [[landscape/aws-bedrock-agentcore-june-2026]] [[landscape/google-a2a-agentic-foundation-2026-08]] [[landscape/agentic-compute-pricing-2026-04]] [[landscape/openai-devday-dots-gpt61-sol-2026-09]] [[landscape/openai-microsoft-restructure-2026-04]] [[platforms/workday]] [[landscape/microsoft-copilot-harness-foundry-2026-11]]

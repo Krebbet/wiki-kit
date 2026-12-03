@@ -785,3 +785,17 @@ Window 2026-11-18 → 2026-11-25. Ingested: [[landscape/claude-ship-2026-11]], [
 - [2026-11-25] **Workday completes C1.ai acquisition (11-23)** — agent identity moves into an HR/finance platform — https://www.prnewswire.com/news-releases/workday-completes-acquisition-of-c1ai-302947290.html
 - [2026-11-25] **Claude computer use beta for Team/Enterprise (11-20)** — per release notes — https://support.claude.com/en/articles/12138966-release-notes
 - [2026-11-25] **Cognition talks at $75B (reported, date unverified)** — confirm before citing — https://thenextweb.com/news/cognition-funding-75bn-valuation-bloomberg-devin
+
+## 2026-12-02 — weekly sweep
+Window 2026-11-25 → 2026-12-02. Ingested: [[landscape/microsoft-copilot-harness-foundry-2026-11]], [[landscape/openai-agent-builder-shutdown-2026-11]], [[landscape/microsoft-agent-framework-pypi-hijack-2026-11]], Copilot code-review billing (extended [[landscape/agentic-compute-pricing-2026-04]]). Search was thin for the window; several items below are pre-window or snippet-only.
+
+- [2026-12-02] **AWS re:Invent 2026 keynote (12-01)** — announcements not yet indexed; open aws.amazon.com/about-aws/whats-new next run — https://aws.amazon.com/events/reinvent/sessions/keynotes/
+- [2026-12-02] **Gemini 4 Carbon price rise to $4/$20 (12-01)** — third-party report only; verify on Google pricing — https://fourweekmba.com/ai-gemini-4-neon-costs-3-15-25-under-carbon-from-dec-1/
+- [2026-12-02] **GPT-6.2 Astra price conflict** — third-party $8/$40 vs an OpenAI pricing-page snippet showing $4/$20; fetch the primary — https://developers.openai.com/api/docs/pricing
+- [2026-12-02] **MONAI Label CVE-2026-48705 (DICOM NaN/inf crash)** — separate from CVE-2026-133968; two advisory DBs list it, fix reported in 1.6.1, not opened — https://advisories.gitlab.com/pypi/monai/CVE-2026-48705/
+- [2026-12-02] **Menlo 2026 State of Enterprise AI (11-03)** — $176.8B spend, labs 69%; Menlo is an Anthropic investor; capture blocked by Cloudflare, needs manual download — https://www.hpcwire.com/aiwire/2026/11/03/menlo-venturest-enterprise-ai-spending-hits-177b-up-5-4x-in-one-year-as-agents-take-over/
+- [2026-12-02] **Anthropic (ANT) analyst initiations** — Buy ratings with $105–155 targets vs Morningstar $92 fair value; about $88.5 on 11-20; no in-window price found — https://fourweekmba.com/ai-wall-street-starts-anthropic-at-buy-with-targets-up-to-155/
+- [2026-12-02] **Acquirers buying agent infra (early Nov, snippet-only)** — Meta/Conductor, Five9/Level AI about $325M, Sierra/Anon; confirm each — https://aiagentsdirectory.com/news/ai-agents-news-brief-november-5-2026
+- [2026-12-02] **Salesforce / Listen Labs (about $2B, closed 11-02)** — price per Business Insider only; Salesforce unconfirmed — https://aiagentsdirectory.com/news/ai-agents-news-brief-november-5-2026
+- [2026-12-02] **OpenAI testing 24/7 agents on ChatGPT Plus (about 11-20)** — snippet-only — https://aiagentsdirectory.com/news/ai-agents-news-brief-openai-tests-dots-on-plus-google-enhances-gemini-and-industry-giants-forge-new-plat
+- [2026-12-02] **Thinking Machines about $1B at $40B, Nvidia stake** — undated, reported talks — https://www.distillintelligence.com/briefings/ai-leaders-2026-09-04

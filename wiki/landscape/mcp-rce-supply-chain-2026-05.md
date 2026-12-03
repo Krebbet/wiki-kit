@@ -180,6 +180,12 @@ Sixth major campaign in the Shai-Hulud npm-worm lineage (Sept 2025 original → 
 
 **ChainDrop = Wave Six (confirmed same campaign):** Pillar Security, Microsoft, Elastic, and Kodem Security independently confirmed that "ChainDrop" and "Shai-Hulud Wave Six" are the same malware lineage, disclosed 2026-08-04 under different vendor/researcher naming. ChainDrop is Wave Six — the sixth major campaign in the continuous Shai-Hulud npm-worm family running since September 2025. Both names refer to the same campaign that compromised `keyv`/`cacheable` (2B+ monthly installs), planting malicious hooks in `.claude/settings.json` and `.vscode/tasks.json`. The terminology split occurred because Pillar Security and other threat-intel vendors use "ChainDrop" for the campaign and its publicly-disclosed technical name, while Kodem/Wiz/security-research firms continue the "Wave Six" numbering from the earlier Shai-Hulud lineage. No evidence of a distinct copy-the-technique campaign — this is unified terminology variation, not two separate campaigns.
 
+## 2026-11 PyPI .pth pattern (Microsoft agent-framework)
+
+On 2026-11-17 two malicious `agent-framework` releases (1.26.1, 1.26.2) shipped a `.pth` startup-hook credential stealer; PyPI quarantined both in ~45 min (CSA, 2026-11-19). Details: [[microsoft-agent-framework-pypi-hijack-2026-11]]. Same family as the earlier 2026 `.pth` cases CSA cites (litellm, March; elementary-data, April).
+
+**Attestation, reconciled.** This does not contradict the "attestation is not sufficient" findings above (TanStack, Wave Six). Those were malicious packages published through the victim's own CI, so they inherited valid provenance. Here the releases carried no provenance attestation and look like out-of-pipeline uploads, so CSA says consumers enforcing attestations would have rejected both. That is the vendor-neutral reading, not a tested result, and the publish vector is unconfirmed (OX Security's "wheel creation flow" claim conflicts with JFrog's repack evidence). Net: attestation checks catch the token-theft/out-of-pipeline case and miss the compromised-workflow case; they are complementary to workflow hardening, cooldowns and Trusted Publishing, not a standalone policy. Caveat: attestation only helps where prior releases were attested and the check flags a downgrade; mainstream `pip` does not verify by default (2026-11).
+
 ## Build-vs-buy signals
 
 - **Buy MCP-fluent platforms with vendor-provided isolation** — Google GEAP Model Armor, Salesforce Agent Fabric, Microsoft Agent 365 — defence-in-depth is layered above MCP, but the substrate vulnerability persists.
@@ -196,9 +202,11 @@ STDIO transport with config-to-exec mapping = RCE-by-design. Worth flagging in a
 - `raw/research/weekly-2026-05-10/04-mcp-rce-vulnerability.md` (The Hacker News, citing OX Security disclosure 2026-05-08)
 - `raw/research/weekly-2026-05-28/05-tanstack-supply-chain.md` (The Hacker News, citing OpenAI disclosure, Mistral advisory, TanStack incident followup, Hunt.io analysis; updated 2026-05-16)
 - `raw/research/weekly-2026-08-05/03-npm-shaihulud-ai-agent-config.md` (TechTimes citing Kodem/Aikido/Wiz/Endor/Cloudsmith/OX/SafeDep/Socket/Snyk, 2026-08-04/05)
+- `raw/research/weekly-2026-12-02/04-msft-agent-framework-pypi-hijack.md` (Cloud Security Alliance research note, 2026-11-19)
 
 ## Related
 
+- [[microsoft-agent-framework-pypi-hijack-2026-11]] — 2026-11 `.pth` startup-hook hijack of Microsoft `agent-framework` on PyPI
 - [[google-cloud-next-2026-day2]] — Model Armor / Agent Gateway as MCP isolation
 - [[../platforms/salesforce|salesforce]] — Agent Fabric / Headless 360 MCP exposure
 - [[../platforms/microsoft|microsoft]] — Agent 365 Defender controls + MCP context mapping

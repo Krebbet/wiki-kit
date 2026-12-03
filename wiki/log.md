@@ -418,3 +418,6 @@ Weekly radar sweep (window 2026-11-11 → 2026-11-18). 4 captured/ingested: Clau
 
 ## 2026-11-25 — weekly-brief
 Weekly radar sweep (window 2026-11-18 → 2026-11-25). 5 stories captured/ingested: Claude Ship, Microsoft Ignite 2026 (catch-up, dated 11-17), MONAI Label agent-found zero-day (NVD/KEV/PyPI checked; captures stale on patch status), Amazon/Decart, Anthropic IPO pricing and first week. First MONAI capture (The Register) returned navigation only and was replaced. No conflict files changed. platforms/microsoft.md left untouched (pre-existing uncommitted edits).
+
+## 2026-12-02 — weekly-brief
+Weekly radar sweep (window 2026-11-25 → 2026-12-02). 4 captured/ingested: Copilot harness in Foundry (Redmondmag relay), OpenAI Agent Builder shutdown (first-party migration doc), Microsoft agent-framework PyPI hijack (CSA research note), GitHub Copilot code-review billing default (extended into agentic-compute-pricing). Menlo State of Enterprise AI capture blocked by Cloudflare, dropped. All four scan agents found almost nothing dated inside the window; AWS re:Invent 2026 (keynote 12-01) announcements were not indexed. No conflicts opened.

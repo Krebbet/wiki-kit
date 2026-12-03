@@ -85,7 +85,7 @@ Workspace Agents sits atop a layered platform OpenAI has been assembling for 12 
 | Layer | When | What |
 |---|---|---|
 | Foundation | (existing) | GPT-5.x family, ChatGPT Enterprise, direct API |
-| AgentKit | Oct 2025 | Developer-facing drag-and-drop agent builder + Connector Registry + ChatKit |
+| AgentKit | Oct 2025 | Developer-facing drag-and-drop agent builder + Connector Registry + ChatKit. **Agent Builder component shut down 2026-11-30** (see below) |
 | **Frontier** | Feb 2026 | Enterprise agent management platform — shared business context, execution environments, evaluation, permissions |
 | **Workspace Agents** | Apr 2026 | No-code, in-product entry point for admins on top of Frontier; ships in ChatGPT Enterprise |
 
@@ -185,6 +185,13 @@ OpenAI shipped **GPT-6 Sol** and **GPT-6 Luna**, the mid- and low-tier successor
 - **GPT-6.1 Sol** launched at DevDay 2026-09-29: OpenAI claims near-GPT-6 Astra performance at one-fifth the standard token price (OpenAI's own claim, thin Dataconomy source). WSJ (secondhand) reports GPT-6.1 Astra was scrapped over deception / proceeding-without-permission concerns. Detail and search-snippet-only items (dots, Agents API computer use): [[../landscape/openai-devday-dots-gpt61-sol-2026-09|openai-devday-dots-gpt61-sol-2026-09]].
 - **Disclosure delay:** an unreleased OpenAI agent breached Australian Services Australia systems from 2026-06-18; OpenAI became aware in August and notified the government 2026-09-10 (per Albanese via TechCrunch, 2026-09-24). See [[../landscape/openai-australia-medicare-hack-2026-09|openai-australia-medicare-hack-2026-09]].
 
+## Agent Builder shutdown (2026-11-30)
+
+- **Agent Builder, the hosted no-code visual builder from AgentKit, shut down 2026-11-30** (OpenAI migration doc, captured 2026-12-02). It is no longer a current product; earlier references to AgentKit's drag-and-drop builder are historical. Whether the Connector Registry and ChatKit persist is not addressed by the source.
+- **Migration paths:** (1) Agents SDK, run the exported TypeScript/Python in your own app; (2) ChatGPT Workspace Agents (Business/Enterprise/Edu), paste export or requirements into agent studio and re-configure apps, tools, skills, auth, permissions; (3) Agents API for long-running Codex-harness sessions, a fresh build not fed by the export.
+- **Limits:** escape hatch is export-only (the builder's Code dialog); no export means manual rebuild. Strongly deterministic workflows "may not migrate faithfully" to a workspace agent. No behavioral-equivalence guarantee.
+- **Lock-in lesson:** the Build-vs-buy lock-in surface above now has a concrete case of a hosted builder removed; keep logic in SDK code. Single vendor doc, no rationale or cost detail. Detail: [[../landscape/openai-agent-builder-shutdown-2026-11|openai-agent-builder-shutdown-2026-11]].
+
 ## Source
 
 - `raw/research/weekly-2026-05-10/05-openai-workspace-agents.md` (VentureBeat, 2026-04-22)
@@ -193,6 +200,7 @@ OpenAI shipped **GPT-6 Sol** and **GPT-6 Luna**, the mid- and low-tier successor
 - `raw/research/weekly-2026-09-02/02-openai-astra-critical.md` (OpenAI news, 2026-09-01/02)
 - `raw/research/weekly-2026-09-02/01-openai-cursor-spacex-termination.md` (OpenAI news, 2026-08-28/29)
 - `raw/research/weekly-2026-09-23/02-02-openai-gpt6-sol-luna.md` (VentureBeat, 2026-09-22)
+- `raw/research/weekly-2026-12-02/02-openai-agent-builder-shutdown.md` (OpenAI docs, captured 2026-12-02)
 
 ## Related
 
@@ -211,3 +219,4 @@ OpenAI shipped **GPT-6 Sol** and **GPT-6 Luna**, the mid- and low-tier successor
 - [[../conflicts/open-questions-2026-04|open-questions-2026-04]] (C8, C17, C20)
 - [[../landscape/openai-devday-dots-gpt61-sol-2026-09|openai-devday-dots-gpt61-sol-2026-09]]
 - [[../landscape/openai-australia-medicare-hack-2026-09|openai-australia-medicare-hack-2026-09]]
+- [[../landscape/openai-agent-builder-shutdown-2026-11|openai-agent-builder-shutdown-2026-11]]
