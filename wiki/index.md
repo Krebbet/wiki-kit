@@ -31,6 +31,9 @@ Catalog of all pages in this wiki. Updated on every ingest.
 
 | Page | Summary |
 |---|---|
+| [[devices/fefet-endurance-measurement-artifacts]] | FeFET endurance from destructive bipolar readout can be inflated by orders of magnitude via inter-pulse delay and amplitude; validation checklist. |
+| [[devices/tio2x-planar-rl-digital-twin-programming]] | RL agent trained on a TiO2-x digital twin programs 32 conductance levels in 45.3 pulses (~13x fewer than authors' own scheme); single device, crossbar simulated. |
+| [[devices/in2se3-graphene-fefet-retention-screening]] | First measured retention for a 2D ferroelectric (α-In2Se3/graphene): τ≈26 s at 300 K, stable below 100 K; graphite-screening gain is calculated only. |
 | [[devices/memristor-device-engineering]] | Material families, switching mechanisms, and the four engineering levers (doping, electrodes, interface layers, pulse protocol). Single-device comparison table — endurance to 10¹², 11-bit conductance resolution. First open characterization dataset (6,190 devices, 161K experiments) — access pending Zenodo release. |
 | [[devices/memristor-array-integration-gap]] | Why those device numbers don't survive to system level: ADC/DAC >70% of system power, static leakage, the energy-precision trade-off, and eleven itemized lab-to-fab blockers. The most load-bearing device page for the viability question. |
 | [[devices/fefet-analog-imc]] | FeFET analog in-memory compute — polarization switching, multi-level storage, analog shift-add. 14.47 TOPS/W with the ADC counted. Advantage erodes 1.56× → 1.37× at system level. **Simulation only; no endurance, retention or measured variability.** |
@@ -97,6 +100,7 @@ Catalog of all pages in this wiki. Updated on every ingest.
 
 | Page | Summary |
 |---|---|
+| [[benchmarks/spikebill-cost-simulator]] | Open, simulation-only Loihi-class cost simulator: three spiking transformers cost 30-78x (10-26x floor) their reported 45 nm energy; no silicon. |
 | [[benchmarks/neurobench]] | The field's MLPerf analogue, ~40 institutions. Defines the measurement boundary this wiki adopts: complexity metrics are **not** energy numbers; only system-track idle/active/dynamic power counts. Xylo 60.9× vs Arduino at matched accuracy. |
 
 ---

@@ -102,7 +102,13 @@ For backprop-style ANN training in hardware, the review states large architectur
 - `raw/research/weekly-2026-08-20/05-semieng-research-bits-aug18.md` — Semiconductor Engineering, "Research Bits: Aug. 18" (2026-08-18), relaying Kim et al., ACS Nano 2026 (SAW-guided MoS₂ memristor; primary paywalled, no preprint found).
 - `raw/research/weekly-2026-09-24/03-memristor-fabrication-database.md` — "A relational fabrication-to-modeling database for memristor devices" (University of Edinburgh, Prodromakis group). Academic primary, captured via arXiv PDF.
 
+## Programming protocols: learned (RL) vs open-loop
+
+Pulse protocol is one of the four levers above. A learned alternative to open-loop pulse trains is a PPO agent pretrained on a digital twin and fine-tuned on hardware: on one planar TiO2-x device it placed 32 linear levels in 45.3 pulses on average vs ~600 for the authors' own feedforward scheme (single device; excludes ~5e4 on-device fine-tuning steps; baseline not write-verify; crossbar impact simulated only). Details and boundaries: [[tio2x-planar-rl-digital-twin-programming]].
+
 ## Related
+
+- [[tio2x-planar-rl-digital-twin-programming]] — RL digital-twin pulse programming on a single TiO2-x device
 
 - [[memristor-array-integration-gap]] — where these device-level numbers go to die
 - [[cmos-rram-beol-integration]] — a route onto CMOS without an embedded-RRAM foundry PDK

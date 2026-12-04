@@ -84,6 +84,10 @@ Three more sources repeat the boundary problem; none resolves the dispute.
 
 [[../snn/spikeduet-mcu-sparse-snn]]: measured on an EFR32MG24 MCU (inference only), splitting sparse-SNN layers across the Cortex-M33 and its on-chip dense accelerator gives 1.27–1.87× speedup and 11–34% less energy than optimized sparse-CPU execution. Sparsity gains obtained in software on non-neuromorphic silicon bear against the claim that SNN sparsity needs neuromorphic hardware; the paper has no ANN or neuromorphic baseline, so it does not size the gap. [[../chips/neuroml2loihi-celegans]] reports 1.8–1.9× lower power than NEURON on a Jetson, but the comparison is not like-for-like (chip total vs idle-subtracted).
 
+## Chip-level accounting of spiking transformers (SpikeBill, 2026-12-03)
+
+An extension of Position B, not a new conflict. [[../benchmarks/spikebill-cost-simulator]] (arXiv 2611.39354) models three published spiking transformers (SDT V1, Spikingformer, SDT V2-31M) on a Loihi 2-class multi-chip system and finds 30-78x their reported 45 nm operation-count energy (10-26x at the most favourable floor). Boundary: **simulated**, per-inference, inference only, excluding host/I/O; Loihi 2 per-event energies are unpublished and scaled from Loihi 1 by one fitted factor. Main drivers: per-event weight reads (~23 pJ vs 0.9 pJ per 45 nm add), static power, and chip count. The ratio is chip estimate vs the paper's own estimate of the same model, so it exceeds the 1.3-25x claimed-vs-actual range above but measures something different. No ANN baseline is estimated, so it says nothing about SNN vs ANN. Of 17 SNN papers surveyed by the authors (2023-2026), 13 use the 45 nm convention and none reports neuromorphic-hardware measurement. Simulation-only; appendices not read at ingest.
+
 ## What separates the positions
 
 Three things, all methodological:
@@ -124,6 +128,7 @@ What is **not** supported is any unconditioned multiplier — "500×", "83×", "
 - `raw/research/neuromorphic-commercial-viability/04-memristor-codesign-review.md` — peripheral overhead at the analog boundary
 - `raw/research/weekly-2026-08-20/01-beyond-peak-tops-per-watt.md` — arXiv:2608.03514, the boundary problem generalised to AIMC/photonic
 - `raw/research/weekly-2026-08-20/02-loihi2-acoustic-anomaly-detection.md` — arXiv:2608.18341, same-paper dynamic-vs-total illustration
+- `raw/research/weekly-2026-12-03/03-spikebill.md` — arXiv 2611.39354, simulated chip-level accounting
 
 ## Related
 
@@ -135,3 +140,5 @@ What is **not** supported is any unconditioned multiplier — "500×", "83×", "
 - [[../chips/loihi2-onchip-q-learning]] · [[../chips/spinnaker-event-pinball-closed-loop]] · [[../chips/megatron-pcm-cim-soc]] — 2026-10-01 boundary-mismatch examples
 - [[../viability-ledger]] — what this dispute gates
 - [[../weekly-briefs/2026-08-20]] — brought in by the 2026-08-20 weekly sweep
+- [[../benchmarks/spikebill-cost-simulator]] — 2026-12-03 simulated chip-level accounting of spiking transformers (Position B extension)
+- [[../weekly-briefs/2026-12-03]] — brought in by the 2026-12-03 weekly sweep

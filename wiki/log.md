@@ -206,3 +206,9 @@ Full brief: `wiki/weekly-briefs/2026-11-19.md`.
 Survey: arXiv API query (200 newest) plus one industry/journal agent. Ingested: BrainChip Appendix 4C (ASX primary), Sparxity Series A release, VO2 Mott + spintronic neuron (Nature Nanotechnology, open), 3D-NAND analog CIM (arXiv 2611.27479), STT-MTJ sensory neuron (arXiv 2611.30740). Three further arXiv PDFs were captured and not ingested (over the 5-capture cap; watchlisted). One conflict file: brainchip-akd1500-2000-units.
 
 Full brief: `wiki/weekly-briefs/2026-11-26.md`.
+
+## [2026-12-03] weekly-brief | 4 ingested, 9 watchlisted, FeFET endurance artifacts / TiO2-x RL programming / In2Se3 retention / SpikeBill
+
+Survey: three parallel agents (arXiv+aggregators, vendors, venues/toolchains). Ingested: FeFET endurance measurement artifacts (arXiv 2612.01721), RL digital-twin memristor programming (2611.36947), α-In2Se3/graphene FeFET retention (2611.35698), SpikeBill cost simulator (2611.39354). OTTER (NCE) dropped: IOP capture abstract-only. Vendor lane found no dated news in window.
+
+Full brief: `wiki/weekly-briefs/2026-12-03.md`.

@@ -78,6 +78,10 @@ That breakdown is the single most useful thing a follow-up could publish.
 
 - `raw/research/neuromorphic-seed-sweep/10-fefet-analog-imc.md` — "Energy Efficient Dual Designs of FeFET-Based Analog In-Memory Computing with Inherent Shift-Add Capability", arXiv:2410.19593. Captured with marker, so figures are present. ⚠️ Table 1 is column-misaligned in the extraction; the design→number pairing above was reconstructed from surrounding prose and figure captions, which corroborate it.
 
+## Endurance numbers: protocol caveat
+
+This page reports no endurance figure (see above). When FeFET endurance numbers do appear, read them against [[fefet-endurance-measurement-artifacts]]: on GF 28 nm devices at 300 K, cutting inter-pulse delay by four orders of magnitude raised apparent endurance by roughly four orders, and bipolar readout can show >1e8 cycles where unipolar readout closes the memory window much sooner (arXiv 2612.01721; single discrete devices, no arrays).
+
 ## Related
 
 - [[memristor-device-engineering]] — RRAM, the two-terminal alternative
@@ -85,3 +89,5 @@ That breakdown is the single most useful thing a follow-up could publish.
 - [[analog-training-nonidealities]] — what happens when you try to train on devices like these
 - [[../conflicts/snn-energy-payoff]] — the comparison-honesty standard this paper mostly meets
 - [[../viability-ledger]]
+- [[fefet-endurance-measurement-artifacts]] — protocol-dependence of FeFET endurance numbers
+- [[in2se3-graphene-fefet-retention-screening]] — measured retention on a 2D ferroelectric (α-In2Se3), cryogenic-stable, room-temperature unquantified

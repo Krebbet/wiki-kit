@@ -91,6 +91,10 @@ Both tools are open-sourced by the same lab — `github.com/Intelligent-Computin
 - Training energy is unevaluated, despite SATA being nominally a training accelerator.
 - Does the gap hold beyond CV workloads, on the sparse event-driven tasks neuromorphic is actually pitched for?
 
+## See also: chip-level accounting (2026-12-03)
+
+[[../benchmarks/spikebill-cost-simulator]] (arXiv 2611.39354) applies the same critique with a multi-chip Loihi 2-class model: three spiking transformers cost 30-78x their reported 45 nm estimates (10-26x floor), **simulated**, inference only. Different method (analytical chip model, not SATA/SpikeSim), same conclusion on omitted costs; no ANN comparison.
+
 ## Source
 
 - `raw/research/neuromorphic-commercial-viability/06-snn-energy-hardware-perspective.md` — "Are SNNs Truly Energy-efficient? — A Hardware Perspective", arXiv:2309.03388, Bhattacharjee, Yin, Moitra, Panda (Yale). Simulation-based; tier 2 (open harness, independent re-measurement of others' claims).
@@ -101,3 +105,4 @@ Both tools are open-sourced by the same lab — `github.com/Intelligent-Computin
 - [[../conflicts/snn-energy-payoff]] — Position B evidence
 - [[../benchmarks/neurobench]] — the standardised protocol that would replace ad-hoc estimation
 - [[../devices/memristor-array-integration-gap]] — the analog-overhead argument at the system boundary
+- [[../benchmarks/spikebill-cost-simulator]] — simulated chip-level cost of spiking transformers, same finding family

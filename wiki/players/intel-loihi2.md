@@ -116,6 +116,10 @@ This is now the most important practical fact on this page. Loihi 2's efficiency
 
 Three comparative claims on the community reference page — "up to 10× faster spike processing" than Loihi 1, "47×" more efficient spectrogram encoding via resonate-and-fire neurons, ">90×" computation reduction for event-camera optical flow — all lack stated baselines, workloads and measurement boundaries. They read as inherited from cited papers rather than independently reproduced.
 
+## Loihi 2 energy model: unpublished per-event energies
+
+Intel has not published Loihi 2 per-event energies. [[../benchmarks/spikebill-cost-simulator]] (arXiv 2611.39354, simulation only) models Loihi 2 as Loihi 1 per-event energies times a single factor s = 0.65 (range 0.33-1.0), fitted to one published PilotNet run, with 8-bit weights and an assumed 36 pJ chip-to-chip hop. It passes on PilotNet and LCA (fitted ratio 1.15) but under-predicts the N-DNS audio denoiser's dynamic power by 11-22x (0.16-0.31 mW vs published 3.48 mW); the authors blame omitted I/O and processor power (untested). *(synthesis)* This is partial support for the graded-spike caveat above: one scale factor does not transfer reliably, and any Loihi 2 energy figure from a model rests on a single calibration point.
+
 ## Open questions
 
 - What is Intel's replacement SDK, and when? What is "next generation Loihi"?
@@ -138,3 +142,5 @@ Three comparative claims on the community reference page — "up to 10× faster 
 - [[../chips/loihi2-persistent-monitoring]] — measured power on a 16-chip VPX system; the static-power finding
 - [[../benchmarks/neurobench]] — where Loihi 2 already appears as a system-track baseline
 - [[../viability-ledger]]
+- [[../benchmarks/spikebill-cost-simulator]] — simulated Loihi 2-class cost model; scaled, unpublished per-event energies
+- [[../weekly-briefs/2026-12-03]] — brought in by the 2026-12-03 weekly sweep

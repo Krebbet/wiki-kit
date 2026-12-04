@@ -1,7 +1,7 @@
 ---
 setup_approved: 2026-08-19
 seeded: false
-last_reviewed: 2026-11-26
+last_reviewed: 2026-12-03
 ---
 
 # Watchlist
@@ -18,6 +18,9 @@ Persistent radar for this wiki: things identified as worth tracking but not yet 
 
 ## Devices & materials
 
+- OTTER 2T1R TaOx RRAM in 28 nm CMOS (NCE, 2026-12-02, doi 10.1088/2634-4386/aec985) — measured co-integration; IOP capture abstract-only, find arXiv/PDF
+- Noise-enabled event-domain computing for memristive hardware (arXiv 2611.35442) — device noise as softmax/firing; measured vs simulated unclear
+- Spintronic vortex-MTJ extreme learning machine (NCE aec986, 2026-12-02) — simulation only; low priority
 - HippocamPEX (arXiv 2611.05415, 2026-11-05) / HippocamFLEX FPGA prototype (2610.40932) — mixed-signal hippocampal architecture; silicon not verified
 
 - Noh et al. ECRAM Tiki-Taka (Sci. Adv. eadl3350) — ⚠️ science.org hangs; array-scale ECRAM primary (single-device STP source now in [[devices/ecram-short-term-plasticity-neuron]])
@@ -64,6 +67,8 @@ Persistent radar for this wiki: things identified as worth tracking but not yet 
 
 ## Chips & systems
 
+- Weebit Matrix ReRAM in-memory-compute research kit (Weebit Nano, ~2026-11-25) — dev kit; ~80x power claim is third-party projection, boundary unstated
+- Sperm-whale always-on cochlea+FPGA SNN pipeline (NCE aeb826, 2026-11-30) — edge detection; field results unverified
 - ~~BrainChip Sept-quarter 4C~~ *(captured 2026-11-26)*
 - SpikePID (arXiv 2611.00104) — small SNN on low-resource FPGA, drift-chamber cluster counting; niche
 - IEDM 2026 (Dec 12–16) Neuromorphic & Novel Computing papers / ISSCC 2027 (Feb 14–18) program — not yet public
@@ -108,6 +113,9 @@ Persistent radar for this wiki: things identified as worth tracking but not yet 
 
 ## Algorithms & toolchains
 
+- NIR2FPGA: NIR to FPGA dataflow compiler (arXiv 2612.04296) — toolchain; results unread
+- SPARC task-free class-incremental SNN learning, local rule (arXiv 2611.38823) — simulation only
+- Calcium-based Hebbian STDP rule (NCE ae978d, 2026-11-27) — local rule, likely simulation
 - Frequency-selective spiking reservoirs with resonate-and-fire neurons (arXiv 2610.37906) — reportedly beats LIF reservoirs on ten benchmarks; no hardware evidence
 - RobustNCL fault-tolerant neuromorphic continual learning (arXiv 2610.31954) — injected faults, simulation
 
@@ -147,6 +155,7 @@ Persistent radar for this wiki: things identified as worth tracking but not yet 
 
 ## Benchmarks
 
+- OpenEVA event-based asynchronous network benchmark (arXiv 2612.00784) — software benchmark; release unconfirmed
 - ANTShapes: event-based neuromorphic object classification benchmark dataset (arXiv:2608.27150) — new dataset, modest novelty, NeuroBench-adjacent
 - NeuroBench 2.4.0 (2026-11-10) — adds Keyword FSCIL leaderboard entry SNN-CL2N; changelog only, no numbers
 
