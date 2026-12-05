@@ -180,3 +180,9 @@ The theme's load-bearing contribution to the skeleton: **the student's condition
 
 - [[vopd-verifiable-opd]] (2611.30325): verifier-teacher correlation sets OPD extrapolation strength; ~1 pt over ExOPD, most groups fall back
 - [[../../weekly-briefs/2026-11-27]] — brought in by the 2026-11-27 weekly sweep
+
+## Update 2026-12-04 (weekly-brief)
+
+- [[thinking-switches-tra]] (2611.38946): thinking-switch account of OPSD. Clip-OPSD is gradient-equivalent to forward-KL toward a student-biased target, so it moves the student away from the teacher and lengthens reasoning; TRA ($r \propto p^2/q$) makes this explicit, +27 to +47 pp AIME24 Avg@16 on Qwen3 non-thinking mode at 3.8-5.6x length. Irrelevant privileged solutions give the same shifts, so privileged content acts as a control signal. A further angle on the OPD/OPSD mechanism debate alongside [[privileged-info-opsd]] and [[opsa-teacher-free-self-adaptation]]
+- Soft tension with [[opsd-compresses-rlvr]] on length direction: Clip-OPSD lengthens and improves accuracy, only unclipped forward-KL compresses. Likely a setting difference (non-thinking base vs post-RLVR; clipped vs unclipped); no ruling. Caveats: Fig. 1 vs Table 4 numbers disagree, single seed, checkpoint selection on eval, no length-control baseline
+- [[../../weekly-briefs/2026-12-04]] — brought in by the 2026-12-04 weekly sweep

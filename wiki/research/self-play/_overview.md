@@ -155,3 +155,9 @@ Editorial synthesis. All claims trace to [[spag]], [[sqlm]], [[spice]], [[unders
 - [[../../weekly-briefs/2026-07-31]] — brought in by the 2026-07-31 weekly sweep ([[skill-self-play]])
 - [[self-play-pretraining-zero-data]] — 13th proposer-reward shape, first at the pretraining-from-random-init stage
 - [[../../weekly-briefs/2026-09-25]] — brought in by the 2026-09-25 weekly sweep
+
+## Update 2026-12-04: OPSE adds a consensus-gated hint-induced-divergence proposer reward
+
+[[../teacher-student-rl/opse-zero-data-self-evolution]] (arXiv:2612.00577) extends the zero-data proposer family (AZR, [[r-zero]], G-Zero) with a proposer that writes a problem plus a teacher-only hint, rewarded by hint-induced teacher-student KL gated on majority-answer preservation/strengthening (label-free, verifier-free). The student then learns by on-policy self-distillation, not RL. Evidence for the proposer-critical framing: with no synthesizer training the pipeline already gains +1.9 avg (Qwen3-4B), and training the proposer adds +1.4 more (59.0); dropping the KL term falls back to 57.7. Against R-Zero, which falls below the base checkpoint in the authors' reproduction (-0.4 / -0.7 / -1.1 avg). Gains are mostly few-attempt reliability (pass@256 +0.9), consistent with the Invisible-Leash reading ([[invisible-leash]]). Candidate for the next numbered shape in [[../synthesis/proposer-reward-shapes]].
+
+- [[../../weekly-briefs/2026-12-04]] — brought in by the 2026-12-04 weekly sweep

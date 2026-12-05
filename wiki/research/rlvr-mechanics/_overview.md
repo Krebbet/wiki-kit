@@ -100,3 +100,8 @@ The cluster gives Position A in [[../../conflicts/invisible-leash-vs-spiral-tran
 - [[rl-recovered-from-rollouts]] (2611.33102): SFT on unfiltered, ordered RL rollout archives recovers online RLVR; offline PG replay drifts
 - [[rl-recovers-corrupted-sft]] (2611.26756): saturated GRPO erases corrupted-SFT damage on OLMo-2-1B/GSM8K; form-only-beats-gold claim unreplicated
 - [[../../weekly-briefs/2026-11-27]] — brought in by the 2026-11-27 weekly sweep
+
+## Update 2026-12-04 (weekly-brief)
+
+- [[pspo-proper-scoring]] (2611.37158): pass@1 = 1/2 Brier + 1/2 $\sum_a q(a)^2$; the second term is label-free sharpening, which GRPO-style RLVR mostly optimises, so minority-correct answers collapse and pass@k stalls. Four-layer error split (L1 temperature, L2 mode, L3 minority-correct, L4 unsampled) puts the online-RL boundary at L3 vs L4. Evidence is simulation plus a 150-step GRPO diagnostic on Qwen2.5-1.5B; PSPO is not trained on a real LLM
+- [[../../weekly-briefs/2026-12-04]] — brought in by the 2026-12-04 weekly sweep

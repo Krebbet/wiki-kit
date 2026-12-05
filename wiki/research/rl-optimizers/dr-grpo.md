@@ -77,3 +77,7 @@ Dr. GRPO's unbiased objective is the correct base for single-sample concept-lear
 - [[dapo]] — independent convergent fix: Token-Level Policy Gradient Loss
 - [[../single-sample-rl-finetuning/deepseek-r1]] — R1-Zero setting this paper critically examines
 - [[gspo]]
+
+## Update 2026-12-04: leave-one-out baseline and sharpening bias (PSPO)
+
+[[../rlvr-mechanics/pspo-proper-scoring]] (2611.37158) treats Dr.GRPO as the $\kappa=1$ endpoint of PSPO: its reward carries the full label-free sharpening term $q(a)$ (weight 1). The group-mean baseline also leaves a residual sharpening bias of weight $1/(G-1)$ (Thm 2), removable with a leave-one-out advantage (unbiased for $G\ge3$, no std normalisation). The paper argues std division makes the objective improper (GRPO label-free part $\sqrt{q/(1-q)}$). Evidence is simulation plus a 150-step GRPO diagnostic at 1.5B; PSPO itself is untested on a real LLM.

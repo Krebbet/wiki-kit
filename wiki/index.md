@@ -85,6 +85,7 @@ Research wiki for the development of a novel fine-tuning method for small LLMs (
 | [[research/rlvr-mechanics/rl-recovered-from-rollouts]] | Sheng, Gu et al. (arXiv:2611.33102, 2026-11-27 sweep) — SFT on unfiltered, ordered RL rollout archives recovers online RLVR; offline PG replay drifts; last batches often suffice |
 | [[research/rlvr-mechanics/rl-recovers-corrupted-sft]] | Misra et al. (arXiv:2611.26756, 2026-11-27 sweep) — saturated GRPO erases corrupted-SFT damage (OLMo-2-1B, GSM8K); form-only-beats-gold claim unreplicated |
 | [[research/rlvr-mechanics/blind-spots-travel-judge-rewards]] | arXiv:2611.25191 (2026-11-20 sweep) — structured-judge false rejections generalise by category, so judge blind spots travel to the policy; judge-free own-vote reward as alternative |
+| [[research/rlvr-mechanics/pspo-proper-scoring]] | PSPO (arXiv:2611.37158, 2026-12-04 sweep) — pass@1 = ½ Brier + ½ Σq² so GRPO mostly applies a label-free sharpening term; Brier-only reward with LOO baseline; simulation + 150-step 1.5B diagnostic only |
 
 ### Process reward models
 
@@ -221,6 +222,9 @@ Research wiki for the development of a novel fine-tuning method for small LLMs (
 | [[research/teacher-student-rl/agentic-opd-react-patterns]] | arXiv:2611.19244 (2026-11-20 sweep) — agentic OPD transfers ReAct patterns, with negative transfer (tau2 41.5→6.6); signed-Delta token selection beats advantage/random masking |
 | [[research/teacher-student-rl/mrpd-replay-consolidation]] | MRPD (arXiv:2611.24059, 2026-11-20 sweep) — ordered replay of expert logs plus dense reverse-KL; matches MOPD at ~1/3 cost; distillation term adds ~0.5–1 pt over PG/SFT/RAFT on identical logs |
 | [[research/teacher-student-rl/vopd-verifiable-opd]] | VOPD (arXiv:2611.30325, 2026-11-27 sweep) — verifier-teacher correlation scales OPD extrapolation per group; ~1 pt over ExOPD, ~65% of groups fall back |
+| [[research/teacher-student-rl/abstention-opsd]] | AbstentionOPSD (arXiv:2611.36016, 2026-12-04 sweep) — one unlabeled unanswerable prompt + 10 reverse-KL self-distillation steps lifts Qwen3-4B/8B abstention to 86.6/87.4; only +0.6 over oracle-filtered 672-sample regime, no seed variance, 1.7B regresses |
+| [[research/teacher-student-rl/thinking-switches-tra]] | Thinking-switches / TRA (arXiv:2611.38946, 2026-12-04 sweep) — Clip-OPSD gain read as pushing student away from teacher, lengthening reasoning, not knowledge transfer; +27–47 pp AIME24 in non-thinking mode; paper has internal number mismatches |
+| [[research/teacher-student-rl/opse-zero-data-self-evolution]] | OPSE (arXiv:2612.00577, 2026-12-04 sweep) — GRPO synthesizer writes problems + teacher-only hints, consensus-gated KL reward; zero external data, +1.5–3.3 avg in one round; idea-level hints beat full solutions |
 
 ### RL optimisers
 
@@ -269,6 +273,7 @@ Research wiki for the development of a novel fine-tuning method for small LLMs (
 | [[research/catastrophic-forgetting/capability-drift-multilingual-post-training]] | Saksena et al. (arXiv:2611.15717, 2026-11-13 sweep) — GRPO on multilingual MoE: +36 MATH (95% boxed-emission) but -19 F1 on unrewarded Indic extraction; judge round collapses extraction again; reward-free distillation from earlier checkpoint restores it |
 | [[research/catastrophic-forgetting/curvdelta-curvlora]] | CurvDelta/CurvLoRA (arXiv:2611.24654, 2026-11-20 sweep) — K-FAC low-curvature delta with a forgetting-preservation bound |
 | [[research/catastrophic-forgetting/tune-for-retention-sft]] | Joshi, Srebro, Malach (arXiv:2611.34579, 2026-11-27 sweep) — retention-aware lr/batch selection makes SFT competitive with on-policy SDFT |
+| [[research/catastrophic-forgetting/endogenous-forgetting-rl-replay]] | Endogenous forgetting in RL post-training (arXiv:2611.35529, 2026-12-04 sweep) — on-policy RL erodes attained per-prompt successes on a fixed prompt set; correct-trajectory replay cuts it; ordered-SFT on rollouts forgets more than shuffled |
 
 ### MoE via delta/LoRA adapters (new theme 2026-05-16)
 

@@ -53,3 +53,19 @@ This paper complicates both positions in the wiki's open [[../../conflicts/opsa-
 - [[sequential-opd-then-rl]] / [[tgopd-verify-before-distill]] — same 2026-09-11 conflict-cluster papers; this source's checkpoint-selection-confound warning (Fig. 5) is a methodological point relevant to evaluating claims across that whole cluster
 - [[../../conflicts/opsa-vs-opd-pattern-transfer]] — extended this week with this paper's dual complication of both positions
 - [[../../weekly-briefs/2026-09-18]] — brought in by the 2026-09-18 weekly sweep
+
+## Update 2026-12-04: self-generated hints vs reference solutions
+
+[[opse-zero-data-self-evolution]] (arXiv:2612.00577) gives independent evidence that reference solutions are weak privileged information for OPSD, and that idea-level hints are better:
+
+| Setting | Result |
+|---|---|
+| OPSD on curated DeepMath (reference solutions), Table 1 Avg vs base | Qwen3-4B -0.1, OLMo-3-7B -0.1, Ministral-3-8B -4.5 |
+| Same ~1,600 problems, Qwen3-4B, teacher sees full solution ending in majority answer | 55.7 -> 53.5 by step 200 (below base on all benchmarks) |
+| Teacher sees majority answer only | peaks 58.2 |
+| Teacher sees synthesizer-written idea-level hint | peaks 59.0 |
+
+Reading: consistent with the small, model-dependent teacher-reference value found here; a full solution commits the teacher to one route, whereas a hint can be applied to the student's partial solution. The OPSE paper also cites Qiu & Agarwal (arXiv:2611.16064, privileged information does not guarantee privileged guidance) on the same theme.
+
+- [[opse-zero-data-self-evolution]] — source page
+- [[../../weekly-briefs/2026-12-04]] — brought in by the 2026-12-04 weekly sweep

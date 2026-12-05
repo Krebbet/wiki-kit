@@ -1107,3 +1107,7 @@ Autonomous sweep. 5 captures from `raw/research/weekly-2026-11-20/` (full text v
 ## [2026-11-27] weekly-brief | 2026-11-27 sweep
 
 Autonomous sweep. 5 captures from `raw/research/weekly-2026-11-27/` (full text via pymupdf; some references/appendices skipped in summaries): `rlvr-mechanics/rl-recovered-from-rollouts` (2611.33102), `rlvr-mechanics/rl-recovers-corrupted-sft` (2611.26756), `catastrophic-forgetting/tune-for-retention-sft` (2611.34579), `teacher-student-rl/vopd-verifiable-opd` (2611.30325), `in-context-learning-theory/weight-space-programming-task-vectors` (2611.26841). Extended `on-policy-forgetting-vs-lr-confound` and `fest-tuned-rl-vs-demonstration-necessity` (both stay open). 10 watchlist additions; 1 source added to reference-sources.
+
+## [2026-12-04] weekly-brief | 2026-12-04 sweep
+
+Autonomous sweep. 5 captures from `raw/research/weekly-2026-12-04/` (pymupdf full text; appendices partly unread in summaries; 2 captures have broken figure refs): `teacher-student-rl/abstention-opsd` (2611.36016), `teacher-student-rl/thinking-switches-tra` (2611.38946), `catastrophic-forgetting/endogenous-forgetting-rl-replay` (2611.35529), `teacher-student-rl/opse-zero-data-self-evolution` (2612.00577), `rlvr-mechanics/pspo-proper-scoring` (2611.37158). Two open conflicts extended (opsa-vs-opd-pattern-transfer, adrs-vs-opsd-compaction); soft tensions with opsd-compresses-rlvr and wrong-votes-right-gradients noted in page text only. 10 watchlist additions.

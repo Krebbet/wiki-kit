@@ -59,3 +59,7 @@ This paper's mechanism assumes genuine progressive teacher-student distributiona
 - [[tgopd-verify-before-distill]] — 2026-09-11 sibling capture, same conflict extension
 - [[../../conflicts/opsa-vs-opd-pattern-transfer]] — extended with this paper's evidence
 - [[../../weekly-briefs/2026-09-11]] — brought in by the 2026-09-11 weekly sweep
+
+## Update 2026-12-04: single-query self-distillation with a context-prompted teacher (AbstentionOPSD)
+
+[[abstention-opsd]] (arXiv:2611.36016) takes the one-query OPD regime to a different corner: the teacher is the *same* frozen model plus a two-sentence abstention instruction, the task is calibrated abstention rather than math/code accuracy, and training is **10 steps** (320 rollouts) instead of hundreds. On Qwen3-4B it reaches 86.6 on TEST-744 vs 82.8 for a 1,120-sample epoch, but only +0.6 over the oracle-filtered unanswerable-only regime (86.0), has no seed variance, and regresses at 1.7B (73.1 vs 75.5 +Prompt). Like this page's content-light finding, the input's role is partly to start the behavior: zero-math epistemic templates average 80.7 +/- 3.6, though a solvable twin of the training prompt does nothing (about base). Related: [[../../weekly-briefs/2026-12-04]].

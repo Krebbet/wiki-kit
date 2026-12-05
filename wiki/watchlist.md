@@ -52,6 +52,10 @@ Persistent radar for this wiki. Populated by `/weekly-brief` (up to 10 entries p
 
 ## Teacher-student RL
 
+- OPSD without verified privileged information (arXiv:2611.35936) — privileged-trajectory correctness mostly inconsequential; pairs with thinking-switches
+- OPSD activation offset (arXiv:2612.04920) — recentering thinking models fixes OPSD degradation
+- Student Decisions Also Matter in OPD (arXiv:2612.01081) — Selective Self-Anchoring protects already-solved tokens
+- Proximity over Strength in OPD (arXiv:2611.38593) — best teacher assigns high log-prob to student's reasoning
 - M3OPD-Reasoner (arXiv:2611.23034) — open multi-teacher OPD recipe, code released
 - AutoMaster / Skill-FT (arXiv:2611.26510) — skills-in-teacher-prompt SFT; code RUCAIBox/AutoMaster
 - Rethinking On-Policy Distillation (arXiv:2604.13016) — necessary conditions for OPD success; mechanistic phenomenology
@@ -131,6 +135,7 @@ Persistent radar for this wiki. Populated by `/weekly-brief` (up to 10 entries p
 
 ## Test-time training and curriculum
 
+- Thompson-sampled curriculum for GRPO (arXiv:2611.39369) — pre-rollout prompt selection avoids zero-variance groups
 - TTPO (arXiv:2608.27448) — test-time policy optimization; policy-optimization variant applied at inference time, loose GRPO-family adjacency
 - Test-Time Curricula for Targeted RL (TTC-RL, arXiv:2510.04786) — automatic task-specific test-time curricula; 1.8× AIME25; ICLR 2026 re-surfacing
 - VCRL (arXiv:2509.19803) — variance-based curriculum RL; gradient variance as difficulty signal; GRPO-compatible
@@ -195,6 +200,8 @@ Persistent radar for this wiki. Populated by `/weekly-brief` (up to 10 entries p
 
 ## Continual fine-tuning and forgetting
 
+- CFA content-free anchors (arXiv:2611.39202) — single-domain RL collapses held-out capability; anchors mitigate
+- Over-Amplified Directions in LoRA/full FT forgetting (arXiv:2612.03595) — scaling update toward pretrained weights reduces forgetting
 - CoLiR (arXiv:2611.25989) — policy-improvement-guided replay for continual RL
 - Represented but Misread (arXiv:2611.26584) — post-training changes readout, not representation; forgetting-relevant
 - Chain-of-Experience (arXiv:2608.18027) — continual-improvement framing for LLMs via accumulated experience chains; uncertain forgetting-relevance, flagged for follow-up
@@ -213,6 +220,9 @@ Persistent radar for this wiki. Populated by `/weekly-brief` (up to 10 entries p
 
 ## RLVR mechanics (cont.)
 
+- RLVR entropy-dynamics collapse (arXiv:2611.36306) — collapse follows sharp entropy rise; workshop paper
+- RLVR makes old answers more common (arXiv:2612.03956) — MATH-Perturb memorization signal; code released
+- 30 Countdown runs, small-model RLVR (arXiv:2612.04560) — seed variance up to 52 points on 1.5B
 - Budget Internalization (arXiv:2611.26172) — fixed-budget RLVR; compute-budget framing
 - Regularized Score Centering (arXiv:2611.21791) — stabilises asynchronous RL training
 - Evidence-Based Credit Assignment, ECA (arXiv:2611.23824) — credit assignment variant for RLVR
@@ -268,6 +278,7 @@ Persistent radar for this wiki. Populated by `/weekly-brief` (up to 10 entries p
 
 ## Related
 
+- [[weekly-briefs/2026-12-04]] — most recent weekly sweep (5 captures: AbstentionOPSD, thinking-switches TRA, endogenous forgetting, OPSE, PSPO; 10 watchlist additions)
 - [[weekly-briefs/2026-11-27]] — most recent weekly sweep (5 captures: rollout-replay recovery, corrupted-SFT recovery, retention-tuned SFT, VOPD, weight-space task vectors; 10 watchlist additions)
 
 - [[weekly-briefs/2026-10-16]] — most recent weekly sweep (5 captures: OPD skill-vs-knowledge, Semi-OPD, RLVR OOD answer-format, thinking leakage, majority-vote gradient coherence; 10 watchlist additions)

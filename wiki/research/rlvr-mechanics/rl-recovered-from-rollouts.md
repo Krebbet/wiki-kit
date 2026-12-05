@@ -51,3 +51,17 @@ Evidence that the learnable content of an RLVR run is a data distribution that S
 - [[../self-improvement/star]] — contrast: STaR filters to correct samples
 - [[../self-play/invisible-leash]]
 - [[../../weekly-briefs/2026-11-27]] — brought in by the 2026-11-27 weekly sweep
+
+## Update 2026-12-04: ordering and forgetting (weekly-brief)
+
+[[../catastrophic-forgetting/endogenous-forgetting-rl-replay]] (2611.35529) also runs SFT on RL rollouts in generation order vs shuffled, and finds the opposite ranking on retention. Not a direct contradiction; the setups differ:
+
+| | This page (2611.33102) | Endogenous forgetting (2611.35529) |
+|---|---|---|
+| Data | all rollouts, unfiltered (incl. incorrect) | positive-advantage trajectories only (Table 5: also with all-correct groups kept) |
+| Metric | endpoint gap to the online run | $F^{unrec}$ (per-prompt loss vs best earlier pass@1), pass@1, pass@64 |
+| Order result | chronological best, shuffled middle, reverse worst | Ordered: higher $G^{att}$ but higher $F^{unrec}$; lower pass@1 in 4/6 and pass@64 in 5/6 vs Shuffled |
+
+- This page's ordering claim is about matching the online trajectory (which itself exhibits endogenous forgetting); the other measures how much of what was ever attained is retained, and favours shuffling or replay. Matching the online curve is therefore not the same as being the best retained model *(synthesis)*.
+- Open: no head-to-head on the same archive. Unfiltered vs filtered data and the metric may each explain the difference.
+- [[../../weekly-briefs/2026-12-04]] — brought in by the 2026-12-04 weekly sweep

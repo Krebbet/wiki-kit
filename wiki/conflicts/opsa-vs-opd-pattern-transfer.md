@@ -104,3 +104,8 @@ Two soft datapoints, neither settling the dispute:
 - [[../research/teacher-student-rl/agentic-opd-react-patterns]] (2611.19244) — signed-Delta token selection beats advantage and random masking, and the student's ask-call pattern is not a copy of the teacher's behaviour. Bears on what OPD transfers. No ruling.
 - [[../research/teacher-student-rl/mrpd-replay-consolidation]] (2611.24059) — on identical expert logs the distillation term adds ~0.5–1 pt over PG/SFT/RAFT; small but consistent. No ruling.
 - [[../weekly-briefs/2026-11-20]] — extended by the 2026-11-20 weekly sweep
+
+## Update 2026-12-04 (weekly-brief)
+
+- [[../research/teacher-student-rl/thinking-switches-tra]] (2611.38946) — Position A flavour on content: irrelevant privileged solutions reproduce TRA's gains and likelihood shifts (>91% same-direction), so privileged content acts as a thinking switch, not transferred knowledge. Caveats: OPSD-specific (self-teacher), shown for TRA only, not OPSA's noisy/teacher-free ablation, and a strong external teacher with privileged solutions does worse than without (51.2 vs 53.6), so it does not address cross-model pattern transfer. Another non-exclusive mechanism (length-direction control). No ruling.
+- [[../weekly-briefs/2026-12-04]] — extended by the 2026-12-04 weekly sweep
