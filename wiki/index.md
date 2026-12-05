@@ -19,6 +19,7 @@ Catalog of all pages in this wiki. Updated on every ingest.
 
 | Page | Summary |
 | [[looptitan]] | arXiv:2611.34821. Matched-budget controls: parameter revisit buys ~nothing in an MoE; gains from shape, residual scaling, compute; Muon matters more. |
+| [[recurloop-transformer]] | arXiv:2612.03907. Looped Transformer with cross-token state feedback; claims 2.39x FLOP efficiency over Looped at 113M-1.3B, 55.65 ten-task mean vs Qwen3.5-2B-Base 53.60. Weak tension with [[looptitan]]. |
 | [[mixture-of-loops-transformer]] | arXiv:2611.34923. Cross-loop KV reuse; beats OLMo3 at equal tokens (not equal compute, 2.01x at 700M). |
 | [[loopback-transformer]] | arXiv:2611.07226. Looped-Transformer residual aggregation (decayed per-block updates + parameter-free attention); beats matched-depth Transformers on ClimbMix with 40-75% of params; beats Hyperloop/mHC by 0.005-0.011 nats. |
 | [[multi-branch-transformer]] | arXiv:2611.19800. Parallel full-block branches with Joint-KV; claims 1.16-1.26x compute-equivalent quality, 19-34% less KV cache, up to 51.4% faster decode. No code link seen. |
@@ -61,6 +62,8 @@ Catalog of all pages in this wiki. Updated on every ingest.
 
 | Page | Summary |
 | [[verifiable-opd]] | arXiv:2611.30325. OPD teacher reward weighted by per-group teacher-verifier correlation; ~+1 over fixed ExOPD, no seeds. |
+| [[reward-undetected-violations]] | arXiv:2612.04113. Theory-only: reward = success minus detected violations favors undetected violations and motivated reasoning; context-splitting defeats alignment training. No experiments. |
+| [[pocketrl]] | arXiv:2611.37942. ActGRA + BF16 with 4-bit rounding remainder cuts persistent memory 84% (113 to 18 GiB); 7B RLVR on one RTX 5090 for $4.71, 43.0 math avg (self-reported). |
 | [[steering-vectors-rl-dit]] | arXiv:2611.26627. Fixed per-block steering vectors fitted by velocity matching recover 90-96% of RL reward gain on six image DiTs; RL post-training of DiTs ≈ constant shift. |
 | [[regularized-score-centering]] | arXiv:2611.21791. Reverse-KL penalty added to score centering stabilizes async/off-policy RL; best on six agentic benchmarks, +14.3% AppWorld. |
 | [[deletion-tuning]] | arXiv:2611.10866. Learned binary mask zeroing <0.05% of gate weights matches full fine-tuning under GRPO/SFT/SDFT; 0.5–30 MB adapters, less forgetting. Code released. |
@@ -117,6 +120,7 @@ Catalog of all pages in this wiki. Updated on every ingest.
 
 | Page | Summary |
 |---|---|
+| [[platonic-reasoning]] | arXiv:2611.41696 (Balestriero, LeCun). One linear map fit on ~10 pairs aligns a frozen encoder to a text-only Platonic JEPA; 109M model reaches .188 mutual-10NN with DINOv2-g, above all 30 LMs tested (best .169). |
 | [[lejepa]] | Balestriero & LeCun: JEPA training objective enforcing isotropic-Gaussian embeddings via sliced characteristic-function regularizer (SIGReg). Removes stop-gradient, EMA teacher, predictor, register tokens. ViT-H/14 79% IN-1K linear probe. ~50 LOC. |
 | [[vision-banana]] | Google DeepMind (arXiv:2604.20329). Lightweight instruction-tuning of Nano Banana Pro on a small vision-task mix recasts segmentation / metric depth / surface normals as decodable RGB outputs. Zero-shot SOTA: beats SAM 3 (Cityscapes mIoU 0.699 vs 0.652), Depth Anything V3 (avg δ1 0.929 vs 0.918, no intrinsics), Lotus-2 normals — without sacrificing generation quality. |
 
@@ -124,6 +128,7 @@ Catalog of all pages in this wiki. Updated on every ingest.
 
 | Page | Summary |
 | [[recursive-collective-intelligence]] | arXiv:2611.32606. Equal-token-budget ladder for agent teams (vs vote, pass@n); label-free group generations; several gains on selection sets. |
+| [[freehand-minimal-harness]] | arXiv:2612.02442. Bash-only harness with editable transcript + cost meter beats first-party harnesses by +5.1 pp at 49% lower cost; loses on weaker models. Open tension with [[memoharness]]. |
 | [[resolution-hypothesis]] | arXiv:2611.23068. 1,030-run audit: agent-evolution stalls on noisy selection (~48.6% pairwise), not proposals; reported margins within run noise. |
 | [[co-cheating-crossfit]] | Co-cheating (shared wrong answers rewarded as agreement) in self-evolving search agents; CrossFit's source-level fold cross-fitting halves false agreement, +8-9 pts on Qwen3.5-4B/9B (arXiv:2609.39102). |
 |---|---|

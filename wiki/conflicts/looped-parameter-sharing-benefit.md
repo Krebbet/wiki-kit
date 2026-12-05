@@ -23,7 +23,11 @@ LoopTitan's matched-budget control relies on MoE sparsity and has no dense analo
 ## Resolution rule
 A dense looped design must beat an unshared model at matched training FLOPs, with a tuned baseline under at least two optimizers (including Muon) and multiple seeds. Until then, scope Position B claims to "per stored parameter at equal executed depth" and do not generalise Position A beyond MoE.
 
+## Update 2026-12-05
+[[recurloop-transformer]] (arXiv:2612.03907) adds a weight-sharing looped design (cross-token state feedback) claiming 2.39x FLOP efficiency over standard Looped baselines. Not yet tested under LoopTitan's matched-budget, multi-optimizer protocol; treat as unrefuted Position B evidence pending that control.
+
 ## Related
+- [[recurloop-transformer]]
 - [[looptitan]]
 - [[loopback-transformer]]
 - [[hyperloop-transformers]]

@@ -486,3 +486,28 @@ Papers and projects referenced in radar-2026-04 summaries that *would* deserve t
 ## Infrastructure (continued — weekly-brief 2026-11-28)
 
 - **Looped Models are Fast Multi-Token Predictors (Floodgates) (https://arxiv.org/abs/2611.33896)** — Shallow-loop parallel drafter for self-speculative decoding; up to 7.5x lossless speedup; alphaXiv. *(weekly-brief 2026-11-28.)*
+
+## RL / post-training (continued — weekly-brief 2026-12-05)
+
+- **EnvOpt: Closed-Loop Environment Optimization for Agent Post-Training (https://arxiv.org/abs/2611.41901)** — Optimizes the training environment in closed loop alongside the agent; HF 97; code (microsoft/EnvOpt). *(weekly-brief 2026-12-05.)*
+- **More Informed Teachers, Less Reliable Supervision (https://arxiv.org/abs/2611.36826)** — Gold-evidence teacher can lower on-policy distillation quality in RAG; bears on [[verifiable-opd]]. *(weekly-brief 2026-12-05.)*
+- **Maco-RL: Mixed-Task RL for Agents (https://arxiv.org/abs/2611.34703)** — Quota scheduling and Tri-Buffer sampling; HF 43; code. *(weekly-brief 2026-12-05.)*
+- **Grounded Policy Learning for Computer Use Agents (https://arxiv.org/abs/2612.04357)** — Counterfactual screenshot pairs as reward; HF 38; code. *(weekly-brief 2026-12-05.)*
+
+## Self-improving agents (continued — weekly-brief 2026-12-05)
+
+- **BaseRSI (https://arxiv.org/abs/2611.24578)** — Internalizes training-free VLM harness gains into weights via block-wise edits; HF 80; code; relates to [[weight-space-programming]]. *(weekly-brief 2026-12-05.)*
+- **MemRSI (https://arxiv.org/abs/2611.36706)** — Recursive policy-harness evolution for memory agents; +8.6 judge points; HF 36. *(weekly-brief 2026-12-05.)*
+
+## Benchmarks & evaluation (continued — weekly-brief 2026-12-05)
+
+- **EvalOpt: Evolving Evaluators for Open-Ended Tasks (https://arxiv.org/abs/2612.02431)** — Evolves evaluators with base weights fixed; HF 70; code (microsoft/EvalOpt). *(weekly-brief 2026-12-05.)*
+- **Fantastic ML Discoveries and Where to Find Them (https://arxiv.org/abs/2612.03329)** — 48 expert-verified ML research tasks where frontier-LLM methods often beat human SOTA; HF 30, alphaXiv 161 likes; code. *(weekly-brief 2026-12-05.)*
+
+## Self-supervised learning (continued — weekly-brief 2026-12-05)
+
+- **Scaling Laws for End-to-End LeVJEPA Pretraining (https://arxiv.org/abs/2612.06223)** — Video JEPA scaling laws, 5.5M–1.01B encoders, ~170k h video; favors model size over data; alphaXiv 32 likes. *(weekly-brief 2026-12-05.)*
+
+## Architectures & sequence models (continued — weekly-brief 2026-12-05)
+
+- **Native Scalable Memory Models with Transformers (MeT) (https://arxiv.org/abs/2611.37432)** — Separately scalable recurrent visual memory; HF 67; code (hustvl/MeT). *(weekly-brief 2026-12-05.)*
