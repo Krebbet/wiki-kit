@@ -134,3 +134,7 @@ A later controlled study of unconstrained self-revision on ARC-AGI-3 (arXiv 2610
 - [[patterns/moss-production-self-evolution]] — production counterpart; same LLM-driven harness-evolution loop, failure-batch signal instead of benchmark, full container-swap deployment lifecycle. MOSS rewrites harness source code where AHE evolves discrete harness components.
 - [[patterns/harness-self-evolution-survey]] - dedicated survey/framework for harness self-evolution; source of the four-claim evaluation lens above.
 - [[evaluation/harness-adaptation-gap-arc-agi-3]] - held-out generalization caveats for self-evolved harnesses
+
+## See also (2026-12-06)
+
+- [[patterns/freehand-minimal-harness]] — counter-position: removing presets helps frontier models, where AHE adds evolved components (see [[conflicts/harness-minimalism-vs-scaffolding]])

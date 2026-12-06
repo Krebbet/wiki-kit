@@ -143,6 +143,12 @@ Limits: the LongMemEval margin is 0.13 (a tie), Full-context beats RAW-RAG by ab
 
 [[memory/forge-decision-context]] (NeurIPS 2026 listing) reports that behavioral corrections are followed reliably when compiled into imperative RULE directives injected at decision points (95% compliance) but unreliably as raw retrieved text (55%). This is a *use-time format* argument, distinct from the storage-time extraction debate: it can coexist with verbatim-first storage if compilation happens at read/inject time. Self-built benchmark (71 scenarios), abstract-only; status stays OPEN.
 
+## Agentic search over raw event logs (2026-12)
+
+[[memory/event-log-agentic-search]] (Hatchery blog, 2026-12-02; vendor self-run, collect-but-confirm) reports that an agent running SQL/FTS5 over an immutable raw event log matches or beats Mem0 and Graphon on DolphinBench (85.7% at $4.73 vs Mem0 70.7% at $96.21) and scores 94.6% / 92.2% on LongMemEval V1 (V2 79.8%, slightly behind a grep baseline at 81.2%). Its new contribution is a **model-strength axis**: a consolidated "dreaming" wiki helps weaker models (+0.227 Sonnet 5.5, +0.134 Haiku 5.5) but is about neutral on the strongest (+0.039 to -0.011), and the raw-log advantage grows with model tier and context (Luna-to-Sol gain +6.4 at 100K to +13.8 at 10M tokens). Consolidation therefore looks like a scaffold for weaker readers, not a universal gain.
+
+This is a scope refinement, not a refutation of extraction: the regime is frontier models with agentic tool use, not the budget-constrained setting where [[memory/evomembench]] finds extraction retaining lift. Caveats: leaderboard model names differ from scaling-run models, competitor numbers look borrowed, and the proposed L0/L1/L2 cache/index/log design has no results. **Status remains OPEN.**
+
 ## Status — why this is OPEN
 
 A direct empirical comparison would require:
@@ -185,3 +191,4 @@ No such comparison exists in the captured sources. Until one does, the wiki keep
 - [[memory/evomembench]] — 2026-05-25; second independent empirical data point for no-extraction pole on knowledge tasks; first direct evidence that extraction-based methods retain lift on execution tasks at constrained context budgets — refines the conflict's "Query type" axis.
 - [[evaluation/learn2play-bench]] - 2026-10; experience-learning benchmark where raw histories beat reflection/rule-extraction on Kimi K3 but not uniformly across backbones; adds task-type and backbone-dependence axes.
 - [[memory/raw-rag-baseline]] - 2026-10-25; author-run matched-benchmark evidence for the verbatim pole (raw dense+rerank beats 12 memory systems in 6 of 7 settings; adding extraction hurts); adds coverage-vs-utilization axis.
+- [[memory/event-log-agentic-search]] - 2026-12-06; vendor self-run evidence for raw-log agentic search; adds a model-strength axis (consolidation helps weak models, neutral on strong).

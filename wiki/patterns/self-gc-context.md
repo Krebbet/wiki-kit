@@ -81,3 +81,7 @@ Self-GC mitigates these via planner prompt rules (exclude live handles, instruct
 - [[context-folding]] — AgentFold performs proactive context folding for web agents; Self-GC extends folding with typed lifecycle actions and harness-enforced sidecar recovery
 - [[patterns/effective-harnesses]] — Self-GC's failure taxonomy directly names "compaction isn't sufficient" failure modes that harness design must guard against
 - [[patterns/agentic-harness-engineering]] — Self-GC is implemented as a harness-portable context-engine hook; requires only turn/tool-span boundary exposure from the harness
+
+## See also (2026-12-06)
+
+- [[patterns/freehand-minimal-harness]] — model-edited transcript file as a related model-driven pruning approach, matching 90% auto-compaction at lower cost

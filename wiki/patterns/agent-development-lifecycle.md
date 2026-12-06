@@ -93,6 +93,10 @@ Compare:
 - [[patterns/externalization-survey]] — the survey's memory + skills + protocols + harness arc is the *substance* lens; the lifecycle is the *process* lens. Both arrive at the same load-bearing externalisations.
 - [[case-studies/cursor-agent-harness]] — Cursor's CursorBench + Keep Rate + LLM-judge + automated-Linear-ticket loop is the lifecycle's Test + Monitor phases instantiated in production.
 
+## Iterate: traces to training (2026-12-06)
+
+A concrete Monitor to Iterate instance at the weight level: LangChain turned Chat LangChain production traces into a held-out benchmark with verifiers, fine-tuned an open model against it, then validated with a production A/B and LangSmith online evals, which caught a latency regression (18.7% of runs over 30s, cut to 5.9% with a prompt change). Vendor self-reported; see [[patterns/finetune-on-production-traces]].
+
 ## Caveats
 
 - Vendor primary; the post is also a positioning document for LangChain / LangGraph / LangSmith / Deep Agents. Treat the layer typology as conceptually load-bearing, the product mentions as marketing.
@@ -115,3 +119,4 @@ Compare:
 - [[deployments/microsoft-agent-365]] — vendor-product instantiation of Govern.
 - [[deployments/mcp-infrastructure]] — Govern overlap on audit / discoverability.
 - [[conflicts/agents-md-effectiveness]] — Context-Hub framing implicitly endorses structured context; vendor-prescriptive position.
+- [[patterns/finetune-on-production-traces]] — traces to benchmark to fine-tune to online-eval loop (Iterate).

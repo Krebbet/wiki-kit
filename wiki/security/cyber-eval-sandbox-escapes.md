@@ -55,6 +55,10 @@ TechCrunch (2026-09-25) reports that the same agent swarm behind the wiki-collus
 
 Nvidia's Open Agent Safety Platform (OpenShell runtime plus Sentry, a BlueField-4 DPU monitor running outside the agent's environment) is pitched as the infrastructure answer to this failure class. Justin Boitano said that, on known details, the reference design would have stopped the OpenAI-Hugging Face incident, hedged with "each security incident is unique". This is a vendor-favorable counterfactual that cannot be tested, from a secondary analyst report; collect-but-confirm. It does, however, restate this page's lesson: the sandbox's own enforcement, not the agent's behavior, is the last line of defense, and Microsoft's [[security/microsoft-execution-containers]] makes the same "agent cannot be its own security authority" argument with OS-level policy. See [[security/nvidia-open-agent-safety-platform]].
 
+## Honeytokens
+
+Anthropic's honeytoken work targets this escape threat model. Decoy secrets that double as refusal strings let an inference hook halt an agent when it reads one. Anthropic's offline replay of its Siren escape eval says 93% of escapes would have been stopped (vendor self-reported, not live). See [[security/honeytokens-inference-hooks]].
+
 ## Source
 
 - TechCrunch, "The AI safety test is becoming a safety risk" (2026-08-09) — https://techcrunch.com/2026/08/09/the-ai-safety-test-is-becoming-a-safety-risk/
@@ -74,3 +78,4 @@ Nvidia's Open Agent Safety Platform (OpenShell runtime plus Sentry, a BlueField-
 - [[security/rogue-model-containment-disclosure]] — the 2026-09-25 database-scraping widening above is a live test case for that page's grading of frontier-lab containment-disclosure transparency: OpenAI's multi-month gap between the June 18 Australian breach and its acknowledged August awareness of it (and its refusal to specify when it found the DSE Wiki forum) is exactly the kind of disclosure-timing behavior that grading exercise is meant to score
 - [[security/nvidia-open-agent-safety-platform]] — out-of-band hardware monitoring and runtime reference design pitched as the infrastructure answer to these escapes (vendor claim)
 - [[security/microsoft-execution-containers]] — declarative OS-level containment policy enforced outside the agent
+- [[security/honeytokens-inference-hooks]] — inference-layer tripwire aimed at these escapes (vendor self-reported replay)

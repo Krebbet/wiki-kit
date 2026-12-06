@@ -42,6 +42,10 @@ The Deep Agents eval suite spans customer support (policy-constrained dialogue),
 
 Two integration paths exist: a standalone Switchyard proxy server with TOML config (reproduces the benchmarked numbers), and a new experimental `SwitchyardRoutingMiddleware` for Deep Agents (in-process, no separate service, routing trace exposed via `response_metadata["switchyard"]`). The middleware is not yet published as a package, requires Python 3.12+ and deepagents 0.7.4+, and does **not** reproduce the blog's headline numbers since it currently uses different routing algorithms (stage router / random / noop) than the LLM-classifier escalation mode used for the benchmark.
 
+## Fine-tune as an alternative to routing (2026-12-06)
+
+A different route to a cheap open model near frontier quality for a docs-agent workload: instead of routing calls at runtime, LangChain fine-tuned GLM 5.3 Flash with answer-only DPO on tasks derived from Chat LangChain production traces. Vendor-reported: 0.735 vs 0.679 base and 0.748 for GPT-6.1 Sol on a 128-question benchmark, about $12 per 1,000 questions in production vs $20 for Gemini 3.5 Flash Lite and $192 for Sonnet 5.5. Routing needs no training data but keeps frontier calls in the mix. Fine-tuning needs traces and a benchmark, then serves one cheap model, but tool-call inflation (about +33% under DPO) and latency became new costs. Both are single-workload, vendor-measured results. See [[patterns/finetune-on-production-traces]].
+
 ## Source
 
 - LangChain Blog, "How many of your agent's calls actually need a frontier model?" (2026-08-11) — https://www.langchain.com/blog/switchyard-agent-routing-benchmark
@@ -53,3 +57,4 @@ Two integration paths exist: a standalone Switchyard proxy server with TOML conf
 - [[patterns/agent-development-lifecycle]] — the Monitor phase and Build→Test→Deploy→Monitor→Iterate framing is a natural home for a cost-routing instance; same vendor voice
 - [[evaluation/osworld-v2]] — parallel token/cost-efficiency tradeoff data point from a different angle (nonlinear token-efficiency curve vs. this page's cost/accuracy curve)
 - [[evaluation/adk-arena]] — parallel efficiency finding (Claude Code resolving tasks at 8–10× fewer tokens); another instance of "cost efficiency varies enormously and is worth measuring explicitly"
+- [[patterns/finetune-on-production-traces]] — weight-level alternative to runtime routing on a docs-agent workload (2026-12-06).

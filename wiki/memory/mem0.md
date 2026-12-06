@@ -146,3 +146,4 @@ The post draws a **three-tier** choice: this self-managed stack (Mem0 on AWS-man
 - [[claude-code-memory-ecosystem]] — practitioner landscape of Claude Code memory options; Mem0's CC integration is the commercial anchor.
 - [[claude-mem]] — closest community-plugin peer; same extract-and-inject doctrine, different implementation (AI-compress, ChromaDB+SQLite, open-source).
 - [[memory/raw-rag-baseline]] - 2026-10-25; independent baseline where raw-history retrieval beats Mem0 on LoCoMo (66.88 vs 89.07).
+- [[memory/event-log-agentic-search]] - 2026-12-06; competitor-run (Hatchery) benchmark where raw-log agentic search beats Mem0 on DolphinBench (85.7% vs 70.7%, $4.73 vs $96.21); collect-but-confirm.

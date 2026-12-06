@@ -41,3 +41,6 @@ Replayed benchmark sessions; gate not integrated in a production harness; long s
 - [[patterns/compaction-over-long-context]] — compaction for accuracy and cost; this adds security cost
 - [[patterns/anthropic-context-engineering]] — recall-first compaction tuning
 - [[patterns/deep-agents-context-engineering]] — recoverable summarization
+- [[security/prismguard-signal-guard]] — learned pre-execution tool-call guard with rule-composable postures; an action-layer data point (2026-12-06)
+
+Note (2026-12-06): [[patterns/freehand-minimal-harness]] exposes the live transcript as a model-editable file; the authorization implications of that surface are unaddressed in the paper.

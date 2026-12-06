@@ -71,6 +71,7 @@ These are high-signal writeups from the labs shipping frontier agent products. W
 | NeurIPS 2026 virtual site | https://neurips.cc/virtual/2026 | Accepted-paper abstracts (agent memory, evaluation) fetchable by `capture_url`; source of Forge Decision Context. New watch 2026-11-15. | 2026-11-15 | probation |
 | releases.sh coding-agents digest | https://releases.sh/collections/coding-agents | Weekly AI-generated digests of coding-agent changelogs (Cursor, Cognition); secondary, good for spotting vendor changelog URLs. New watch 2026-11-15. | 2026-11-15 | probation |
 | claude.dev blog | https://claude.dev/blog/ | Claude Code engineering posts (code review, verification). New watch 2026-11-29. | 2026-11-29 | probation |
+| Anthropic Research | https://www.anthropic.com/research | Frontier Red Team / security research posts (honeytokens, 2026-12-03) still publish here even though engineering content moved to claude.com/blog. New watch 2026-12-06. | 2026-12-06 | probation |
 
 ## GitHub awesome-lists
 

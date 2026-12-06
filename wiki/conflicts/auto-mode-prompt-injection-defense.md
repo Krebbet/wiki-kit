@@ -41,7 +41,13 @@ Resolution rule: escalate to curator ruling once the impossibility paper's full 
 
 **2026-11-29 note (not part of the conflict):** [[security/compaction-authorization]] shows compaction summaries placed in the user-role slot can feed attacker data into request-derived permission policies, and argues no text-only pipeline can fully separate forged from legitimate records. It does **not** test auto mode's classifier or injection probe, so it neither confirms nor refutes 0/720; whether that classifier credits compaction summaries as user intent is an open question. Adds an authorization-input provenance layer. Status remains OPEN.
 
+**2026-12-06 note (reinforcing, not part of the conflict):** [[security/honeytokens-inference-hooks]] adds an inference-layer tripwire. Org-specific honeytokens act as refusal strings, so an Enterprise inference hook aborts the response when an agent merely reads one (a directory listing, a Kubernetes Secret). Anthropic reports, from an offline replay of 1,753 Siren sessions, that 93% of escapes (1,209 of 1,294) would have been stopped, with zero false positives (vendor self-reported, not live). It detects scope escape, not injection, so it neither confirms nor refutes 0/720 or the impossibility result. It extends the layered-defense reading with a layer that is independent of the model's judgment. Status remains OPEN.
+
+**2026-12-06 note (non-comparable data point, not part of the conflict):** [[security/prismguard-signal-guard]] (arXiv 2612.06137) is a learned, rule-composable pre-execution tool-call guard with state provenance. It reports 8.26% and 15.19% residual attack success on AgentDojo/AgentDyn-style suites. That is not comparable to auto mode's 0/720 (different suites and hosts), so it neither supports nor refutes either side. Status stays OPEN.
+
 ## Source
+- `raw/research/weekly-2026-12-06/01-honeytokens.md` (2026-12-06 note)
+- `raw/research/weekly-2026-12-06/05-signals-not-verdicts.md` (2026-12-06 note)
 - `raw/research/weekly-2026-11-29/04-compaction-authorization.md` (2026-11-29 note)
 - `raw/research/weekly-2026-08-09/01-anthropic-auto-mode-default.md`
 - `raw/research/weekly-2026-05-*` (prompt-injection-impossibility capture — abstract only; see [[security/prompt-injection-impossibility]] for capture provenance)
@@ -61,3 +67,4 @@ Resolution rule: escalate to curator ruling once the impossibility paper's full 
 - [[security/nvidia-open-agent-safety-platform]] — source of the 2026-10-11 out-of-band silicon monitoring note.
 - [[security/microsoft-execution-containers]] — source of the 2026-10-11 OS-sandbox layer note.
 - [[security/claude-duet-safety-architecture]] — source of the 2026-10-25 out-of-model classifier plus credential/browser isolation note.
+- [[security/honeytokens-inference-hooks]] — source of the 2026-12-06 inference-layer tripwire note.

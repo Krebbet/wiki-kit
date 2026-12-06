@@ -9,6 +9,30 @@ Surplus candidates from weekly radar sweeps that didn't make the capture cap but
 
 ---
 
+## Week of 2026-12-06
+
+Window 2026-11-29 to 2026-12-06. Captured: Honeytokens, agent-memory bitter lesson, LangChain trace fine-tune, Freehand, PrismGuard. Items below are scan-level (HF upvotes / index listings); numbers unverified.
+
+### Harness / self-evolution / training
+- MemRSI (arXiv 2611.36706) — joint memory and harness evolution via recursive policy-harness loop
+- EnvOpt (arXiv 2611.41901) — closed-loop environment optimization for agent post-training
+- Skill-Venus (arXiv 2611.38132) — agent-oriented skill search; skills libraries are growing
+
+### Evaluation
+- EvalOpt (arXiv 2612.02431, Microsoft) — evolves the evaluator itself with human feedback; eval-of-evals angle
+- Fantastic ML Discoveries (arXiv 2612.03329) — expert-verified evaluation of ML-research agents
+- Time to Ground (arXiv 2611.41659) — GUI-grounding efficiency benchmark; top HF upvotes of the week
+
+### Security / governance
+- AgentDoG2 (arXiv 2611.41434) — guardrail for emergent long-horizon risk
+
+### Platforms / products
+- LangSmith Engine Goals (Dec 3, langchain.com/blog) — production-trace agent tied to a business metric
+- Claude Managed Agents on Amazon Bedrock (Dec 2, public preview) — managed agents on a hyperscaler; only index listing read
+- OpenAI Agent Builder / Evals / prompts API shutdown (Nov 30) — single aggregator snippet, unverified
+
+---
+
 ## Week of 2026-11-29
 
 Window 2026-11-22 to 2026-11-29 (older items dated). Captured: Claude Ship, ShellBench, MEMOIR primary paper, Compaction authorization, Spec-Test Coverage Gap. Items below not opened beyond scan-level listing or abstract; numbers unverified.

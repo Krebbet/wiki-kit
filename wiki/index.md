@@ -226,5 +226,12 @@ Catalog of all pages in this wiki. Updated on every ingest.
 | [[evaluation/shellbench]] | *(2026-11-29)* OpenClaw-published everyday-work benchmark (100 tasks, 12 models, 5 harnesses): top ~62% pass, model gap far larger than harness gap, 15.7% of runs fail a safety check; publisher is a participant. |
 | [[security/compaction-authorization]] | *(2026-11-29)* arXiv 2611.32194 — compaction summaries in the user-role slot can shape permission policies; proposes authenticated verbatim user turns. |
 | [[evaluation/spec-test-coverage-gap]] | *(2026-11-29)* arXiv 2611.31839 — judge panel flags 23% of SWE-bench Verified and 35% of Pro tasks as overspecified. |
+| [[security/honeytokens-inference-hooks]] | *(2026-12-06)* Anthropic Frontier Red Team: org-specific honeytokens double as refusal strings enforced by inference hooks; offline replay of 1,753 Siren sessions says ~93% of sandbox escapes would be stopped (vendor self-reported, collect-but-confirm); Rust code released. |
+| [[memory/event-log-agentic-search]] | *(2026-12-06)* Hatchery essay + self-run benchmarks: agentic SQL/FTS5 search over an immutable raw event log matches or beats Mem0/Supermemory/Graphon; consolidation helps weak models, not strong ones (vendor, collect-but-confirm). |
+| [[patterns/finetune-on-production-traces]] | *(2026-12-06)* LangChain: Chat LangChain traces → benchmark → fine-tune GLM 5.3 Flash; answer-only DPO beat SFT/GRPO (which inflated tool calls); near GPT-6.1 Sol at far lower cost (vendor self-reported). |
+| [[patterns/freehand-minimal-harness]] | *(2026-12-06)* arXiv 2612.02442 — bash-only 'decide-nothing' harness with editable transcript beats first-party harnesses on score and cost for frontier models, reverses on lower tiers (self-reported); code released. See [[conflicts/harness-minimalism-vs-scaffolding]]. |
+| [[conflicts/harness-minimalism-vs-scaffolding]] | *(2026-12-06, OPEN)* Freehand minimal harness vs the wiki's scaffolding positions; proposed reconciling axis = model capability tier. |
+| [[security/prismguard-signal-guard]] | *(2026-12-06)* arXiv 2612.06137 — learned stateful pre-execution tool-call guard; AgentDojo attack success 36.6%→8.3% at ~133 ms/check, 15% residual on hardest suite (self-reported preprint). |
+| [[conflicts/verbatim-vs-extracted-memory]] · [[conflicts/auto-mode-prompt-injection-defense]] | *(2026-12-06)* Notes added: model-strength axis (event-log search); honeytokens as an additional layer. Both still OPEN. |
 
 ---

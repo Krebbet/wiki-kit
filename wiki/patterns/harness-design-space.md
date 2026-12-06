@@ -207,6 +207,10 @@ SWE-Cycle (arXiv 2605.13139) introduces SWE-Judge — an execution-capable Agent
 
 This page's evidence is cross-sectional (70 harnesses); [[evaluation/learn2play-bench]] (arXiv 2610.08215) adds a controlled swap. At a fixed backbone, Claude Code with Opus 5 scored Max 81.8 vs 74.5 under the generic OpenCode harness (+7.3), and Codex with GPT-5.6-SOL scored 74.3 vs 57.0 (+17.3). The authors attribute the gap to models being trained on their own vendor harnesses. On the same benchmark a flexible generic harness beat preset-step memory pipelines at lower token cost. Single benchmark, 3 trials, one seed per game (collect-but-confirm).
 
+## Counter-position: minimal harness for frontier models (Freehand)
+
+(2026-12-06) The heavy-preset patterns surveyed above (Balanced CLI, Multi-Agent, Enterprise) are the regime that [[patterns/freehand-minimal-harness]] argues against. Freehand reports (self-reported, collect-but-confirm) that a single bash tool, a ~200-word prompt and a model-editable transcript beat first-party harnesses in 11 of 11 frontier-model settings (+5.1 pp, 49% lower cost), but lose on lower-tier models. This is a performance comparison, whereas this page's evidence is a prevalence survey, so the tension is one of framing. Tracked in [[conflicts/harness-minimalism-vs-scaffolding]].
+
 ## Related
 
 - [[patterns/topology-taxonomy]] — the five canonical patterns provide an empirically grounded five-class harness taxonomy that complements topology-taxonomy's multi-agent topologies; the Orchestrator-Worker subagent class maps directly onto the orchestrator-worker topology
@@ -222,3 +226,4 @@ This page's evidence is cross-sectional (70 harnesses); [[evaluation/learn2play-
 - [[evaluation/swe-cycle]] — SWE-Judge's adaptive eval scripting and fault injection are an agent-side response to the audit gaps (40% no-audit) this page documents
 - [[security/adr-uber-mcp-detection]] — ADR-Bench provides empirical safety-dimension benchmark data for MCP-connected harnesses (collect-but-confirm); Sensor addresses the no-audit gap with endpoint causal-chain telemetry at a precision-first operating point; deployed 10+ months across 7,200 endpoints
 - [[evaluation/learn2play-bench]] - controlled same-backbone harness swaps (Claude Code/Codex vs OpenCode) on a learning-from-experience benchmark
+- [[patterns/freehand-minimal-harness]] — minimal-harness counter-position for frontier models

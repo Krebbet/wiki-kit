@@ -42,3 +42,7 @@ All four mechanisms are open extensions to the existing Pi harness. The captured
 ## Source
 
 - `raw/research/weekly-2026-09-20/02-sol-pi-harness-efficiency.md` — captured 2026-09-20 from arXiv:2609.20519 (full text via HTML capture; the initial PDF capture only surfaced the abstract landing page and was re-captured). Author byline not present in the captured text; NVIDIA affiliation per capture metadata, collect-but-confirm.
+
+## See also (2026-12-06)
+
+- [[patterns/freehand-minimal-harness]] — also cuts token traffic (44-91%), but by removing harness mechanisms rather than searching for them

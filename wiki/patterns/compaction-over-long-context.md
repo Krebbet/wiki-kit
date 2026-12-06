@@ -24,3 +24,7 @@ arXiv preprint, vendor-affiliated (NVIDIA), not peer reviewed: collect-but-confi
 - [[patterns/anthropic-context-engineering]] — compaction as a long-horizon technique.
 - [[patterns/context-engineering]] — broader context-management framing.
 - [[security/compaction-authorization]] — (2026-11-29) compaction summaries as an authorization risk.
+
+## See also (2026-12-06)
+
+- [[patterns/freehand-minimal-harness]] — model-driven context edits matched 90% threshold compaction in accuracy at 7-19% lower cost (self-reported)
