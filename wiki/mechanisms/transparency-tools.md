@@ -147,3 +147,5 @@ Transparency tools are the mechanism that requires least coordination — an ind
 - [[agentic-crawler-tracker-measurement]] — 2026-11-09 weekly-brief cross-ref
 - [[generative-search-brand-bias-audit]] — 2026-11-09 weekly-brief cross-ref
 - [[verifiable-local-energy-market-settlement]] — 2026-11-16 weekly-brief cross-ref
+- [[mechanisms/star-rating-goodhart-audit]] — 2026-12-07 weekly-brief cross-ref
+- [[tools/hidden-camera-detector-apps]] — 2026-12-07 weekly-brief cross-ref

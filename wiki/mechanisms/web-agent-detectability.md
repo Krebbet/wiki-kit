@@ -29,3 +29,4 @@ Unreviewed; authors evaluate their own system; small or narrow human baselines; 
 - [[agents-vs-ecommerce-opacity]]
 - [[tools/natural-price]]
 - [[tools/markup-citizen-browser]]
+- [[mechanisms/agent-targeted-cloaking]] — 2026-12-07 weekly-brief cross-ref

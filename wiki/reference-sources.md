@@ -49,6 +49,7 @@ Replaces the AI/ML-coded selection heuristic in `/weekly-brief` step 3. In order
 - **Scan method (updated 2026-11-16):** poetry venv may lack httpx — run `poetry install --no-root` first. noyb feed is now `https://noyb.eu/en/rss` (old `/en/rss.xml` redirects). Techdirt `/feed/` returns 403 to curl. platform.coop still unobserved (3rd week). arXiv pastweek link markup is `href ="/abs/ID"` (space before `=`). HN numeric filter `created_at_i>` works with narrow queries.
 - **Scan method (updated 2026-11-23):** arXiv pastweek lists + EFF + Pluralistic + GitHub release atoms worked; HN algolia only returns for broad single words (e.g. "privacy", "union"), multi-word queries return nothing. Regexing raw arXiv PDFs for code links fails (compressed streams) — use abs pages. `audit_captures` reports pymupdf image refs as broken though files exist under `assets/` (path-prefix quirk). platform.coop, AlgorithmWatch, The Markup not checked.
 - **Scan method (updated 2026-11-30):** platform.coop dated posts via `https://platform.coop/wp-json/wp/v2/posts?per_page=20&_fields=date,link,title` (`/feed/` returns 500). `pdftotext` on arXiv PDFs finds code links. HN Algolia works with `curl -G --data-urlencode` single words. noyb and The Markup feeds quiet.
+- **Scan method (updated 2026-12-07):** release-atom `updated` dates can differ from actual release dates (AdGuard 5.6.2) — check the release page. `iter.ca/feed.xml` 404s. AlgorithmWatch and The Markup still quiet.
 
 ## Sources
 

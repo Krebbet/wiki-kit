@@ -1,6 +1,6 @@
 ---
 setup_approved: true
-last_reviewed: 2026-11-30
+last_reviewed: 2026-12-07
 ---
 
 # Watchlist
@@ -442,3 +442,15 @@ Format per item: `- <title> — <≤8-word tag>`. No URLs, no multi-sentence des
 - arXiv 2611.35481 cross-app exfiltration via mobile agents
 - arXiv 2611.28651 anti-OS-fingerprinting FreeBSD module — code released
 
+## Recent additions (2026-12-07 weekly-brief overflow)
+
+- arXiv 2612.05226 purchase agents and buyer approval — agents forward substituted orders; replication package
+- arXiv 2612.02638 agent-enabled mass profiling — cheap dossiers on private people
+- arXiv 2612.02980 ISDOW — coding agents steer toward paid vendors
+- arXiv 2612.06708 GeoGuard — image location-privacy editing
+- arXiv 2611.38652 geography and web privacy — tracking varies by visitor country
+- arXiv 2611.39412 collusion in LLM swarms — grows with copies; code released
+- Yappman UK shelf-price index — commercial price observatory, partly open data
+- California DFPI v. Berkshire subsidiaries — alleged gasoline price manipulation (via BIG only)
+- Apple Watch always-listening features — state AG review (404 Media)
+- Character.AI bankruptcy data sale — user chats; needs judge approval

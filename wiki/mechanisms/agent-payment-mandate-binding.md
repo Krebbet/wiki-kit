@@ -13,6 +13,16 @@ You, Joshi, Kuehlkamp & Nabrzyski (arXiv 2611.25821, preprint) show that stablec
 
 Preprint; same authors wrote derivation, attacks and oracle (self-flagged circularity); exposure measured, not observed harm; EOA payers, exact-amount single payments only. No public repo seen in the captured portion (read truncated).
 
+## Follow-on SoK (arXiv 2612.03456)
+
+Same author group, so not independent corroboration. Specification and sample-code analysis of six protocol-to-wallet compositions; no live deployments or funds.
+
+- Of 29 payment-fact classifications: 4 bound, 14 unbound, 4 unobserved, 4 stale, 3 unwitnessed. None of four routes assessed for the payee address binds it.
+- AP2 sample code drops the approved payee and prepared a fixed 12.50 USDC whether the mandate said USD 279.99 or 5.00 (the agent cannot redirect the funds, per the authors).
+- No analysed specification names an independent receipt witness; the payer cannot reverse a stablecoin payment.
+- Small local LLM judges missed the preregistered 90% substitution-detection bar even when given the approved payee; use deterministic equality checks.
+- Proposes an eleven-check conformance profile. A code archive is mentioned but no URL appears in the capture. Binding does not stop steering within approved limits.
+
 ## Design input
 
 Treat the wallet signature as the enforcement boundary; relevant to any cooperative buying agent or group-buy escrow with delegated payment. *(editorial)* Adds a payment-authorization layer the wiki's agent pages lack.
@@ -20,6 +30,8 @@ Treat the wallet signature as the enforcement boundary; relevant to any cooperat
 ## Source
 
 - `raw/research/weekly-2026-11-23/05-agent-commerce-mandate-authority-gap.md` — https://arxiv.org/pdf/2611.25821 (academic preprint; trust medium-high).
+
+- `raw/research/weekly-2026-12-07/02-agent-commerce-wallet-binding-sok.md` — https://arxiv.org/pdf/2612.03456 (academic preprint; trust medium).
 
 ## Related
 

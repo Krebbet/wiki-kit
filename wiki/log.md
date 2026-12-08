@@ -1005,3 +1005,6 @@ Week of 2026-11-23: thin week for released-code tools; platform/federation strea
 
 ## [2026-11-30] weekly-brief
 Week of 2026-11-30: 5 captures (pymupdf for PDFs): (1) ads in MCP tool results (2611.28911); (2) BODYBENCH image cloaks vs nudification (2611.31774); (3) web-agent detectability (2611.31962, results-level only); (4) AdGuard 5.6 canvas anti-fingerprinting (folded into browser-fingerprinting); (5) Data Workers United launch. 4 new pages, 1 extended, 3 backlinks. No conflicts. platform.coop observed via wp-json (nothing in window).
+
+## [2026-12-07] weekly-brief
+Week of 2026-12-07: 5 captures (pymupdf for PDFs): (1) agent-targeted cloaking (2611.38549); (2) agent-commerce wallet-binding SoK (2612.03456, folded into agent-payment-mandate-binding); (3) star-rating Goodhart audit (2612.04378); (4) Paname privacy-audit library (2612.07943); (5) EFF hidden-camera detector app test. 4 new pages, 1 extended; no conflicts; 10 watchlisted. Thin week for counter-tools and coop launches.

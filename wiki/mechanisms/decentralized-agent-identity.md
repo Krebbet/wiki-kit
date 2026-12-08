@@ -115,3 +115,4 @@ The Garzon et al. prototype validates DID/VC architecturally but leaves the "is 
 - [[data-cooperatives]] / [[collective-bargaining-for-data]] / [[noyb]] — wiki-anchored use cases for member-bound identity
 - [[federated-learning]] — complementary substrate (identity layer; FL is data-sharing layer)
 - [[clear-human-web-blind-token]] — 2026-11-09 weekly-brief cross-ref
+- [[mechanisms/agent-targeted-cloaking]] — 2026-12-07 weekly-brief cross-ref
