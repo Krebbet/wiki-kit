@@ -259,6 +259,9 @@ survey subagent.
   directly works for Statecraft (`statecraft.pub/feed`) and Works in Progress, and finds dated items that search
   misses. Niskanen's feed is Cloudflare-gated. NBER and IZA searches returned nothing dated in window.
   Broadstreet retired after three or more dry sweeps.
+- Fifteenth sweep, 2026-12-08: 5 ingested. RePEc's JIE series page is `ideas.repec.org/s/cup/jinsec.html` (it lists article
+  pages, which carry the Cambridge `identifier` URL); three captures. arXiv econ.GN monthly list gave two. Works in
+  Progress feed needs `curl -L`. NBER and IfG/NAO searches returned nothing dated in window.
 
 ## Related
 

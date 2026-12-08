@@ -20,6 +20,7 @@ Roland independently arrives at essentially North's formal/informal change-speed
 
 ## Related
 
+- [[administrative-boundaries-and-functional-regions]] — boundaries and behaviour (added 2026-12-08).
 - [[dimensions-of-institutional-variation]] — extends **D2** with the fiat-changeability criterion and the earthquake interaction mechanism, explicitly not with a mechanism for slow-moving change itself.
 - [[informal-institutions-typology]] — Helmke & Levitsky's reactive/spontaneous split is a more granular, competing account of *which* informal institutions are actually slow — worth reading against Roland's blanket three-tier scheme.
 - [[punctuated-equilibrium-and-the-state]] — a different account of institutional punctuation (crisis-driven, Krasner), worth comparing to Roland's tectonic-pressure mechanism.

@@ -1780,3 +1780,7 @@ Thin week. 1 captured / 1 ingested (Cumming, "Owning What Can Quit", arXiv 2611.
 ## [2026-12-01] weekly-brief | fourteenth radar sweep
 
 5 captured, 5 ingested. New pages: [[civil-service-legislation-and-statutory-durability]], [[tax-authority-and-land-authority-divergence]], [[court-procedure-and-judicial-timeliness]], [[reorganisation-costs-and-make-or-buy-persistence]]; [[governance-indicators-and-their-construction]] extended. 10 items watchlisted. No conflicts opened. Productive: arXiv econ.GN (curl), JIE via RePEc, IfG, Statecraft and Works in Progress feeds. Broadstreet retired (no post since July).
+
+## [2026-12-08] weekly-brief | fifteenth radar sweep
+
+5 captured, 5 ingested. New pages: [[environmental-centralisation-in-china]], [[long-run-dynamics-of-political-and-economic-institutions]], [[unobserved-compliance-and-dual-commitment]], [[central-bank-statement-continuity-persons-or-institution]], [[administrative-boundaries-and-functional-regions]]. [[rival-models-of-institutional-change]] given a dated note (status unchanged). 8 items watchlisted. Productive: JIE via RePEc, arXiv econ.GN monthly list.

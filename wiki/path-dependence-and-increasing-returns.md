@@ -211,6 +211,7 @@ Weigh it carefully in both directions. It is a real observation of old organisat
 
 ## Related
 
+- [[long-run-dynamics-of-political-and-economic-institutions]] — large-N persistence test (added 2026-12-08).
 - [[what-is-an-institution]] — the institution/organisation distinction is what makes the feedback loop statable: rules select organisations, which then defend the rules.
 - [[transaction-costs]] — increasing returns are why high-transaction-cost arrangements are not competed away.
 - [[credible-commitment]] — the Spain-to-Latin America continuity claim is North's principal illustration of a locked-in extractive matrix.

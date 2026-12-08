@@ -107,6 +107,7 @@ Advanced, developed, democratic political economies, overwhelmingly **Germany**,
 
 ## Related
 
+- [[central-bank-statement-continuity-persons-or-institution]] — measuring textual change (added 2026-12-08).
 - [[punctuated-equilibrium-and-the-state]] — the paired rival account: abrupt, exogenous, crisis-driven. Written to be read against this page.
 - [[rival-models-of-institutional-change]] — the open three-way conflict between gradual/endogenous, punctuated/exogenous, and lock-in-deepens-with-age.
 - [[path-dependence-and-increasing-returns]] — this source's direct target: it accepts positive feedback and denies that it implies faithful reproduction of the original design, and denies that contestation is age-gated.

@@ -159,6 +159,7 @@ Neither critic tests an age correlation. That is worth stating plainly in both d
 
 ## Related
 
+- [[environmental-centralisation-in-china]] — authority moved up a tier (added 2026-12-08).
 - [[institutional-sclerosis]] — the batch's other contested age claim, and the one with an actual literature count behind it; Olson's coalition accumulation is the macro analogue of the concentrated-vs-diffuse organising asymmetry Stigler models at the level of a single industry.
 - [[regulatory-accretion]] — imports Stigler's mechanism wholesale and supplies its clearest modern instance, the JPMorgan "moat": once a rule exists, compliant incumbents lobby to prevent repeal more than anyone lobbies to achieve it.
 - [[state-capacity-and-level-of-government]] — the same organised-minority-versus-diffuse-public asymmetry running through *procedural* access rather than substantive regulation, with Olson cited explicitly by those authors too.

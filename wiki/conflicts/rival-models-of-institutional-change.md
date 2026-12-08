@@ -67,6 +67,10 @@ Three separable questions are being answered differently, and conflating them is
 
 Two candidate reconciliations, neither stated by any source: **sector** (membership associations against public corporations under takeover-market pressure), and **different dependent variables** (Skocpol measures whether the organisation still exists at threshold size; Rajan & Wulf measure whether its internal structure changed — an organisation can score "persisted" and "transformed" simultaneously, which is Position C's whole point). Logged as [[open-questions]] Q44.
 
+## Note added 2026-12-08: large-N evidence that does not discriminate
+
+**[empirical]** [[long-run-dynamics-of-political-and-economic-institutions]] (V-Dem, 161 countries) finds shocks to national institutional scores do not fade, and its authors read persistence as less common than portrayed. **[wiki synthesis]** This tells us nothing about whether shocks are rare ruptures or continuous small changes, so Positions A, B and C all remain open. Status unchanged.
+
 ## Source
 
 - `raw/research/institutional-evolution/01-north-nobel-lecture.md` — Douglass C. North, "Economic Performance through Time", Nobel Prize Lecture, 9 Dec 1993. https://www.nobelprize.org/prizes/economic-sciences/1993/north/lecture/

@@ -1,6 +1,6 @@
 ---
 setup_approved: true
-last_reviewed: 2026-12-01
+last_reviewed: 2026-12-08
 ---
 
 # Watchlist
@@ -450,6 +450,27 @@ Thin week. 1 captured (see `wiki/weekly-briefs/2026-11-03.md`). Search surfaced 
 
 - The Office of Extraordinary Innovation (Statecraft, 12 Nov, https://www.statecraft.pub/p/the-office-of-extraordinary-innovation) — LA Metro practitioner account of reform successes and failures.
 - A New Model for Science Funding (Statecraft, 1 Dec, https://www.statecraft.pub/p/a-new-model-for-science-funding) — NSF X-Labs, a new funding institution described by its officials.
+
+## Week of 2026-12-08
+
+5 captured, 5 ingested (see `wiki/weekly-briefs/2026-12-08.md`). NBER and IfG/NAO searches returned nothing dated in window.
+
+### Working-paper and preprint feeds
+
+- Rights a la Carte (arXiv 2612.02510) — title only; check whether it concerns unbundled institutional rights.
+- Socio-Governance Factors and Crop Price Volatility: Madhya Pradesh (arXiv 2612.04239) — sub-national India evidence; title only.
+
+### Journals
+
+- AI adoption in bureaucracies (JIE; RePEc listing) — administrative-state response to AI.
+- A transaction cost theory of constitutional change (JIE) — theory of when constitutions change.
+- Governing internet address resources: Regional Internet Registries (JIE) — polycentric private ordering.
+- The globally embedded limited access order: mining rents in Mongolia (JIE) — non-Anglosphere rent structure.
+- Do populists erode civil society? (JIE) — institutional decay evidence.
+
+### Blogs, essays and commentary
+
+- How the world wiped out smallpox (Works in Progress, 4 Dec, https://www.worksinprogress.news/p/how-the-world-wiped-out-smallpox) — history of an international programme that succeeded.
 
 ## Related
 
