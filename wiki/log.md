@@ -421,3 +421,6 @@ Weekly radar sweep (window 2026-11-18 → 2026-11-25). 5 stories captured/ingest
 
 ## 2026-12-02 — weekly-brief
 Weekly radar sweep (window 2026-11-25 → 2026-12-02). 4 captured/ingested: Copilot harness in Foundry (Redmondmag relay), OpenAI Agent Builder shutdown (first-party migration doc), Microsoft agent-framework PyPI hijack (CSA research note), GitHub Copilot code-review billing default (extended into agentic-compute-pricing). Menlo State of Enterprise AI capture blocked by Cloudflare, dropped. All four scan agents found almost nothing dated inside the window; AWS re:Invent 2026 (keynote 12-01) announcements were not indexed. No conflicts opened.
+
+## 2026-12-09 — weekly-brief
+Weekly radar sweep (window 2026-12-02 → 2026-12-09). 5 captured/ingested: Bedrock Gateway + smart routing, Amazon Ergo, AWS Trainium3SR, Cognition $78B, Viktor Series B. Captures from aboutamazon.com were undated; dates (~12-01) taken from search snippets and noted on the pages. Scan again thin: no first-party OpenAI/Anthropic/Google items surfaced for the window. No conflicts opened.

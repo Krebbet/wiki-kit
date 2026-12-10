@@ -189,3 +189,9 @@ The `git checkout` step ensures the run lands on the intended weekly-brief branc
 - **dealroom.co/news, buttondown AI-funding weeklies** — funding leads; snippet-only, confirm with a primary.
 - **Capture caveat:** hpcwire.com returned a Cloudflare block page (Menlo report); `capture_url` detected it correctly.
 - **Scan caveat:** all four scan agents found almost nothing dated inside the window; re:Invent 2026 not indexed. Open aws.amazon.com/about-aws/whats-new and vendor newsrooms directly next run.
+
+## Additions (2026-12-09)
+- **aboutamazon.com/news/aws** — first-party re:Invent posts, directly capturable but pages carry no publication date; date from SiliconANGLE or search.
+- **dealroom.co/news** — capturable short funding items; dates also absent from capture text.
+- **labs.cloudsecurityalliance.org daily PDFs** — best lead source for agent/MCP security items this window.
+- **Scan caveat:** no first-party OpenAI/Anthropic/Google items surfaced again; open help.openai.com, claude.com/blog, status pages directly next run.

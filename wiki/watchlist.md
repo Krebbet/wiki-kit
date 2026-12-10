@@ -799,3 +799,17 @@ Window 2026-11-25 → 2026-12-02. Ingested: [[landscape/microsoft-copilot-harnes
 - [2026-12-02] **Salesforce / Listen Labs (about $2B, closed 11-02)** — price per Business Insider only; Salesforce unconfirmed — https://aiagentsdirectory.com/news/ai-agents-news-brief-november-5-2026
 - [2026-12-02] **OpenAI testing 24/7 agents on ChatGPT Plus (about 11-20)** — snippet-only — https://aiagentsdirectory.com/news/ai-agents-news-brief-openai-tests-dots-on-plus-google-enhances-gemini-and-industry-giants-forge-new-plat
 - [2026-12-02] **Thinking Machines about $1B at $40B, Nvidia stake** — undated, reported talks — https://www.distillintelligence.com/briefings/ai-leaders-2026-09-04
+
+## 2026-12-09 — weekly sweep
+Window 2026-12-02 → 2026-12-09. Ingested: [[landscape/aws-bedrock-gateway-smart-routing-2026-12]], [[landscape/amazon-ergo-open-weights-2026-12]], [[landscape/aws-trainium3sr-2026-12]], [[landscape/cognition-78b-2026-12]], [[landscape/viktor-series-b-2026-12]]. All other items snippet-only.
+
+- [2026-12-09] **Claude outage 12-07 (~51 min, claude.ai + API; IBTimes AU says Claude Code too)** — monitor sites only; check status.claude.com — https://pulsetic.com/status/claude/incidents/178654/
+- [2026-12-09] **ChatGPT elevated errors 12-07 (~14.5h) and 12-05 (~3.3h)** — monitor data only — https://uptimerobot.com/is-it-down/openai/2026-12-07/
+- [2026-12-09] **Fake MCP servers on GitHub deliver crypto stealers (Apiiro via The Hacker News, 12-03)** — hits Claude/Cursor users; article URL not found — https://labs.cloudsecurityalliance.org/wp-content/uploads/2026/12/frontier-ready-daily-2026-12-04.pdf
+- [2026-12-09] **AWS review of an agent's 94-action intrusion attempt (12-03)** — The Register first; snippet-only — https://labs.cloudsecurityalliance.org/wp-content/uploads/2026/12/frontier-ready-daily-2026-12-04.pdf
+- [2026-12-09] **GitHub Copilot MAI-Code-2 incidents (12-02, 12-03)** — 16 min and 28 min; capacity from uncached input tokens — https://www.githubstatus.com/incidents/n4fpndtvbmwb
+- [2026-12-09] **Microsoft agent-framework PyPI hijack: advisory IDs** — GHSA-764m-3ppc-5m73, MAL-2026-20101 reported; no CVE per Orca; unverified on OSV/GitHub — https://www.rescana.com/post/microsoft-agent-framework-pypi-compromise-ghsa-764m-3ppc-5m73-rotate-secrets-now
+- [2026-12-09] **OpenAI retires gpt-5, o3 family (due 12-11)** — one tracker only; verify on deprecations page — https://developers.openai.com/api/docs/deprecations
+- [2026-12-09] **Claude Managed Agents for Bedrock; AgentCore evaluator price cuts** — AWS builder community posts, not official — https://builder.aws.com/content/3MoX4km30yIhiTVcOq8uGzH5Qbf
+- [2026-12-09] **Kiro: Shared Crew, cross-device Memory, admin cost controls** — German trade press only — https://www.computerwoche.de/article/4257219/aws-reinvent-2026-die-neuheiten-im-uberblick.html
+- [2026-12-09] **Aries Global $500M (General Catalyst CVF, 12-01)** — non-dilutive roll-up financing — https://tech.eu/2026/12/01/aries-global-secures-500m-to-accelerate-ai-transformation-across-b2b-technology-businesses/
