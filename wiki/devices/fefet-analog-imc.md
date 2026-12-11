@@ -74,6 +74,10 @@ That breakdown is the single most useful thing a follow-up could publish.
 - Does the analog shift-add survive fabrication, where charge sharing meets real capacitor mismatch?
 - How does FeFET compare to RRAM, PCM, MRAM and ECRAM on common axes? Still no cross-family source in the wiki.
 
+## LLM read-noise margin (simulation)
+
+A simulation-only study ([[analog-imc-llm-read-noise-threshold]]) places FeFET at the margin for unretrained LLM inference: at a sourced read noise of 1.74e-3 (dimensionless, relative to input norm; centre of a bracketed literature range 0.55-5.50e-3, not a measurement) the Qwen3.5-4B margin x90/sigma_read is 1.20 (1.14-1.34), the smallest of any sourced verdict. Predicted GSM8K retention at the top of the range is 0.00-0.63. No FeFET macro read-noise measurement exists at LLM tile sizes.
+
 ## Source
 
 - `raw/research/neuromorphic-seed-sweep/10-fefet-analog-imc.md` — "Energy Efficient Dual Designs of FeFET-Based Analog In-Memory Computing with Inherent Shift-Add Capability", arXiv:2410.19593. Captured with marker, so figures are present. ⚠️ Table 1 is column-misaligned in the extraction; the design→number pairing above was reconstructed from surrounding prose and figure captions, which corroborate it.
@@ -84,6 +88,7 @@ This page reports no endurance figure (see above). When FeFET endurance numbers 
 
 ## Related
 
+- [[analog-imc-llm-read-noise-threshold]] — simulated LLM read-noise threshold; FeFET margin 1.20x
 - [[memristor-device-engineering]] — RRAM, the two-terminal alternative
 - [[memristor-array-integration-gap]] — the >70% conversion-overhead finding this page partially corroborates
 - [[analog-training-nonidealities]] — what happens when you try to train on devices like these

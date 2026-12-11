@@ -88,6 +88,10 @@ Three more sources repeat the boundary problem; none resolves the dispute.
 
 An extension of Position B, not a new conflict. [[../benchmarks/spikebill-cost-simulator]] (arXiv 2611.39354) models three published spiking transformers (SDT V1, Spikingformer, SDT V2-31M) on a Loihi 2-class multi-chip system and finds 30-78x their reported 45 nm operation-count energy (10-26x at the most favourable floor). Boundary: **simulated**, per-inference, inference only, excluding host/I/O; Loihi 2 per-event energies are unpublished and scaled from Loihi 1 by one fitted factor. Main drivers: per-event weight reads (~23 pJ vs 0.9 pJ per 45 nm add), static power, and chip count. The ratio is chip estimate vs the paper's own estimate of the same model, so it exceeds the 1.3-25x claimed-vs-actual range above but measures something different. No ANN baseline is estimated, so it says nothing about SNN vs ANN. Of 17 SNN papers surveyed by the authors (2023-2026), 13 use the 45 nm convention and none reports neuromorphic-hardware measurement. Simulation-only; appendices not read at ingest.
 
+## Data point: EDICT (2026-12-10)
+
+- [[../chips/edict-event-driven-rram-cim-ttfs-bs4nn]] — EDICT 69.3x power vs FPGA SNN core: **simulation** (NeuroSim estimate, 0.823 mW vs 57.0 mW), mismatched boundary (RRAM compute engine vs FPGA SNN core from a different paper); its 3.89x energy gain is against a self-built dense time-stepped baseline.
+
 ## What separates the positions
 
 Three things, all methodological:

@@ -57,6 +57,9 @@ Catalog of all pages in this wiki. Updated on every ingest.
 | [[devices/vo2-mott-spintronic-lif-neuron]] | VO2 Mott LIF neuron writing spikes into a racetrack/SOT-MTJ without amplifier or ADC. Measured device pair; 51.9 nJ calculated; MNIST and array results simulated. |
 | [[devices/3d-nand-analog-cim]] | IBM/Micron hybrid-bonded 3D NAND analog CIM macro: measured, 4.8M weights/mm² (estimated area), ≤4.2 TOPS/W tile; headline and accuracy operating points differ. |
 | [[devices/stt-mtj-magnetic-sensory-neuron]] | 40 nm MRAM-process STT-MTJ as magnetic sensor and spike encoder: measured devices; 10×10 array and 90.7% accuracy simulated. |
+| [[devices/hzo-nanolaminate-beol-fecap-capacitive-readout]] | IBM Zurich HfO2/ZrO2 nanolaminate FeCAPs, BEOL-compatible WOx stack; capacitor-level, no array data. |
+| [[devices/analog-imc-llm-read-noise-threshold]] | Simulation-only: per-access read-noise threshold decides whether unretrained LLMs survive analog IMC. |
+| [[devices/rtd-resonate-and-fire-optical-cochlea]] | RTD resonate-and-fire neuron (bench, MHz); GHz 25-channel cochlea is simulation only. |
 
 ## Chips & systems
 
@@ -75,6 +78,8 @@ Catalog of all pages in this wiki. Updated on every ingest.
 | [[chips/neuroml2loihi-celegans]] | NeuroML→Loihi 2 compiler; 302-neuron C. elegans measured on-chip, energy comparison vs Jetson not like-for-like. |
 | [[chips/neuromorphic-fault-recovery-migration]] | SpikeRelay: simulator-only (Loihi-class, 1,024 cores) permanent-fault recovery by migrating computation, not data; no hardware validation. |
 | [[chips/spinnaker-event-pinball-closed-loop]] | Learning-free event-camera + SpiNNaker closed-loop pinball demonstrator; 148 µW is an assumed-per-event estimate, not a measurement. |
+| [[chips/brainscales2-substrate-aware-training]] | Heidelberg hxtorch substrate-aware modelling for BrainScaleS-2; no quantitative benefit reported yet. |
+| [[chips/edict-event-driven-rram-cim-ttfs-bs4nn]] | Simulation-only event-driven RRAM-CIM TTFS SNN; 69.3x power claim has a mismatched boundary. |
 
 ---
 

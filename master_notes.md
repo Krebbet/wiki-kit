@@ -159,3 +159,9 @@ Confirms the same `/abs/` vs `/pdf/` failure recurred on the 2026-09-24 run: `ca
 **Observation:** The orchestrator captured five arXiv PDFs while the industry survey agent was still running; its findings (BrainChip 4C, Sparxity, VO2) displaced three of them, giving 8 captures against a cap of 5. Separately, the BrainChip Sept-quarter 4C (lodged ~10-30) was watchlisted as "not located" for four weekly runs; the ASX announcements API returned it.
 **Implication:** (kit) weekly-brief step 4 should wait for every survey lane before capturing. (project) Check the ASX API each run (now in reference-sources).
 **Status:** open
+
+### 2026-12-10 — audit_captures flags image refs that exist on disk
+**Scope:** kit
+**Observation:** `audit_captures` reported 11 "broken image refs" for pymupdf captures, but all referenced PNGs exist under assets/ (refs are repo-relative; audit resolves them differently). Text bodies were complete.
+**Implication:** Check with `ls` before dropping a source on that audit line.
+**Status:** open

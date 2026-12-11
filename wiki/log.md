@@ -212,3 +212,8 @@ Full brief: `wiki/weekly-briefs/2026-11-26.md`.
 Survey: three parallel agents (arXiv+aggregators, vendors, venues/toolchains). Ingested: FeFET endurance measurement artifacts (arXiv 2612.01721), RL digital-twin memristor programming (2611.36947), α-In2Se3/graphene FeFET retention (2611.35698), SpikeBill cost simulator (2611.39354). OTTER (NCE) dropped: IOP capture abstract-only. Vendor lane found no dated news in window.
 
 Full brief: `wiki/weekly-briefs/2026-12-03.md`.
+
+
+## [2026-12-10] weekly-brief | 5 ingested, 9 watchlisted, BSS-2 substrate-aware training / EDICT RRAM-CIM / HZO nanolaminate FeCAP / LLM analog read-noise / RTD optical cochlea
+
+Survey: two agents (literature, industry). Ingested arXiv 2612.14934, 2612.08117, 2612.12871, 2612.13774, 2612.15185. No measured silicon among them. Industry lane quiet (no ASX/feed items after 2026-11-23). Full brief: `wiki/weekly-briefs/2026-12-10.md`.

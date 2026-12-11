@@ -1,7 +1,7 @@
 ---
 setup_approved: 2026-08-19
 seeded: false
-last_reviewed: 2026-12-03
+last_reviewed: 2026-12-10
 ---
 
 # Watchlist
@@ -64,6 +64,9 @@ Persistent radar for this wiki: things identified as worth tracking but not yet 
 - 4 K 3-bit HZO FeCAP in-memory computing (arXiv 2611.23489) — captured, not ingested; small arrays, endurance >1e9
 - Monolayer hBN atomristor (Nat. Commun. s41467-026-79568-5) — device-level; unread
 - Superconducting LIF neuron, 4.2 K measured chips (NCE aec588) — page may be bot-walled
+- Tunneling ferroelectric resistance, NdNiO3 metallic-ferroelectric junction (arXiv 2612.10779) — thin-film device; loosely neuromorphic
+- Sol-gel Ag/VO2/Si memristive synapse (arXiv 2612.16514) — single device, 200 cycles; routine
+- Hybrid-perovskite opto-ionic physical reservoir, nine decades of time (arXiv 2612.17082) — measured substrate; phenomenological model
 
 ## Chips & systems
 
@@ -110,6 +113,10 @@ Persistent radar for this wiki: things identified as worth tracking but not yet 
 - Diffusion LMs on 16-chip 28nm eFlash AIMC (arXiv 2611.32223) — captured, not ingested; mostly simulation
 - Differential-time SNN accelerators (arXiv 2611.32758) — ASAP7 synthesis vs Loihi; no silicon
 - SynSense Speck vs GPU energy post (2026-11-23) — vendor claim; underlying paper not located
+- SHARP event-driven FPGA accelerator for dendritic recurrent SNNs (arXiv 2612.15178) — FPGA, not silicon; argues SNN sparsity fails on GPUs
+- TU/e AI-agent-designed RISC-V + SNN accelerator (Tech Xplore, 2026-12-10) — passed prefab checks, not fabricated; university-release relay
+- iHW INFERTRON 28 nm, YOLO at 0.5 W (Seoul Economic Daily, 2026-12-10) — company claim; spiking nature unclear
+- BrainChip AKD2500 tape-out — still unconfirmed in ASX/press as of 2026-12-10; Dec-2026 target is BrainChip's
 
 ## Algorithms & toolchains
 
@@ -152,6 +159,7 @@ Persistent radar for this wiki: things identified as worth tracking but not yet 
 - EM-SDTrack spike-driven event-camera tracking (2611.22700) — software; energy basis unread
 - Scenario-aware adaptive neuromorphic multimodal fusion (2611.07830) — unread
 - ChronoProp timestep-decoupled SNN training (arXiv 2611.34381) — simulation; memory/time gains claimed
+- Error tolerance of analogue in-memory inference across ImageNet classifiers (arXiv 2612.05118) — likely analysis/simulation; pairs with the LLM read-noise page
 
 ## Benchmarks
 
@@ -170,6 +178,7 @@ Persistent radar for this wiki: things identified as worth tracking but not yet 
 - Unconventional AI $475M seed — undated in search; verify date and scope before use
 - ~~BrainChip Sept-quarter 4C~~ *(captured 2026-11-26)*
 - T-Systems–Sparxity letter of intent (2026-11-03) — deployment planned 2028; not captured
+- BrainChip Private Suite always-on demos, CES 2027 (GlobeNewswire, 2026-12-09) — primary release; 403 on capture, body unread
 
 ## Programmes & policy
 
