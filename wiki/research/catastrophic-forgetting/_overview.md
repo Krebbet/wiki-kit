@@ -84,3 +84,9 @@ Theme synthesised 2026-05-16 from the existing EWC seed plus 6 papers captured i
 - [[endogenous-forgetting-rl-replay]] (2611.35529): adds an **endogenous (in-domain, within-run) forgetting** category. On-policy GRPO on a fixed prompt set loses previously attained per-prompt successes ($F^{unrec}$ 5.7-17.5 pp in standard-RL rows), offsetting gains and capping pass@1; replaying buffered correct trajectories (MLE auxiliary term) lowers it in 7/8 settings.
 - Scope qualification, not a ruling: "RLVR forgets far less than SFT" and KL-minimality ([[rls-razor]]) are cross-task claims; the new result is about in-domain retention within a run. Reference-KL to base protects only base behaviours (helps where base coverage is saturated, e.g. Coding; worse on Math).
 - [[../../weekly-briefs/2026-12-04]] — brought in by the 2026-12-04 weekly sweep
+
+## Update 2026-12-11 (weekly-brief)
+
+- [[within-task-forgetting-rlvr-agn]] (2612.11064): a sampling-error-corrected count shows within-task forgetting in RLVR appears after the accuracy plateau and scales with Adam update-noise variance, not KL or the expected update. AGN (fixed-compute rollout reallocation) removes roughly two thirds at 3x default LR. Bears on [[../../conflicts/on-policy-forgetting-vs-lr-confound]] (noise variance/LR is a lever); a scope boundary against KL-minimality ([[rls-razor]]), not a ruling.
+- [[../teacher-student-rl/opd-recovery-transfer-forgetting]] (2612.13544): OPD shows no systematic forgetting, and the offline-CE arm does not forget either, a soft tension with on-policy-data-as-protector accounts. Same-init, shared-base conditions may explain it.
+- [[../../weekly-briefs/2026-12-11]] — brought in by the 2026-12-11 weekly sweep

@@ -109,3 +109,9 @@ Two soft datapoints, neither settling the dispute:
 
 - [[../research/teacher-student-rl/thinking-switches-tra]] (2611.38946) — Position A flavour on content: irrelevant privileged solutions reproduce TRA's gains and likelihood shifts (>91% same-direction), so privileged content acts as a thinking switch, not transferred knowledge. Caveats: OPSD-specific (self-teacher), shown for TRA only, not OPSA's noisy/teacher-free ablation, and a strong external teacher with privileged solutions does worse than without (51.2 vs 53.6), so it does not address cross-model pattern transfer. Another non-exclusive mechanism (length-direction control). No ruling.
 - [[../weekly-briefs/2026-12-04]] — extended by the 2026-12-04 weekly sweep
+
+## Update 2026-12-11 (weekly-brief)
+
+- [[../research/teacher-student-rl/opd-recovery-transfer-forgetting]] (2612.13544) — Position B evidence: with the same agentic prompts, the expert teacher beat the control teacher (no STEM expertise) in 13 of 14 matched pairs (+39 pts mean), so transfer is carried by the teacher's expertise, not the prompts. Caveats: RL expert training and OPD share prompts; no teacher-free or noisy-teacher arm (OPSA's ablation) was run.
+- [[../research/teacher-student-rl/teacher-mistakes-imitation-vs-selection]] (2612.11691) — Position B flavour: imitation imports a teacher's wrong procedures the student never made, so teacher content is transferred, errors included. Tracer study on weak-teacher labels, not OPD-specific. No ruling.
+- [[../weekly-briefs/2026-12-11]] — extended by the 2026-12-11 weekly sweep

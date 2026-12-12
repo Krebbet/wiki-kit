@@ -92,6 +92,7 @@ These are preferences specific to *this* wiki. The agent running `/weekly-brief`
 - **Branch policy:** weekly output goes on whatever the current branch is — no dedicated `weekly-*` branch. The brief is part of the wiki.
 - **Delivery:** email to `david.hugh.mcnamee@outlook.com`; Telegram ping enabled.
 - **Watchlist seeding policy:** user-driven only. Do not pre-populate. If the weekly sweep finds a surplus candidate worth tracking, the *agent* can add it to watchlist.md as a 1-line entry (cap 10/run) — but the *initial* watchlist state must stay empty until the user chooses what to seed.
+- **arXiv listing parsing:** the `pastweek` listing HTML uses `href ="/abs/ID"` (space before `=`); adjust link-extraction regexes accordingly.
 
 ## Related
 

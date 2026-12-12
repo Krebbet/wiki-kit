@@ -312,3 +312,13 @@ Only 1 of 5 was a real broken link (an aspirational page that didn't exist). Net
 **Implication:** weekly-brief step 4 should say pass `arxiv.org/pdf/<id>` and `export PATH=$HOME/.local/bin:$PATH`; capture_pdf should rewrite abs→pdf.
 
 **Status:** open
+
+### 2026-12-11 — capture_pdf on arxiv /abs/ captures only the abstract; audit_captures does not flag it
+
+**Scope:** kit
+
+**Observation:** `tools.capture_pdf --engine pymupdf --src https://arxiv.org/abs/<id>` captures only the abstract page (the PDF body ends up as an image), and `tools.audit_captures` does not flag the result as thin. Fallback that worked this run: `tools.capture_url --url https://arxiv.org/html/<id>v1` (774-1425 lines per paper, some math symbols/equations stripped). Also: `poetry` lives in `~/.local/bin`, which is not on PATH in non-login shells.
+
+**Implication:** weekly-brief step 4 should use `https://arxiv.org/pdf/<id>` or fall back to `tools.capture_url` on `arxiv.org/html/<id>v1`; `audit_captures` should flag abstract-only captures as thin; export `PATH=$HOME/.local/bin:$PATH`.
+
+**Status:** open

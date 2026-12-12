@@ -23,6 +23,7 @@ Persistent radar for this wiki. Populated by `/weekly-brief` (up to 10 entries p
 - DUEL (arXiv:2605.24794) — adversarial self-play for VLMs: Challenger generates hard negative image-grounded claims; Solver verifies; extends self-play to multimodal without human annotation
 - CoSPlay (arXiv:2605.23491) — cooperative test-time self-play: model proposes code + unit tests, self-verifies correctness
 - Selection Is Not Learning (arXiv:2610.22029) — self-evolving loops accept non-improving updates; fresh-question commit checks (HeirCommit)
+- Preserving Task Principles in Recursive Self-Play (2612.14114) — drift control in recursive self-play
 
 ## Post-GRPO RL optimizers
 
@@ -106,6 +107,12 @@ Persistent radar for this wiki. Populated by `/weekly-brief` (up to 10 entries p
 - On-policy distillation failure dynamics (arXiv:2611.27125) — spurious agreement, uncorrected teacher mismatch
 - Rethinking Reasoning Effort: OPD or RL? (arXiv:2611.32131) — OPD keeps effort tiers separate
 - Evolve to Learn (arXiv:2611.32390) — gradient alignment picks experience worth self-distilling; code released
+- Not All Teachers Are Reachable (2612.11322) — off-manifold teacher unreachable; code released
+- ECOS exploration-calibrated OPSD (2612.09310) — entropy collapse under extrapolated targets
+- Trust-region SDFT (2612.08430) — high-divergence teachers drive forgetting; code released
+- Let's Fail Step by Step (2612.15491) — contrastive distillation from negatively steered self
+- Echo Distillation (2612.10980) — teacher seeing the prompt twice gives better targets
+- What Does Cross-Source OPD Transfer? (2612.06556) — transfer-analysis companion to OPD cluster
 
 ## Process reward models
 
@@ -148,6 +155,7 @@ Persistent radar for this wiki. Populated by `/weekly-brief` (up to 10 entries p
 - MATCH (arXiv:2609.20082) — curriculum scheduling + hierarchically-gated tool-learning rewards
 - Verifiable Hidden Dynamics Play (arXiv:2609.27321) — auto-curriculum via generated verifiable RL environments from solved mechanisms
 - A-RSI, Adaptive Task Refresh for Zero-Data Multimodal Self-Improvement (arXiv:2610.38568) — refresh task pool when reward variance/accuracy plateau; 11-benchmark avg 57.77→61.05 with 800 fresh tasks
+- Adaptive Curriculum with Difficulty-Conditioned Entropy Regularization (2612.08005) — RL fine-tuning curriculum plus entropy control
 
 ## Variable-granularity / concept-level architectures
 
@@ -213,6 +221,8 @@ Persistent radar for this wiki. Populated by `/weekly-brief` (up to 10 entries p
 - RL Forgets! Towards Continual Policy Optimization (CPO, arXiv:2607.04364) — standard RL still forgets because the KL regularizer is on current-task data; replay-free prior-task KL; code github.com/MaolinLuo/CPO; tension with Retaining by Doing (2510.18874) and RFT-mitigates-forgetting
 - Two Timescales of Forgetting (arXiv:2611.33302) — behaviour suppressed fast, representations erode slowly; code
 - InstructReplay (arXiv:2611.32918) — replaying own initial answers cuts benchmark loss; code
+- Optimizer State as Implicit Protection Against Forgetting (2612.16785) — optimizer-side forgetting mechanism
+- Stale Momentum in Muon at Data Switches (2612.10927) — avoidable forgetting from stale momentum
 
 ## RL optimizer miscellany
 

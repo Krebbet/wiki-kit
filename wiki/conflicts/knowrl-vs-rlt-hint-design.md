@@ -50,3 +50,8 @@ Surfaced via the 2026-04-23 weekly sweep. KnowRL (arXiv:2604.12627) Sec 4.2 and 
 - [[../research/teacher-student-rl/fin-sd-hindsight-self-distillation]] (2610.36082) — a third position: once the error site is localized, hint content and writer strength barely matter (placebo 72.52 vs informative 72.19; self writer = 120B writer). Soft evidence against content-sensitive hint design; CIs overlap and there is no hint-free control.
 - [[../research/rlvr-mechanics/what-outcome-rl-buys]] (2610.34894) — hint channel in an 8B outcome-RL probe gave +0.01 [-0.01,0.03] held-out over plain RL; teacher derivation -0.05. Small-scale null for knowledge installation via hints (1 seed, 1 domain).
 - [[../weekly-briefs/2026-10-30]] — extended by the 2026-10-30 weekly sweep
+
+## Update 2026-12-11 (weekly-brief)
+
+- [[../research/teacher-student-rl/hintfork-privileged-info-experiments]] (2612.09090) — hint information content matters: HintFork's no-premises teacher ablation costs 2.1-3.0 OOD points (Table 2), in tension with the placebo-hint result in [[../research/teacher-student-rl/fin-sd-hindsight-self-distillation]]. Different regime (hints choose which step the student tests, unbiased two-branch estimator, visual math, Qwen2.5-VL-7B, no seed variance). Neither KnowRL's minimal-subset nor RLT's maximal-context design is tested directly.
+- [[../weekly-briefs/2026-12-11]] — extended by the 2026-12-11 weekly sweep

@@ -107,3 +107,8 @@ Conflict between captured wiki pages (no single raw doc — this is a cross-sour
 
 - [[../research/rlvr-mechanics/rl-take-off-successful-groups]] (2611.26084) — regime-dependent reconciliation: below a successful-group-count threshold RL sharpens, above it discovers. Caveat: tiny synthetic world, and the rare action still had nonzero base probability. No ruling.
 - [[../weekly-briefs/2026-11-20]] — extended by the 2026-11-20 weekly sweep
+
+## Update 2026-12-11 (weekly-brief)
+
+- [[../research/self-play/grsp-generalization-rewarded-self-play]] (2612.09570) — GRSP reports Pass@32 on AIME24 of 53.33 (base) to 80.00 (R23) and AIME25 30.00 to 66.67, framed as true capability-boundary expansion against Yue et al. Weak evidence against the support-bound side: $k=32$ only, 30-problem sets, base is already a thinking model (Qwen3-8B), single run. No ruling.
+- [[../weekly-briefs/2026-12-11]] — extended by the 2026-12-11 weekly sweep

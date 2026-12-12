@@ -161,3 +161,9 @@ Editorial synthesis. All claims trace to [[spag]], [[sqlm]], [[spice]], [[unders
 [[../teacher-student-rl/opse-zero-data-self-evolution]] (arXiv:2612.00577) extends the zero-data proposer family (AZR, [[r-zero]], G-Zero) with a proposer that writes a problem plus a teacher-only hint, rewarded by hint-induced teacher-student KL gated on majority-answer preservation/strengthening (label-free, verifier-free). The student then learns by on-policy self-distillation, not RL. Evidence for the proposer-critical framing: with no synthesizer training the pipeline already gains +1.9 avg (Qwen3-4B), and training the proposer adds +1.4 more (59.0); dropping the KL term falls back to 57.7. Against R-Zero, which falls below the base checkpoint in the authors' reproduction (-0.4 / -0.7 / -1.1 avg). Gains are mostly few-attempt reliability (pass@256 +0.9), consistent with the Invisible-Leash reading ([[invisible-leash]]). Candidate for the next numbered shape in [[../synthesis/proposer-reward-shapes]].
 
 - [[../../weekly-briefs/2026-12-04]] — brought in by the 2026-12-04 weekly sweep
+
+## Update 2026-12-11: GRSP adds a transfer-aware proposer reward
+
+[[grsp-generalization-rewarded-self-play]] (arXiv:2612.09570) replaces the pass-rate ($p\approx1/2$) proposer reward of [[r-zero]] and [[azr]] with a forward-only top-k tail log-prob gain measured on held-out hard frontier probes, arguing pass-rate rewards are blind to transfer direction. Reports +4.2 to +5.2 pp math-OOD over R-Zero on Qwen3-8B and GLM-4-9B plus math-to-code transfer. Its Pass@32 "capacity expansion" claim (AIME24 53.33 to 80.00) pushes against [[invisible-leash]] and [[yue-rlvr-boundary]], but only at $k=32$, on 30-problem sets, on a thinking base: weak evidence, extends [[../../conflicts/invisible-leash-vs-spiral-transfer]]. Candidate for the next numbered shape in [[../synthesis/proposer-reward-shapes]].
+
+- [[../../weekly-briefs/2026-12-11]] — brought in by the 2026-12-11 weekly sweep

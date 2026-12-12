@@ -44,3 +44,10 @@ Surfaced via the 2026-10-02 weekly sweep: arXiv:2609.35259 abstract, `raw/resear
 - Effect on positions: A is weakened as a magnitude claim where SFT was not tuned for retention, not refuted. B's lr-dependence is reproduced for demonstration SFT/SDFT.
 - Resolution rule still unmet: GRPO is not lr-swept, gain is not matched, no outcome-reward method is swept. **Stays open.**
 - [[../weekly-briefs/2026-11-27]] — extended by the 2026-11-27 weekly sweep
+
+## Update 2026-12-11 (weekly-brief)
+
+- [[../research/catastrophic-forgetting/within-task-forgetting-rlvr-agn]] (2612.11064): within one RLVR run, forgetting appears after the plateau and tracks Adam update-noise variance, not KL or the expected update; at 0.5x LR none is detectable, at 3x LR more than 10x chance. AGN removes about two thirds at 3x LR. Supports LR/update-magnitude as the lever (Position B flavour) inside RL itself. Scope: in-run, relative to the plateau policy.
+- [[../research/teacher-student-rl/opd-recovery-transfer-forgetting]] (2612.13544): the offline-CE arm recovers equally (93% vs 94%) and also does not forget, so on-policy data is not shown to be the protective factor there. Same-init, shared-base conditions and small forgetting benchmarks may explain it. Soft evidence.
+- Resolution rule still unmet (no matched-gain, LR-swept outcome-reward comparison). **Stays open.**
+- [[../weekly-briefs/2026-12-11]] — extended by the 2026-12-11 weekly sweep
