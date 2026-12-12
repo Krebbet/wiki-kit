@@ -36,3 +36,4 @@ HUST / ByteDance Seed / Toronto (arXiv:2611.34923). Looped Transformer that reus
 - [[multi-branch-transformer]] - parallel Joint-KV / KV-efficiency design.
 - [[par-progress-aligned-recurrence]] - alternative looped training objective.
 - [[conflicts/looped-parameter-sharing-benefit]]
+- [[loopmax]] - speculative decoding for looped models.

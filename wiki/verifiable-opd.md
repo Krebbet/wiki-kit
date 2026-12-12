@@ -35,3 +35,4 @@ Stanford / Google DeepMind (arXiv:2611.30325). Weights the teacher's implicit re
 - [[dopd-dual-on-policy-distillation]]
 - [[p2-mopd]] - learned weighting variant of OPD.
 - [[high-entropy-tokens-rlvr]] - contrasting answer to sparse verifier credit.
+- [[ecos-self-distillation]] - entropy collapse under extrapolated targets.

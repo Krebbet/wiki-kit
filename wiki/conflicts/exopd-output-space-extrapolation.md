@@ -17,6 +17,10 @@
 ## Resolution rule
 Run both ExOPD implementations on one teacher/student pair with the same KL form, step count and seeds. Until then treat ExOPD's sign as setup-dependent.
 
+## Update 2026-12-12: mixed, scale-dependent third data point
+[[ecos-self-distillation]] (arXiv:2612.09310), 3 seeds: ExOPSD (w 0.05-0.30) vs OPSD five-task averages +3.2 (1.7B), +1.7 (4B), -2.1 (8B), with entropy collapse in 10/13 Physics-1.7B runs. Entropy-calibrated targets beat OPSD at all three sizes (omega selection possibly on test). Not like-for-like with either position: the teacher is an answer-privileged EMA of the student, not an RL teacher.
+
 ## Related
+- [[ecos-self-distillation]]
 - [[verifiable-opd]]
 - [[ride-opd-residual-extrapolation]]

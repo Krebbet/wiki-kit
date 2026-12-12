@@ -57,6 +57,8 @@ Catalog of all pages in this wiki. Updated on every ingest.
 | [[ncp-arch-preview]] | Shanghai AI Lab/SJTU (arXiv:2609.10715). Scales discrete-concept latent-space LM (joint NTP + product-quantized Next-Concept-Prediction) to 8.9B/5.73T tokens — largest latent-space LM to date; 1.95× faster convergence +2.45pt macro-average over token-matched OLMo-3-7B. New hierarchical IRC/CRC residual mechanism. Direct scale-up of ConceptLM. |
 | [[memory-attention]] | Jiale Kang (arXiv:2609.28399, Sept 2026). Replaces attention's value projection entirely with V = K + Norm(M), a layer-specific token-ID-indexed lookup table — collapsing value projection + token embedding into one additive construction. Beats standard attention on PPL/downstream at matched token budgets (373M–2.8B); MA-Offload cuts GPU parameter storage 55% via CPU-residency prefetch. Code released. |
 | [[par-progress-aligned-recurrence]] | PAR (arXiv:2610.27628): retrofitted looped Qwen2.5-0.5B with progress-aligned per-iteration targets + RMS state-norm anchoring; 95.5% at 16× length on swap-S5 (RLT 55.7%); parameter-free learned halting. High seed variance, no code. |
+| [[minimax-sparse-attention-2]] | arXiv:2612.07395. MiniMax-M4 sparse attention: shared-KV main branch, exp-free indexer, 2-layer lookahead, pooled index keys; kernel-level speedups only. |
+| [[loopmax]] | arXiv:2612.11533. Speculative decoding for looped Transformers; 9.90x over AR, 1.85x DFlash (loss confounded). |
 
 ## Training & optimization
 
@@ -115,6 +117,8 @@ Catalog of all pages in this wiki. Updated on every ingest.
 | [[jev-as-a-judge]] | CMU (arXiv:2609.26550). Benchmarks a hosted decision-only (no-CoT) LLM-judge against 16 generative/RM judges: within 3pp of GPT-6 Astra on calibrated preference/factuality tasks at 0.36% of its fee, but −15 to −20pp on derivation-checking and style-adversarial tasks. Frozen confidence-threshold cascade retains ~99% of GPT-6's accuracy at under half its fee; confidence signal collapses to chance (AUROC 0.518) on reference-free prose grading. |
 | [[evolutionary-search-eval-rigor]] | IBM Research (arXiv:2609.19799). Methodological critique of LLM-driven evolutionary program/prompt search (AlphaEvolve/FunSearch/OpenEvolve-style): the optimal seeds-vs-iterations budget split — and even which strategy "wins" — reverses depending on total budget. Higher seed counts surface a validator exploit invisible at low seed counts (a strategy scores ~4× others by dropping 99% of a scheduling workload while still passing the validity check). |
 | [[self-play-pretraining-zero-data]] | Cowsik, Dolev, Li et al. (arXiv:2609.30063). Pretrains transformers with **zero human data**: generator/learner self-play over universal-Turing-machine programs, reward = gradient-alignment with the learner's actual recent parameter movement (not raw prediction difficulty). Zero-shot loss on held-out natural data (text/image/speech/music/DNA) scales as a predictable power law purely from self-play compute; adaptive sampling is load-bearing (fixed-prior sampling scales far slower). |
+| [[ecos-self-distillation]] | arXiv:2612.09310. Entropy-calibrated extrapolated self-distillation; prevents exploration collapse; omega possibly picked on test. |
+| [[zgcm-benchmaxxing]] | arXiv:2612.09708. Failure-driven task synthesis + SFT on Qwen3.8-27B: targeted benchmarks up, held-out mixed. |
 
 ## Self-supervised learning
 
@@ -148,6 +152,7 @@ Catalog of all pages in this wiki. Updated on every ingest.
 | [[coevo-rsi]] | CoEvo-RSI (arXiv:2610.25078): model–harness co-evolution with checkpoint+harness archive, TIES-merged inheritance and TIMR mismatch metric; SFT-only Qwen3.5-9B; wins mostly on "Who" accuracy, lags on When/BIRD. |
 | [[wildawm-cua-environment-synthesis]] | WildAWM (arXiv:2610.26828): open-model synthesis of persona-driven GUI+MCP+CLI worlds and 341 gated verified tasks; GRPO lifts Qwen3.6-35B-A3B +10.58 / Qwen3.5-4B +8.21 over 8 OOD benchmarks. Code released. |
 | [[socratic-skill-learning]] | SSL (arXiv:2610.17860): Educator coaches Student mid-practice, Student authors the Agent Skill; +8.2 pp over No Skill vs +0.5 for expert authoring; ships SkillTransferBench. |
+| [[rsi-exam]] | arXiv:2612.12838. Hidden-set research-improvement benchmark, 80 tasks, 19 systems; all drop visible to hidden. |
 
 ## Computer vision / 3D
 

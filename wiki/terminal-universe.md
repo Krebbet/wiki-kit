@@ -22,3 +22,4 @@ Usable by any team with a corpus of terminal/CLI or SWE agent trajectories (Clau
 - [[skill-self-play]] — also Qwen/Alibaba; synthesizes new tasks from existing resources, via GRPO self-play rather than SFT+verifiers.
 - [[argus-agentic-runtime]] — shares the verifier-gated, agent-authored task/evidence design pattern.
 - [[memoharness]] / [[skillopt]] — agent-as-editor/validator loops in the adjacent harness/skill-optimization space.
+- [[zgcm-benchmaxxing]]

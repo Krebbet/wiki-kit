@@ -49,3 +49,4 @@ Large reproducibility study (ShanghaiTech/ByteDance; 7 evolution methods, 6 mode
 - [[huxley-godel-machine]] - self-improving agent selection by benchmark score.
 - [[kimi-k3]], [[deepseek-v4]] - evaluated agent models.
 - [[recursive-collective-intelligence]] - gated group-level generations; several gains reported on selection sets.
+- [[rsi-exam]]

@@ -390,3 +390,9 @@ Autonomous weekly sweep (week of 2026-11-28). Sources: HF daily_papers API (11-2
 Autonomous weekly sweep (week of 2026-12-05). Sources: HF daily_papers API (11-30..12-04; 11-29, 12-05 empty), alphaXiv, Latent Space AINews, Thinking Machines blog, WebSearch. Reddit/X not reached.
 
 **Captured and ingested (marker, audit clean, 5/5 summaries validated):** [[recurloop-transformer]] (2612.03907), [[platonic-reasoning]] (2611.41696), [[reward-undetected-violations]] (2612.04113), [[pocketrl]] (2611.37942), [[freehand-minimal-harness]] (2612.02442). Note added to [[conflicts/looped-parameter-sharing-benefit]]. Soft Freehand-vs-[[memoharness]] tension recorded on the page only (no conflict file opened). Ingest subagents read the papers partially (recurloop 1/3, freehand ~half); see pages.
+
+## [2026-12-12] weekly-brief | 5 captured, 10 watchlisted
+
+Autonomous weekly sweep (week of 2026-12-12). Sources: HF daily_papers API (12-07..12-11; 12-05/06/12 empty), HF weekly W50 (truncated), alphaXiv, Latent Space RSS (partial; /archive returned HTTP 400), Thinking Machines and Anthropic indexes, arXiv, WebSearch. Reddit, X, Discord, podcasts, awesome-lists not checked.
+
+**Captured and ingested (pymupdf, audit clean, 5/5 summaries validated):** [[minimax-sparse-attention-2]] (2612.07395), [[loopmax]] (2612.11533), [[ecos-self-distillation]] (2612.09310), [[zgcm-benchmaxxing]] (2612.09708), [[rsi-exam]] (2612.12838). Updated [[conflicts/exopd-output-space-extrapolation]]. Ingest subagents skipped appendices/figures; see pages.

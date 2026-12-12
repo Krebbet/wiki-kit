@@ -87,6 +87,7 @@ Podcasts with RSS feeds can be programmatically sampled for episode titles + des
 | Dwarkesh Podcast | https://www.dwarkesh.com/podcast | Long-form interviews with frontier researchers (OpenAI, DeepMind, Anthropic). Alignment, scaling, capabilities. | 2026-04-21 | active |
 | Latent Space | https://www.latent.space/ | AI-engineering deep dives; fast to cover new techniques. | 2026-04-21 | active |
 | Latent Space AINews | https://www.latent.space/archive | Daily AINews digest of arXiv/X links grouped by RL, architectures, memory, self-improving agents, benchmarks; dense multi-source signal. | 2026-10-17 | active |
+| Latent Space RSS feed | https://www.latent.space/feed | Route to AINews when /archive fails (HTTP 400 on 2026-12-12); very large, only the newest posts are readable in one fetch. | 2026-12-12 | probation |
 | The Cognitive Revolution | https://www.cognitiverevolution.ai/ | Nathan Labenz — balance of technical and strategic AI content. | 2026-04-21 | active |
 | TWIML AI Podcast | https://twimlai.com/podcast/twimlai/ | Sam Charrington — research-oriented ML interviews. Long-running, broad. | 2026-04-21 | active |
 | Practical AI | https://changelog.com/practicalai | Applied ML; occasionally surfaces tooling relevant to fine-tuning / MLOps. | 2026-04-21 | probation |

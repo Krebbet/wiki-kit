@@ -511,3 +511,28 @@ Papers and projects referenced in radar-2026-04 summaries that *would* deserve t
 ## Architectures & sequence models (continued — weekly-brief 2026-12-05)
 
 - **Native Scalable Memory Models with Transformers (MeT) (https://arxiv.org/abs/2611.37432)** — Separately scalable recurrent visual memory; HF 67; code (hustvl/MeT). *(weekly-brief 2026-12-05.)*
+
+## Architectures & sequence models (continued — weekly-brief 2026-12-12)
+
+- **CausalViT (https://arxiv.org/abs/2612.11463)** — Causal vision encoder with constant history memory (Kimi Delta Attention + bounded recent attention) to million-token scale; HF 75. *(weekly-brief 2026-12-12.)*
+- **Inkling 2 Mini Base (Thinking Machines) (via https://www.latent.space/feed)** — 26.4B total / 5.4B active MoE with middle 12 of 24 layers looped 3x; second-hand, unverified. *(weekly-brief 2026-12-12.)*
+
+## RL / post-training (continued — weekly-brief 2026-12-12)
+
+- **Training Language Models to Orchestrate Their Own Exploration (https://arxiv.org/abs/2612.13552)** — Trains orchestrators that delegate lines of inquiry; alphaXiv trending. Abstract-level only. *(weekly-brief 2026-12-12.)*
+- **Not All Teachers Are Reachable (https://arxiv.org/abs/2612.11322)** — Statistical-manifold account of OPD: larger teachers can lie off the student manifold; same-arch RL teachers are reachable; HF 22, code. *(weekly-brief 2026-12-12.)*
+- **Training LLMs to Guide Research by Studying AI Research Papers (https://arxiv.org/abs/2612.15445)** — Trains on decisions extracted from papers to improve research proposals; alphaXiv trending. *(weekly-brief 2026-12-12.)*
+
+## Self-improving agents (continued — weekly-brief 2026-12-12)
+
+- **SearchEvo: Harness RSI for Search Agents (https://arxiv.org/abs/2612.15230)** — Seven-layer harness decomposition with locked evaluation layers; HF 33. *(weekly-brief 2026-12-12.)*
+- **DejaVuBench (https://arxiv.org/abs/2612.10884)** — Ultra-long-horizon experience transfer: in-context vs external memory, nine models; HF 32. *(weekly-brief 2026-12-12.)*
+
+## Benchmarks & evaluation (continued — weekly-brief 2026-12-12)
+
+- **The Shelf Life of LLM Findings (https://arxiv.org/abs/2612.14811)** — Rechecks 50 published LLM claims; alphaXiv trending. *(weekly-brief 2026-12-12.)*
+
+## Infrastructure (continued — weekly-brief 2026-12-12)
+
+- **MintZero: Multi-LoRA Training Without Synchronization (https://arxiv.org/abs/2612.15016)** — Asynchronous multi-GPU multi-tenant LoRA training with no collective communication; HF 40. *(weekly-brief 2026-12-12.)*
+- **Armil: Verifiable RSI of AI Infrastructure (https://arxiv.org/abs/2612.11567)** — Self-hosted model optimizes its own serving stack, gated by independent operator verification; HF 13, code. *(weekly-brief 2026-12-12.)*
