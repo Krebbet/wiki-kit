@@ -28,3 +28,8 @@ arXiv preprint, vendor-affiliated (NVIDIA), not peer reviewed: collect-but-confi
 ## See also (2026-12-06)
 
 - [[patterns/freehand-minimal-harness]] — model-driven context edits matched 90% threshold compaction in accuracy at 7-19% lower cost (self-reported)
+
+## See also (2026-12-13)
+
+- [[evaluation/harnesstax]] — tension: compacting earlier in Claude Code (Opus 5.5, 15 TB4 tasks) raised cost and time and lowered success. Scope differs (threshold compaction in one harness), so no conflict file.
+- [[evaluation/vendor-onboarding]] — daily compaction cut missed actions but left wrong held values.

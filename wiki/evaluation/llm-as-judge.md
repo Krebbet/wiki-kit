@@ -54,3 +54,7 @@ Start with capable models (GPT-4o-class, Claude Sonnet-class at 2025–2026 tier
 - [[error-analysis]] — prerequisite
 - [[failure-modes]] — cost hierarchy and what judges cannot catch
 - [[benchmarks]] — why public benchmarks are not a judge substitute
+
+## See also (2026-12-13)
+
+- [[evaluation/judge-panel-majority-vote]] — a multi-model majority can trail one label-selected judge; audit the aggregation rule, not only the judges.

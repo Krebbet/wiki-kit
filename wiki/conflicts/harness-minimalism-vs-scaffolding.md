@@ -26,9 +26,18 @@ From [[patterns/freehand-minimal-harness]]: one bash tool, a ~200-word descripti
 
 Resolution rule: escalate to curator ruling when (a) an independent replication of Freehand or a head-to-head with a scaffolded harness at matched capability appears, or (b) the crossover point is measured. Until then, advise: scaffold by model tier, and treat Freehand numbers as directional.
 
+## New evidence (2026-12-13)
+
+- **[[evaluation/harnesstax]]** (arXiv 2612.05657, controlled, 8 models): with success tests paired by task, harnesses differ detectably on success in 2 of 72 comparisons (0 after correction) and on cost in 51 of 72. Minimal Pi sits on the cost-success frontier but is not always cheaper. This agrees with Position A on cost and does **not** reproduce large success gains from minimalism. Harnesses and models differ from Freehand's, and the test has about 50% power for a 10 pp gap, so it is not an independent replication.
+- **[[patterns/harness-anti-patterns]]** (Anthropic, vendor, toy benchmark): forced verification, per-call review and forced delegation added 23-89% cost on frontier Claude models without accuracy gain. Same direction as Position A, and from the model vendor.
+
+Status stays **OPEN**: neither source measures the crossover by capability tier. The cost side of Position A is now better supported than the success side.
+
 ## Source
 
 - `raw/research/weekly-2026-12-06/04-freehand.md`
+- `raw/research/weekly-2026-12-13/03-harnesstax.md`
+- `raw/research/weekly-2026-12-13/01-unhobbling-agent-harnesses.md`
 
 ## Related
 

@@ -63,3 +63,7 @@ Anthropic pairs CLAUDE.md with a short, code-owner-written REVIEW.md that the au
 - [[case-studies/cursor-agent-harness]] — named AGENTS.md adopter
 - [[patterns/harness-design-space]] — AGENTS.md found in the wild in empirical harness survey
 - [[governance/claude-code-review-at-anthropic]] — REVIEW.md as reviewer-specific context file
+
+## See also (2026-12-13)
+
+- [[security/context-rules-not-controls]] — rules in AGENTS.md were still violated in 38.1% of runs (one model, one harness).

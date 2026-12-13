@@ -59,9 +59,9 @@ These are high-signal writeups from the labs shipping frontier agent products. W
 | Claude / Anthropic Blog | https://claude.com/blog | Agent harness design, Claude Code, context engineering, coding-agent case studies, capability announcements, model cards, agent benchmarks. | 2026-04-22 (URL corrected 2026-08-23) | active |
 | OpenAI Blog | https://openai.com/blog | Agent SDK, GPT-agents, model + tool-use releases. | 2026-04-22 | active |
 | DeepMind Blog | https://deepmind.google/discover/blog | Frontier agent / RL research. Lower frequency but high signal when on-topic. | 2026-04-22 | probation |
-| Cognition (Devin) | https://cognition.ai/blog | Devin / autonomous coding-agent writeups. | 2026-04-22 | active |
+| Cognition (Devin) | https://cognition.com/blog | Devin / autonomous coding-agent writeups. | 2026-04-22 | active |
 | Cursor Blog | https://cursor.sh/blog | Fast-apply, inline-edit, coding-agent product posts. | 2026-04-22 | active |
-| Factory AI | https://www.factory.ai/news | Droid / autonomous-agent case studies and engineering notes. | 2026-04-22 | active |
+| Factory AI | https://factory.com/news | Droid / autonomous-agent case studies and engineering notes. | 2026-04-22 | active |
 | LangChain Blog | https://blog.langchain.dev | Framework trends, agent eval patterns (LangSmith), field reports. | 2026-04-22 | active |
 | LlamaIndex Blog | https://www.llamaindex.ai/blog | RAG-heavy; occasional agent / workflow patterns. | 2026-04-22 | probation |
 | Replit Blog | https://blog.replit.com | Agent v2 / coding-agent posts. | 2026-04-22 | probation |
@@ -72,6 +72,7 @@ These are high-signal writeups from the labs shipping frontier agent products. W
 | releases.sh coding-agents digest | https://releases.sh/collections/coding-agents | Weekly AI-generated digests of coding-agent changelogs (Cursor, Cognition); secondary, good for spotting vendor changelog URLs. New watch 2026-11-15. | 2026-11-15 | probation |
 | claude.dev blog | https://claude.dev/blog/ | Claude Code engineering posts (code review, verification). New watch 2026-11-29. | 2026-11-29 | probation |
 | Anthropic Research | https://www.anthropic.com/research | Frontier Red Team / security research posts (honeytokens, 2026-12-03) still publish here even though engineering content moved to claude.com/blog. New watch 2026-12-06. | 2026-12-06 | probation |
+| Cloud Security Alliance AI research notes | https://labs.cloudsecurityalliance.org/research/ | Dated agent-security incident notes that cite originals (backup-skill exfiltration). Secondary. New watch 2026-12-13. | 2026-12-13 | probation |
 
 ## GitHub awesome-lists
 

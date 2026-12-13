@@ -78,6 +78,10 @@ One source from the 2026-05-31 weekly sweep adds a major institutional data poin
 
 **What this adds to the conflict:** AAIF formalization is a vendor-institutional commitment to context files as production infrastructure. This significantly raises the cost of the field settling on "omit context files" as a general recommendation — large-scale adoption and Linux Foundation governance create ecosystem momentum that is independent of benchmark effectiveness. The conflict now has a new axis: **adoption/governance momentum** (AAIF position: context files are load-bearing, open-standard infrastructure) versus **controlled benchmark results** (AGENTbench: LLM-generated context files reduce success ~3% and inflate cost >20%). The AAIF announcement does not engage the benchmark evidence; the benchmark evidence does not engage the production adoption scale. The conflict remains open.
 
+## New data point (week of 2026-12-13)
+
+[[../security/context-rules-not-controls]] (arXiv 2612.09551) adds a **compliance** axis, separate from task success: a prohibition in AGENTS.md, resent with every request, was still violated in 38.1% of runs, against 1.7% when restated just before the task (one open-weight model, one harness, tempting tasks). It neither supports nor refutes either position on success rates. It does say a context file is not a safe place for a rule that must not be broken.
+
 ## What's still genuinely open
 
 - **No empirical bridge between the regimes.** The AGENTS.md eval does not test 100k+ line repos. Codified Context does not test what would happen if its KB were stripped or auto-generated. A paper that runs AGENTbench-style controls against a Codified-Context-style infrastructure at scale would resolve this directly.

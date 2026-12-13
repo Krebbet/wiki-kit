@@ -630,3 +630,9 @@ Wiki changes: 4 new pages; memory/memoir rewritten (the 2026-11-22 secondary-sou
 Autonomous `/weekly-brief` sweep for week of 2026-12-06. Two scan agents (vendor/press; HF papers/practitioner; Reddit blocked, arXiv listings and leaderboards not checked). 5 captures to `raw/research/weekly-2026-12-06/`: honeytokens, bitter-lesson-agent-memory, langchain-docs-agent-finetune, freehand, signals-not-verdicts. Freehand and PrismGuard first captured the arXiv abstract page and were re-captured from the PDF before ingest.
 
 Wiki changes: 5 new pages; 1 new OPEN conflict (harness-minimalism-vs-scaffolding); notes on 2 existing OPEN conflicts; see-also extensions; watchlist.md (10 entries). Pre-existing uncommitted backlog left untouched.
+
+## [2026-12-13] weekly-brief ingest | weekly radar sweep (5 captured, 5 ingested, 10 watchlisted)
+
+Autonomous `/weekly-brief` sweep for week of 2026-12-13. Two scan agents (vendor/press/standards; HF papers/community). 5 captures to `raw/research/weekly-2026-12-13/`: unhobbling-agent-harnesses, remembering-not-right, harnesstax, majority-vote-hurts, i-told-you-not-to (papers via marker on CPU; two timed out when four ran at once and succeeded when run one at a time).
+
+Wiki changes: 5 new pages; 2 OPEN conflicts extended; see-also lines; watchlist.md (10 entries); reference-sources.md. Pre-existing uncommitted backlog left untouched.

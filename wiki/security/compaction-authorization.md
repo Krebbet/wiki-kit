@@ -44,3 +44,7 @@ Replayed benchmark sessions; gate not integrated in a production harness; long s
 - [[security/prismguard-signal-guard]] — learned pre-execution tool-call guard with rule-composable postures; an action-layer data point (2026-12-06)
 
 Note (2026-12-06): [[patterns/freehand-minimal-harness]] exposes the live transcript as a model-editable file; the authorization implications of that surface are unaddressed in the paper.
+
+## See also (2026-12-13)
+
+- [[security/context-rules-not-controls]] — measured rule loss under OpenClaw compaction and an external tool-call checker.

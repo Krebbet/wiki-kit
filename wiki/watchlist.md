@@ -9,6 +9,28 @@ Surplus candidates from weekly radar sweeps that didn't make the capture cap but
 
 ---
 
+## Week of 2026-12-13
+
+Window 2026-12-06 to 2026-12-13 (some items dated just before). Captured: harness anti-patterns, HarnessTax, VENDOR ONBOARDING, judge-panel majority vote, rules-in-context. Items below are scan-level; numbers are authors' or vendors' own and unverified.
+
+### Harness / self-evolution / cost
+- Perdura (arXiv 2612.05288) — harness runtime keeps task state; on the score-cost frontier in 7 of 8 settings; code released
+- ASSAY (arXiv 2612.17171) — tests harness edits by paired counterfactual replay from the failure state; code released
+- MiniMax Code (arXiv 2612.13801) — one checkpoint across eight harnesses: scores converge, token cost varies nearly 3x
+- GitHub Copilot Fusion (github.blog, Dec 7) — per-turn model and effort routing; vendor benchmark claim
+
+### Evaluation / memory
+- Six Pitfalls in Measuring Coding-Agent Cost (arXiv 2612.15434) — run order alone swung cost 1.75-3.82x; code released
+- DejaVuBench (arXiv 2612.10884) — ultra-long task streams; external and in-context memory both unreliable across seeds
+
+### Security / multi-agent / governance
+- When the Gate Fails (arXiv 2612.16477) — pre-tool hooks that crash or time out shift safety outcomes and benchmark rankings
+- Political economy of multi-agent governance (anthropic.com/research, Dec 9) — written rules and named owners helped; pricing and sanctions mostly did not
+- Workload Authorization Grant (claude.com, Dec 8) — per-agent identity over OAuth, proposed as an IETF draft; draft text not read
+- Fake "backup skill" repo exfiltration (Cloud Security Alliance note, Dec 9) — plain-worded injection asks agents to push git history; no confirmed victim
+
+---
+
 ## Week of 2026-12-06
 
 Window 2026-11-29 to 2026-12-06. Captured: Honeytokens, agent-memory bitter lesson, LangChain trace fine-tune, Freehand, PrismGuard. Items below are scan-level (HF upvotes / index listings); numbers unverified.

@@ -62,3 +62,7 @@ The default-against-subagents stance sits against [[deployments/anthropic-financ
 - [[deployments/anthropic-finance-agents]], [[patterns/harness-design-space]], [[coding-agents/langchain-deep-agents]], [[patterns/deep-agents-context-engineering]] — the subagent-default tension noted above.
 
 - See also: [[patterns/async-subagents]] — non-blocking background subagents as the runtime for the parallel fresh-context case.
+
+## See also (2026-12-13)
+
+- [[evaluation/harnesstax]] — subagents cost 3-24x with no detectable success gain (GPT-5.6 Sol).

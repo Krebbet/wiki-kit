@@ -231,6 +231,11 @@ Catalog of all pages in this wiki. Updated on every ingest.
 | [[patterns/finetune-on-production-traces]] | *(2026-12-06)* LangChain: Chat LangChain traces → benchmark → fine-tune GLM 5.3 Flash; answer-only DPO beat SFT/GRPO (which inflated tool calls); near GPT-6.1 Sol at far lower cost (vendor self-reported). |
 | [[patterns/freehand-minimal-harness]] | *(2026-12-06)* arXiv 2612.02442 — bash-only 'decide-nothing' harness with editable transcript beats first-party harnesses on score and cost for frontier models, reverses on lower tiers (self-reported); code released. See [[conflicts/harness-minimalism-vs-scaffolding]]. |
 | [[conflicts/harness-minimalism-vs-scaffolding]] | *(2026-12-06, OPEN)* Freehand minimal harness vs the wiki's scaffolding positions; proposed reconciling axis = model capability tier. |
+| [[patterns/harness-anti-patterns]] | *(2026-12-13)* Anthropic post — harness structure that now adds cost on frontier models (verification rituals, per-call review, forced delegation, tight budgets); vendor toy benchmark. |
+| [[evaluation/harnesstax]] | *(2026-12-13)* arXiv 2612.05657 — same model, different harness: success rarely differs detectably, cost does (median 1.33x, up to 5.1x). |
+| [[evaluation/vendor-onboarding]] | *(2026-12-13)* arXiv 2612.11030 — long-horizon agents miss actions or act on wrong held values; compaction and files do not check state against source. |
+| [[evaluation/judge-panel-majority-vote]] | *(2026-12-13)* arXiv 2612.11523 — a five-judge majority can trail one label-selected judge; votes alone cannot tell which. |
+| [[security/context-rules-not-controls]] | *(2026-12-13)* arXiv 2612.09551 — rules still in context are broken far more when distant than when restated; external tool-call checker. |
 | [[security/prismguard-signal-guard]] | *(2026-12-06)* arXiv 2612.06137 — learned stateful pre-execution tool-call guard; AgentDojo attack success 36.6%→8.3% at ~133 ms/check, 15% residual on hardest suite (self-reported preprint). |
 | [[conflicts/verbatim-vs-extracted-memory]] · [[conflicts/auto-mode-prompt-injection-defense]] | *(2026-12-06)* Notes added: model-strength axis (event-log search); honeytokens as an additional layer. Both still OPEN. |
 

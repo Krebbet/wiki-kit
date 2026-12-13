@@ -110,3 +110,8 @@ This source recommends structured context files (`feature_list.json`, `claude-pr
 - [[direct-corpus-interaction]] — both reject the abstracted-API-mediates-everything posture; Anthropic's harness ships explicit progress files, DCI ships explicit corpus traversal — distinct flavours of the same anti-mediation move.
 - [[patterns/anthropic-context-engineering]] — conceptual parent; this harness is a concrete production instantiation of the JIT/compaction/note-taking triad; the "compaction isn't sufficient" lesson is the operational refinement of the post's architectural-principle ordering.
 - [[claude-code-memory-ecosystem]] — practitioner landscape of Claude Code memory conventions; the markdown memory-bank pattern (`.claude/memory/` + `CLAUDE.md` read-instruction + session write-back) is the lightweight cousin of this page's `feature_list.json` / `claude-progress.txt` substrate.
+
+## See also (2026-12-13)
+
+- [[evaluation/vendor-onboarding]] — agent-written records drift and are followed without checking.
+- [[patterns/harness-anti-patterns]] — vendor view that newer models need less of this scaffolding.

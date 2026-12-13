@@ -92,3 +92,7 @@ The docs link to: https://www.anthropic.com/engineering/effective-harnesses-for-
 - [[codified-context]] — application-layer realisation of the same Initializer/Subsequent/End-of-session discipline.
 - [[anthropic-internal-study]] — names the cold-start problem the MEMORY PROTOCOL "ASSUME INTERRUPTION" line addresses.
 - [[context-folding]] — AgentFold is the per-step in-context compression peer to Anthropic's server-side compaction.
+
+## See also (2026-12-13)
+
+- [[evaluation/vendor-onboarding]] — silently edited records were followed in 77% of next actions.
