@@ -120,7 +120,7 @@ captured title before ingesting.
 | National audit bodies (GAO, UK NAO, Canada OAG) | Primary evidence on institutional performance | 2026-08-19 | UK NAO: active (2026-09-08); GAO capture-blocked (2026-08-25, confirmed 2026-09-08); Canada OAG untested |
 | OPM CHCOC memos / Federal Register (opm.gov/chcoc/latest-memos) | Primary reform documents for the US federal civil service | 2026-09-29 | active (2026-09-29) — one capture; PDFs need curl + `capture_pdf` (see Local conventions) |
 | IMF Working Papers (imf.org/wp) | Institutional-design content; open-PDF route around NBER blocks | 2026-10-06 | probation — direct PDF 403'd (2026-10-06, curl + browser UA too); try author/RePEc mirrors |
-| IGC (theigc.org) lectures and working papers | Open-access state-capacity/development material | 2026-11-17 | probation — one capture (Besley slides) |
+| IGC (theigc.org) lectures and working papers | Open-access state-capacity/development material | 2026-11-17 | active (2026-12-15) — Besley slides; Kenema brief |
 | IZA discussion papers (docs.iza.org) | Open-access mirror for CEPR/NBER papers that are gated | 2026-09-29 | active (2026-09-29) — recovered the CEPR-blocked Ukraine war paper |
 
 **Capture note (2026-08-25):** `oecd.org`/`oecd-ilibrary.org` and `gao.gov` both returned hard 403s to every
@@ -262,6 +262,13 @@ survey subagent.
 - Fifteenth sweep, 2026-12-08: 5 ingested. RePEc's JIE series page is `ideas.repec.org/s/cup/jinsec.html` (it lists article
   pages, which carry the Cambridge `identifier` URL); three captures. arXiv econ.GN monthly list gave two. Works in
   Progress feed needs `curl -L`. NBER and IfG/NAO searches returned nothing dated in window.
+
+- Sixteenth sweep, 2026-12-15: 5 ingested. arXiv econ.GN monthly list gave only one in-scope December paper. RePEc JIE series
+  (two captures via Cambridge `identifier` URLs), UK NAO (direct PDF by curl, then `capture_pdf`) and IGC (policy-brief PDFs
+  under `theigc.org/sites/default/files/<yyyy-mm>/`) were productive. IGC promoted to active. Trap: an IGC brief PDF URL
+  returned a different brief from the one its publication page names; check the captured title before ingesting. NBER, SSRN
+  and IZA were not meaningfully surveyed (unconfirmed, not dry). Africa gap partly closed again by
+  [[property-tax-enforcement-kenema-sierra-leone]]; Latin America by [[brazilian-rubber-biopiracy-and-institutional-change]].
 
 ## Related
 

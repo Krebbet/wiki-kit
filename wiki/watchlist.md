@@ -1,6 +1,6 @@
 ---
 setup_approved: true
-last_reviewed: 2026-12-08
+last_reviewed: 2026-12-15
 ---
 
 # Watchlist
@@ -471,6 +471,31 @@ Thin week. 1 captured (see `wiki/weekly-briefs/2026-11-03.md`). Search surfaced 
 ### Blogs, essays and commentary
 
 - How the world wiped out smallpox (Works in Progress, 4 Dec, https://www.worksinprogress.news/p/how-the-world-wiped-out-smallpox) — history of an international programme that succeeded.
+
+## Week of 2026-12-15
+
+5 captured, 5 ingested (see `wiki/weekly-briefs/2026-12-15.md`).
+
+### Working-paper and preprint feeds
+
+- Rights a la Carte (arXiv 2612.02510) — already listed 2026-12-08; still the strongest unpicked preprint (model of elites unbundling property rights from political rights).
+
+### Journals
+
+- How informal exchange persists under strong institutions: a triadic model of informal governance (JIE) — theory; informal/formal interaction.
+- State-seeking nationalism: small nations in multiethnic empires (JIE) — state formation and scale.
+
+### Data, indices and multilateral output
+
+- Organisations and service quality: Kampala's motorcycle taxis (IGC brief, Dec 2026; https://www.theigc.org/publications/organisations-and-service-quality-evidence-kampalas-motorcycle-taxis) — organisational form and service quality in an informal sector. The PDF URL tried returned the wrong brief; re-capture from the publication page.
+- How to improve the ministerial submissions system (IfG, Nov 2026) — Whitehall internal decision channel.
+- Youth justice: public service devolution in practice (IfG, Dec 2026) — devolution case, weak fit.
+
+### Blogs, essays and commentary
+
+- How Legal Reformers Broke America (Statecraft, 9 Dec) — procedural-law design failure; fit unconfirmed.
+- Macron greenbelt piece (Works in Progress, Dec 2026) — planning and state capacity; unread.
+- Brazilian competition-authority hearings (ProMarket, 8 Dec) — camp-balancing antitrust institutions.
 
 ## Related
 

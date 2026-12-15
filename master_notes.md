@@ -336,3 +336,9 @@ frontmatter, so the public URL survives only if the page writer adds it by hand 
 **Implication:** give `capture_pdf` a `--source-url` option that overrides the recorded URL.
 **Scope:** kit
 **Status:** open
+
+## 2026-12-15 — capture_pdf on a curl-downloaded PDF can silently capture the wrong document
+**Observation:** An IGC brief URL named for one study (Kampala taxis) served a different brief (Kenema property tax). `capture_pdf` has no way to notice; only the ingest subagent caught it.
+**Implication:** `/weekly-brief` step 4 should check each capture's first heading against the candidate title before ingest.
+**Scope:** kit
+**Status:** open

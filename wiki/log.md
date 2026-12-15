@@ -1784,3 +1784,7 @@ Thin week. 1 captured / 1 ingested (Cumming, "Owning What Can Quit", arXiv 2611.
 ## [2026-12-08] weekly-brief | fifteenth radar sweep
 
 5 captured, 5 ingested. New pages: [[environmental-centralisation-in-china]], [[long-run-dynamics-of-political-and-economic-institutions]], [[unobserved-compliance-and-dual-commitment]], [[central-bank-statement-continuity-persons-or-institution]], [[administrative-boundaries-and-functional-regions]]. [[rival-models-of-institutional-change]] given a dated note (status unchanged). 8 items watchlisted. Productive: JIE via RePEc, arXiv econ.GN monthly list.
+
+## [2026-12-15] weekly-brief | sixteenth radar sweep
+
+5 captured, 5 ingested. New pages: [[eligibility-requirements-and-procurement-corruption-risk]], [[nao-risk-management-in-government]], [[subsidiarity-and-institutional-stickiness-german-childcare]], [[brazilian-rubber-biopiracy-and-institutional-change]], [[property-tax-enforcement-kenema-sierra-leone]]. Eight candidates watchlisted. Capture mix-up: the IGC "Kampala motorcycle taxi" PDF URL returned the Kenema property-tax brief; the Kenema page was written and the Kampala brief is watchlisted for re-capture.
