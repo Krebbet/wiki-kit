@@ -1,6 +1,6 @@
 ---
 setup_approved: true
-last_reviewed: 2026-12-07
+last_reviewed: 2026-12-14
 ---
 
 # Watchlist
@@ -238,7 +238,7 @@ Format per item: `- <title> — <≤8-word tag>`. No URLs, no multi-sentence des
 - Platform 6 Co-operative soft launch (2026) — UK platform-coop with Loomio-based democratic governance; federation-build candidate
 - arXiv 2506.11947 (Intractable Cookie Crumbs, June 2025) — nexus of stateful consent banners + tracking cookies; tracking-defense substrate
 - OFN DFC API federated interoperability (June 2026 milestone) — *carried from May 25 overflow; signal confirmed*
-- NY One Fair Price Act — *Hochul signature pending; update from June 15 overflow; watch for signature/veto by Dec 31 2026*
+- NY One Fair Price Act — *Hochul signature pending; update from June 15 overflow; watch for signature/veto by Dec 31 2026* — *Reuters (Dec 14 2026) gives a Dec 23 deadline to sign, veto or amend*
 
 ## Recent additions (2026-06-15 weekly-brief overflow)
 
@@ -406,7 +406,7 @@ Format per item: `- <title> — <≤8-word tag>`. No URLs, no multi-sentence des
 
 ## Recent additions (2026-11-16 weekly-brief overflow)
 
-- NYC Council surveillance-pricing ban (Gothamist, Nov 12) — first municipal ban, online + in-store, up to $1,000/transaction; layers on June NY state law; creates measurable compliance surface
+- ~~NYC Council surveillance-pricing ban (Gothamist, Nov 12)~~ — *captured 2026-12-14 ([[regulatory/nyc-personalized-pricing-ban]])*
 - arXiv 2611.17012 "Anonymous in Name Only" — re-identification attack on EC DMA Art. 6(11) Google Search data anonymization; stress-tests DMA mandated-access substrate
 - arXiv 2611.16800 "A Code-Level Audit of X" — DSA recommender-code disclosure audit method, reusable
 - arXiv 2611.13527 "Repertoires of Contention" — computational tools for community resistance (bitcoin-mining plant); transferable counter-power template
@@ -454,3 +454,16 @@ Format per item: `- <title> — <≤8-word tag>`. No URLs, no multi-sentence des
 - California DFPI v. Berkshire subsidiaries — alleged gasoline price manipulation (via BIG only)
 - Apple Watch always-listening features — state AG review (404 Media)
 - Character.AI bankruptcy data sale — user chats; needs judge approval
+
+## Recent additions (2026-12-14 weekly-brief overflow)
+
+- arXiv 2612.05667 robots.txt honeypot audit — chatbots kept retrieving indexed content; OSF data
+- arXiv 2612.15715 ProvDOM — DOM provenance against shopping-agent attacks; code unchecked
+- arXiv 2612.15329 LLM pricing-agent adoption — modelled markup share rises, abstract only
+- arXiv 2612.12337 proof-carrying context auctions — LLM ads; dataset released
+- arXiv 2612.11839 better AI negotiators, worse markets — delegation theory, abstract only
+- arXiv 2612.17485 OpenAI Privacy Filter — redaction is not anonymity, abstract only
+- Backblaze file names sent to LinkedIn pixel (Ars Technica) — tracker leak
+- Hisense TV content fingerprinting (Tom's Hardware, Dec 6) — persists with ads disabled
+- Flock ALPR search reasons like "Because" (EFF) — log-audit method
+- DAWI worker-ownership conversion campaigns (thenews.coop) — federation-side exit pathway

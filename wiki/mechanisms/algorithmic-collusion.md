@@ -57,6 +57,8 @@ arXiv 2610.28787 (Tran and Yu, UMass, preprint) audits whether cartel-like price
 
 **Partial tension with Frick 2026.** Frick attributes deep-RL convergence to a learned reward-punishment mechanism. Tran and Yu find punishment thin or absent in small GRPO-trained LLMs. The agent classes differ (deep RL pricing agents vs small LLMs in stylised games), so this is partial tension, not contradiction; it does show the detection signature in the Frick section should be confirmed by a counterfactual test, not inferred from price series. No existing conflict page covers this theme, so none is opened.
 
+**Detector validity (2026-12).** In a simulated LLM market, message judges flagged talk that could not affect prices, and price screens flagged high prices with no communication; see [[mechanisms/collusion-enforcement-audit]] (arXiv 2612.08633, preprint, small n).
+
 ## Open questions
 
 - **[Updated 2026-06-22]** Convergence speed for deep RL agents is now empirically bounded by Frick 2026 — matching observed market dynamics. The open problem narrows to: (a) whether the result holds across market structures beyond repeated Bertrand competition, and (b) whether the learned reward-punishment scheme is detectable in live market data at sufficient statistical power.

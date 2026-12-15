@@ -76,6 +76,10 @@ Art.40.4 is a replicable mechanism. Any qualifying non-commercial research organ
 - Art.40.4 effectiveness depends on whether research findings are actually used to compel enforcement action. Data access without enforcement follow-through is a transparency measure, not a counter-power measure.
 - The 20-month implementation delay is symptomatic of a recurring DSA pattern: long, unpredictable waits between rule adoption and operational availability create uncertainty for organisations trying to use the DSA as intended.
 
+## FOCiS credit scoring (2025–2026)
+
+Government-funded feasibility study on a non-profit alternative to commercial credit bureaus; see [[regulatory/focis-fair-open-credit-scoring]].
+
 ## Source
 
 - `raw/research/lever-implementations/13-10-algorithmwatch-about.md`
@@ -98,3 +102,4 @@ Art.40.4 is a replicable mechanism. Any qualifying non-commercial research organ
 - [[regulatory-responses]]
 - [[possible-strategic-levers]]
 - [[algorithmwatch-dsa-art40-audit]]
+- [[regulatory/focis-fair-open-credit-scoring]]

@@ -17,6 +17,10 @@ CR gave technical assistance to the Mayor's office, testified, and submitted a s
 
 CR's background paragraph says Maryland, Connecticut and New Jersey "ban" surveillance pricing. This is advocacy shorthand; Connecticut pairs a restriction with a prescribed price-increase label (see [[regulatory-responses]], Oct 1 section). The enumerated data categories give a taxonomy a detector could test against, and a city is a lower-barrier venue for local campaigns than a state legislature *(editorial)*; cf. [[tools/natural-price]], [[tools/consumer-price-tools]].
 
+## Later status (Reuters, 2026-12-14)
+
+Reuters refers to Seattle's ban as existing, calls New York City's the second US city ban ([[regulatory/nyc-personalized-pricing-ban]]), and says Seattle and Connecticut start enforcing "this year". It gives no signing or effective date, so the pending-signature status above is the state at the Oct 5 capture. *(Source: `raw/research/weekly-2026-12-14/03-nyc-personalized-pricing-ban.md`.)*
+
 ## Open items
 
 - Mayoral signature and effective date; capture bill text; enforcement mechanism and penalties not stated in the source.
@@ -38,3 +42,4 @@ CR's background paragraph says Maryland, Connecticut and New Jersey "ban" survei
 - [[mechanisms/walmart-pricing-patents]]
 - [[tools/natural-price]]
 - [[tools/consumer-price-tools]]
+- [[regulatory/nyc-personalized-pricing-ban]]

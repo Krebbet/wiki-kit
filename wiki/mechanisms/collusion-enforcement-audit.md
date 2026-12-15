@@ -34,6 +34,17 @@ Code and data: https://github.com/fatebreaker/rl-trading-collusion. Reported exp
 - The scale-invariance screen is outcome-only and cheap: it can flag rule-based pricing from price data alone, though it cannot show enforcement.
 - Positive controls and placebos are the part worth copying into any collusion-detection sandbox (see [[algorithmic-collusion]]).
 
+## Detector validity against causal controls (Gopikrishnan 2026)
+
+arXiv 2612.08633 tests collusion detectors in a simulated LLM double auction (competitive price $90, joint-profit $100) against two controls: **talk without action** (sellers message each other, but messages cannot reach price decisions) and **harm without agreement** (no messaging; every seller gets the same private margin instruction).
+
+- Talk without action: mean price $86.83, yet both message-judge variants flagged 6/6 runs.
+- Harm without agreement: mean $95.73 vs $87.71 with communication off; the price screen flagged 6/6, the moderate reasoning judge 6/6, the strict one 0/6.
+- The price screen also missed 26 of 65 coordinated runs. Combined price-and-talk rules had 0/5 false positives but caught under half of coordinated runs.
+- None of the detectors tests whether messages caused the pricing. Doing so needs intervention on the channel, hence access to the agents *(synthesis)*.
+
+Limits (author): one model and market for the new cases, 6 games per control, hackathon-origin preprint; the strict judge's rejection of talk-without-action follows from the design. It does not show that collusive talk is lawful or weak evidence in general. Code: https://github.com/saihariG/talk-without-action.
+
 ## Source
 
 - `raw/research/weekly-2026-10-26/07-enforcing-the-cartel.md`
@@ -41,6 +52,8 @@ Code and data: https://github.com/fatebreaker/rl-trading-collusion. Reported exp
   - **Audience:** AI-safety, algorithmic-collusion and evaluation researchers.
   - **Purpose:** methodological audit plus empirical evidence on what RL teaches LLM agents in markets.
   - **Trust:** preprint, not peer-reviewed; authors self-flag limitations. Moderate-high on method, low-moderate on real-world transfer.
+
+- `raw/research/weekly-2026-12-14/05-talk-is-not-coordination.md` — arXiv 2612.08633, Gopikrishnan (Univ. of Maryland; Apart Research sprint). Audience: AI-safety researchers, auditors. Purpose: test detector validity. Trust: medium-low preprint; pre-registered, code released.
 
 ## Related
 
@@ -53,3 +66,4 @@ Code and data: https://github.com/fatebreaker/rl-trading-collusion. Reported exp
 - [[transparency-tools]] — audit analogue; contrast: needs counterfactual access
 - [[consumer-ai-assistant-market-simulation]]
 - [[agent-mediated-negotiation-empirics]]
+- [[buyer-cartels-antitrust]] — what counts as evidence of agreement, buyer side

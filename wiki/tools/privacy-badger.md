@@ -87,3 +87,5 @@ EFF's AdFection write-up (Citizen Lab disclosure of ad-delivered zero-click spyw
 - [[transparency-tools]]
 - [[possible-strategic-levers]]
 - [[ubo-element-picker-uxss]] — sibling blocker extension's security failure; same extension threat model
+- [[tools/just-the-links]] — second EFF extension (AI Overview opt-out)
+- [[mechanisms/bank-application-tracker-leakage]]

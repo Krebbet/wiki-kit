@@ -159,6 +159,8 @@ The first quantified field study of grocery-delivery surveillance pricing on the
 
 *(Source: `raw/research/weekly-2026-10-05/03-seattle-grocery-surveillance-pricing-ban.md`, Consumer Reports press release; advocacy source, trust medium.)*
 
+**Update (Dec 2026):** New York City became the second US city with a personalised-pricing ban ([[regulatory/nyc-personalized-pricing-ban]]).
+
 ## Cross-industry consumer backlash as a pattern
 
 Backlash moments surface recurrently across sources:

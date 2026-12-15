@@ -276,6 +276,8 @@ San Francisco, Philadelphia, and Minneapolis have moved to bar landlord use of a
 
 **Seattle CB 121267 (consumer pricing).** City Council passed the Fair Pricing and Transparency Act, reported by Consumer Reports as the first city-level US ban on personalised pricing for groceries and essentials; pending Mayor Wilson's signature at capture. See [[regulatory/seattle-fair-pricing-and-transparency-act]]. CR describes MD, CT and NJ as having signed laws to "ban" surveillance pricing (advocacy shorthand; see Oct 1 section above).
 
+**New York City (Dec 2026).** Ban on setting prices from personal information passed into law Dec 14, effective late 2027, with opt-in loyalty/discount exemptions; a similar statewide bill awaits the Governor (deadline Dec 23). Seattle's ban is treated by Reuters as in place. See [[regulatory/nyc-personalized-pricing-ban]]. *(Source: `raw/research/weekly-2026-12-14/03-nyc-personalized-pricing-ban.md`, Reuters.)*
+
 ## 4. International
 
 ### EU
@@ -633,3 +635,4 @@ Additional sources for section 9 (transparency tools and observatory infrastruct
 - [[community-choice-aggregation]]
 - [[park-slope-food-coop]]
 - [[rei]]
+- [[regulatory/nyc-personalized-pricing-ban]]

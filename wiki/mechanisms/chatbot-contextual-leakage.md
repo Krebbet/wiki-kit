@@ -44,3 +44,4 @@ Third-party analytics, advertising and session-replay scripts embedded in AI cha
 - [[mechanisms/dsar-and-data-deletion]] — complaint and access-request evidence
 - [[mechanisms/agentic-privacy-preference-taxonomy]] — AI product data practices and opt-out gaps
 - [[mechanisms/health-data-opt-out-dark-patterns]] — health-domain tracking exposure
+- [[mechanisms/bank-application-tracker-leakage]]

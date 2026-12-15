@@ -50,6 +50,7 @@ Replaces the AI/ML-coded selection heuristic in `/weekly-brief` step 3. In order
 - **Scan method (updated 2026-11-23):** arXiv pastweek lists + EFF + Pluralistic + GitHub release atoms worked; HN algolia only returns for broad single words (e.g. "privacy", "union"), multi-word queries return nothing. Regexing raw arXiv PDFs for code links fails (compressed streams) — use abs pages. `audit_captures` reports pymupdf image refs as broken though files exist under `assets/` (path-prefix quirk). platform.coop, AlgorithmWatch, The Markup not checked.
 - **Scan method (updated 2026-11-30):** platform.coop dated posts via `https://platform.coop/wp-json/wp/v2/posts?per_page=20&_fields=date,link,title` (`/feed/` returns 500). `pdftotext` on arXiv PDFs finds code links. HN Algolia works with `curl -G --data-urlencode` single words. noyb and The Markup feeds quiet.
 - **Scan method (updated 2026-12-07):** release-atom `updated` dates can differ from actual release dates (AdGuard 5.6.2) — check the release page. `iter.ca/feed.xml` 404s. AlgorithmWatch and The Markup still quiet.
+- **Scan method (updated 2026-12-14):** one HN Algolia `search_by_date` call with `numericFilters=points>40,created_at_i>…` and `hitsPerPage=1000` returns the whole week, better than keyword queries. DAIR feed 404, Techdirt 403.
 
 ## Sources
 
@@ -78,6 +79,8 @@ The trend-scan source set, grouped by stream. Update freely as outlets prove val
 - **Kadoa US food-prices tracker** — price-transparency watch; check for code/data release and methodology (code status unknown as of 2026-10-05).
 
 - **Citizen Lab** — ad-tech / spyware findings (e.g. AdFection); primary reports behind EFF write-ups.
+- **Melurna** research (melurna.com) — tracker-leak research behind the bank-form story; returned 403 to the 2026-12-07 check (added 2026-12-14).
+- **consumerrights.wiki** — consumer-extraction incident write-ups; community-edited, discovery only (added 2026-12-14).
 - **The Markup privacy section** — Blacklight-style scan outcomes (e.g. tracker-removal after investigation).
 
 ### Platform / federation / cooperative builds
