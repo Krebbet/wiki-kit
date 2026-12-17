@@ -195,3 +195,10 @@ The `git checkout` step ensures the run lands on the intended weekly-brief branc
 - **dealroom.co/news** — capturable short funding items; dates also absent from capture text.
 - **labs.cloudsecurityalliance.org daily PDFs** — best lead source for agent/MCP security items this window.
 - **Scan caveat:** no first-party OpenAI/Anthropic/Google items surfaced again; open help.openai.com, claude.com/blog, status pages directly next run.
+
+## Additions (2026-12-16)
+- **status.openai.com, githubstatus.com, status.claude.com Atom feeds** — first-party incident data; the Claude and GitHub history pages render empty to fetchers.
+- **github.com/openai/codex and anthropics/claude-code issues** — best limits and regression friction signal this window.
+- **hn.algolia.com API with a date filter** — reliable in-window HN discovery.
+- **socket.dev/blog** — first-party supply-chain research touching agent credentials.
+- **Scan note:** opening first-party newsrooms directly fixed most of the earlier in-window gap (Azure and Salesforce newsrooms still unopened).

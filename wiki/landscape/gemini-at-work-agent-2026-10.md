@@ -2,6 +2,27 @@
 
 Google Cloud announced a cloud-persistent "universal agent for work" (called "Gemini") at its Gemini at Work 2026 event, announced 2026-10-08 and captured 2026-10-28. The vendor-stated differentiators are four memory types, a per-agent cryptographically attested identity, an Agent Sandbox plus Agent Gateway governance layer, and routing across Gemini and Claude models. Watch, do not buy on this evidence. The only source is Google's own keynote-adaptation post. It gives no GA date and no pricing for the agent. Only the Financial Services and Legal verticals carry a status ("in preview"), and the "real-time spend caps" claim is cut off mid-sentence in the capture.
 
+> **Update 2026-12-09:** phased global rollout has started (see below). "No GA date" describes the October post; the December post still gives no prices and never says "GA".
+
+## 2026-12-09: rollout, minis, Team plans
+
+All vendor-stated (Google Cloud blog, Thomas Kurian).
+
+| Item | Status 2026-12-09 |
+|---|---|
+| Web and mobile | Phased global rollout; existing Workspace customers "over the coming weeks" |
+| Native desktop app | Coming soon |
+| Team Standard / Team Premium self-serve | Introduced (30-day trial, 5 seats on Standard) |
+| Personal and team "minis" | Preview, within 10 days |
+| Knowledge Catalog, in-place Databricks/Snowflake querying | Preview |
+| Claude Opus 5.5 / Sonnet 5.5 | Admin opt-in |
+| OpenAI models | Preview the following week |
+
+- **Minis identity:** personal minis act on the user's grants; team minis get their own corporate identity, email and Workspace account with zero default access, a named human owner and a registry entry.
+- **Runtime:** ephemeral unprivileged micro-VM per task, Agent Gateway on outbound calls, Model Armor, approval checkpoints before sensitive actions.
+- **Routing:** Gemini 4 Neon with Argon and Hydrogen by cost and difficulty.
+- **Read:** the multi-model offer lowers model lock-in, but memory, skills, registry and identity stay in Google's control plane. No independent evidence yet.
+
 ## What it is (vendor-stated, 2026-10-28 capture)
 
 - A "single, universal agent" for Q&A, knowledge work, media creation and code, "in a single agent and a single API". It takes objectives rather than instructions, plans, uses skills and tools, and returns finished work. It can be a personal assistant, a team member or a role-based agent such as a finance analyst, and can be assigned work, scheduled or event-triggered.
@@ -59,6 +80,8 @@ Identity, gateway, audit and sandbox are the primitives most teams will not buil
 ## Source
 
 - `raw/research/weekly-2026-10-28/06-google-gemini-at-work-agent.md`: Google Cloud Blog, "Welcome to Gemini at Work 2026" (keynote adaptation), event announced 2026-10-08, captured 2026-10-28. Section on spend caps truncated; customer bullets garbled.
+
+- `raw/research/weekly-2026-12-16/03-gemini-agent-global.md` (Google Cloud blog, rollout dated 2026-12-09, captured 2026-12-16)
 
 ## Related
 

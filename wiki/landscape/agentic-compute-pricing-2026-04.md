@@ -189,6 +189,16 @@ GitHub changelog dated 2026-11-25 (vendor first-party): from **2026-12-30**, Cop
 - **C4** (2026-08-26) — McKinsey's 2026 State of AI survey (6% of enterprises are "AI high performers," ~90% of use cases stuck in pilot) is the Menlo-independent adoption check C4 was waiting on, and converges with Gartner's 88%-pilots-fail and KPMG's 49%-scaled-back figures already tracked on this page. Spend and adoption-breadth keep growing (this page's throughline) while realized ROI stays concentrated in a small minority of deployments — the two trends are not in tension, they're describing different layers of the same market. See [[../conflicts/open-questions-2026-04|open-questions-2026-04]] C4.
 - **C22** (2026-09-09, opened; 2026-09-16, resolved; 2026-09-22, independently reinforced) — a practitioner source claimed Sonnet 5's API rate rose from $2/$10 to $3/$15 on 2026-09-01, contradicting Anthropic's own 2026-08-11 permanent-pricing announcement on [[../llms/anthropic-claude-family|anthropic-claude-family]]. **Resolved 2026-09-16 in favor of the permanent-$2/$10 position** — Anthropic's live pricing page confirms $2/$10 still stands and the step-up "will not occur"; the contrary claim traced to a stale pre-cancellation source. **Independently reconfirmed 2026-09-22** — OpenAI's GPT-6 Sol launch coverage cites Sonnet 5 at $2/$10 as Sol's price-parity reference point, a second, unrelated-vendor confirmation of the resolved position. See [[../conflicts/open-questions-2026-04|open-questions-2026-04]] C22.
 
+## ChatGPT/Codex shared allowance: user measurement (2026-12)
+
+openai/codex issue #68137 (opened ~12-15). Practitioner evidence, one account; no OpenAI reply in the capture.
+
+- At 12% of weekly allowance used, the new window covered 109M local tokens against 223M in the previous one (-51%), although Max-effort share fell from 98% to 48%. A follow-up at 50% shows raw tokens down 70%.
+- The weekly window also reset days early (12-15 instead of 12-19).
+- **Cause not established:** smaller allowance, shared Chat debits or metering error all remain possible. Credit figures are the reporter's estimates.
+- A scan opened OpenAI release notes (12-14) saying ChatGPT and Codex now share one allowance; not captured.
+- **Read:** do not capacity-plan on percentage meters. Log local token usage.
+
 ## Source
 
 - `raw/research/weekly-2026-04-23/04-github-copilot-pro-plan-2026-04.md` (GitHub Changelog, 2026-04-21)
@@ -209,6 +219,8 @@ Adjacent (not captured in this batch):
 - Simon Willison, "Claude Code confusion," 2026-04-22 — https://simonwillison.net/2026/Apr/22/claude-code-confusion/
 - HN thread: Claude Code removed from Pro (2026-04-21, 675 pts)
 - HN thread: Changes to GitHub Copilot plans for individuals (2026-04-21, 526 pts)
+
+- `raw/research/weekly-2026-12-16/04-codex-usage-limits.md` (https://github.com/openai/codex/issues/68137, captured 2026-12-16)
 
 ## Related
 

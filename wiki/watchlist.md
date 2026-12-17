@@ -813,3 +813,17 @@ Window 2026-12-02 → 2026-12-09. Ingested: [[landscape/aws-bedrock-gateway-smar
 - [2026-12-09] **Claude Managed Agents for Bedrock; AgentCore evaluator price cuts** — AWS builder community posts, not official — https://builder.aws.com/content/3MoX4km30yIhiTVcOq8uGzH5Qbf
 - [2026-12-09] **Kiro: Shared Crew, cross-device Memory, admin cost controls** — German trade press only — https://www.computerwoche.de/article/4257219/aws-reinvent-2026-die-neuheiten-im-uberblick.html
 - [2026-12-09] **Aries Global $500M (General Catalyst CVF, 12-01)** — non-dilutive roll-up financing — https://tech.eu/2026/12/01/aries-global-secures-500m-to-accelerate-ai-transformation-across-b2b-technology-businesses/
+
+## 2026-12-16 — weekly sweep
+Window 2026-12-09 → 2026-12-16. Ingested: [[landscape/replit-cline-acquisition-2026-12]], [[landscape/gitlab-hidden-agent-instructions-2026-12]], Claude model router, Gemini agent rollout and Codex limits (extensions). Entries below were not captured.
+
+- [2026-12-16] **Four state AGs sue model vendors over AI-enabled hacking (12-16)** — RI, KY, NM, NH; seek a development bar until controls exist; complaint not seen — https://cyberscoop.com/four-states-sue-openai-anthropic-google-deepseek-ai-hacking-safeguards/
+- [2026-12-16] **OpenAI enterprise telemetry: agents at 76% of output tokens (12-15)** — up from 38% six months earlier; vendor data, tokens are not value — https://openai.com/index/enterprise-ai-in-2027/
+- [2026-12-16] **Copilot code review Adaptive and Max, security scans GA (12-15)** — about $0.25/$1.50/$10 per review; Adaptive default from 01-14 where nothing is set — https://github.blog/changelog/2026-12-15-copilot-code-review-max-adaptive-security-scans-and-holiday-discount/
+- [2026-12-16] **GPT-6.3 Astra (12-11)** — on Bedrock and Copilot at launch; flat $8/$40 reported, not verified on the pricing page — https://www.cnbc.com/2026/12/11/openai-announces-gpt-6point3-astra-its-latest-ai-model.html
+- [2026-12-16] **Cyera $1B at $20B (12-16)** — agent-safety and runtime-control funding signal — https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/
+- [2026-12-16] **Ramp $3B at $78B, sells Inspect coding agent and Router (12-16)** — fintech selling internal agent tooling; 76% inference-cost cut is its own claim — https://thenextweb.com/news/ramp-3b-78b-valuation-coatue-ai-tools
+- [2026-12-16] **Claude Code VS Code 2.1.346 context bloat (12-13)** — user reports 3-7x larger tool results; rollback fixes; no vendor confirmation seen — https://github.com/anthropics/claude-code/issues/116934
+- [2026-12-16] **Mops Stealer copies .claude/.codex/.gemini folders (12-07, pre-window)** — 3,500+ malicious GitHub repos; agent credentials and MCP configs targeted — https://socket.dev/blog/github-mops-stealer
+- [2026-12-16] **F5 AI Guardrails SSRF CVE-2026-144435 exploited (12-09)** — KEV-listed per scan; remediation due 12-23 — https://labs.cloudsecurityalliance.org/research/ciso-daily-briefing-20261211/
+- [2026-12-16] **Oracle Q2 FY27 (12-14)** — cloud revenue +80%, RPO $638B, free cash flow -$24.4B; release not opened — https://www.cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html

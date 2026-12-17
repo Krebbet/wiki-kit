@@ -424,3 +424,6 @@ Weekly radar sweep (window 2026-11-25 → 2026-12-02). 4 captured/ingested: Copi
 
 ## 2026-12-09 — weekly-brief
 Weekly radar sweep (window 2026-12-02 → 2026-12-09). 5 captured/ingested: Bedrock Gateway + smart routing, Amazon Ergo, AWS Trainium3SR, Cognition $78B, Viktor Series B. Captures from aboutamazon.com were undated; dates (~12-01) taken from search snippets and noted on the pages. Scan again thin: no first-party OpenAI/Anthropic/Google items surfaced for the window. No conflicts opened.
+
+## 2026-12-16 — weekly-brief
+Weekly radar sweep (window 2026-12-09 → 2026-12-16). 5 captured/ingested: Replit/Cline, Claude Enterprise model router, Gemini agent rollout, Codex usage-limit issue, GitLab hidden agent instructions. 2 pages new, 3 extended. No conflicts opened.

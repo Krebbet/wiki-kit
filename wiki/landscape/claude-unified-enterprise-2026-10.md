@@ -30,6 +30,16 @@ On 2026-11-11 (capture date) Anthropic announced that Claude chat and Cowork are
 - **Excluded, stay on current configuration:** orgs using zero data retention for Claude Code, a HIPAA-ready configuration, or customer-managed encryption keys.
 - Access is controlled by role.
 
+## Auto model router (beta, ~2026-12-14)
+
+Opt-in router for the unified experience. The capture is undated; 12-14 comes from the scan.
+
+- Picks Haiku 5.5, Sonnet 5.5 or Opus 5.5 plus effort level from the first task in a chat, then generally stays there to keep the prompt cache.
+- No surcharge; billed at the chosen model's rate. Anthropic says it was "roughly cost neutral overall" in testing (no method) and is not designed to be cheaper than small-model defaults.
+- **Gotcha:** enabling Auto overrides model and effort limits for those three models. Limits on other models (incl. Fable) are unchanged. Efficient-mode members get no Auto.
+- Not yet available to some orgs, incl. zero-data-retention, HIPAA-ready and customer-managed-key.
+- Vendor-only; no routing-quality data. Compare [[landscape/aws-bedrock-gateway-smart-routing-2026-12]] (per request, claims savings) and [[platforms/notion-ai]].
+
 ## Default-on date: unverified
 
 A secondary German source claims the unified experience turns on by default 2026-11-16 for existing orgs. The raw file does not confirm this: it states only that admins "can manage the rollout" in Organization settings and that customers will be emailed. No default-on date appears. Treat 2026-11-16 as **unverified**. Check the admin setup guide and the rollout email before telling a client a date.
@@ -51,6 +61,7 @@ A secondary German source claims the unified experience turns on by default 2026
 ## Source
 
 - `raw/research/weekly-2026-11-11/02-claude-unified-enterprise.md` (Anthropic blog, "Claude Cowork and chat come together for Enterprise", https://claude.com/blog/unified-claude-enterprise, captured 2026-11-11)
+- `raw/research/weekly-2026-12-16/02-claude-auto-model-router.md` (claude.com/resources/articles/auto-model-router, captured 2026-12-16)
 - German secondary-source default-on claim (2026-11-16): relayed in the task brief, not captured in raw; unverified.
 
 ## Related
