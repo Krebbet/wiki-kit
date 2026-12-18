@@ -31,6 +31,9 @@ Catalog of all pages in this wiki. Updated on every ingest.
 
 | Page | Summary |
 |---|---|
+| [[devices/cea-reram-write-noise-gradient-perturbation]] | CEA-Leti IEDM 2026 claim: ReRAM write noise as gradient perturbation, 95% Omniglot after six updates/layer in hardware tests; press relay only, boundary unstated. |
+| [[devices/wse2-mos2-edl-single-device-reservoir]] | One WSe2 EDL transistor as physical reservoir: ~97% ECG arrhythmia accuracy when input timing matches ion relaxation; single device, no array. |
+| [[devices/fefet-cam-time-domain-delay-element-28nm]] | Measured 28-nm FeFET-CAM-gated delay element for Hamming-distance search; ~130-155 ps step; two-element chain only, adjacent to neuromorphic. |
 | [[devices/fefet-endurance-measurement-artifacts]] | FeFET endurance from destructive bipolar readout can be inflated by orders of magnitude via inter-pulse delay and amplitude; validation checklist. |
 | [[devices/tio2x-planar-rl-digital-twin-programming]] | RL agent trained on a TiO2-x digital twin programs 32 conductance levels in 45.3 pulses (~13x fewer than authors' own scheme); single device, crossbar simulated. |
 | [[devices/in2se3-graphene-fefet-retention-screening]] | First measured retention for a 2D ferroelectric (α-In2Se3/graphene): τ≈26 s at 300 K, stable below 100 K; graphite-screening gain is calculated only. |
@@ -87,6 +90,7 @@ Catalog of all pages in this wiki. Updated on every ingest.
 
 | Page | Summary |
 |---|---|
+| [[toolchains/snntorch-supply-chain-incident]] | Maintainers report six malicious commits in the snnTorch GitHub repo (from 2026-11-29), removed 2026-12-09; PyPI 1.0.0 stated clean; investigation open. |
 | [[snn/snn-energy-hardware-realistic]] | Six SNN algorithm papers re-measured on hardware-realistic simulators. Every one overstates: 10–83× claimed vs 1.3–25× actual. The three omitted costs — timestep data movement, LIF overhead, crossbar non-idealities. |
 | [[snn/snn-training-surrogate-gradients]] | How SNNs are trained at all. The Heaviside derivative annihilates gradients; surrogate gradients patch only the backward pass. Taxonomy of the four approaches, and why BPTT's O(NT) memory and non-local transport rule it out on-chip. 2019 vintage. |
 | [[snn/ann2snn-differential-coding]] | Training-free conversion at T=4–8. CNNs reach the favourable regime; **transformers cross energy ratio 1.0 exactly where accuracy reaches parity** — the converted SNN costs more than the ANN. Multi-threshold neurons, not differential coding, do most of the work. |

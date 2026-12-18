@@ -1,7 +1,7 @@
 ---
 setup_approved: 2026-08-19
 seeded: false
-last_reviewed: 2026-12-10
+last_reviewed: 2026-12-17
 ---
 
 # Watchlist
@@ -67,6 +67,8 @@ Persistent radar for this wiki: things identified as worth tracking but not yet 
 - Tunneling ferroelectric resistance, NdNiO3 metallic-ferroelectric junction (arXiv 2612.10779) — thin-film device; loosely neuromorphic
 - Sol-gel Ag/VO2/Si memristive synapse (arXiv 2612.16514) — single device, 200 cycles; routine
 - Hybrid-perovskite opto-ionic physical reservoir, nine decades of time (arXiv 2612.17082) — measured substrate; phenomenological model
+- Ultra-small MTJs by electrodeposition (arXiv 2612.28240) — <10 nm electrical diameter, TMR >100%; MRAM process, yield unreported
+- High-resistance low-current memristor arrays for IMC (Nature Materials, 2026-12-14) — paywalled; find arXiv version
 
 ## Chips & systems
 
@@ -117,6 +119,8 @@ Persistent radar for this wiki: things identified as worth tracking but not yet 
 - TU/e AI-agent-designed RISC-V + SNN accelerator (Tech Xplore, 2026-12-10) — passed prefab checks, not fabricated; university-release relay
 - iHW INFERTRON 28 nm, YOLO at 0.5 W (Seoul Economic Daily, 2026-12-10) — company claim; spiking nature unclear
 - BrainChip AKD2500 tape-out — still unconfirmed in ASX/press as of 2026-12-10; Dec-2026 target is BrainChip's
+- SpiNNaker 2 dynamic neural manifolds, closed-loop control (NCE, 2026-12-11, doi 10.1088/2634-4386/aecdb1) — on-chip, but simulated maze; no energy figures
+- TetraMem MLX300 12 nm analog-IMC tapeout (2026-10-27) — 50-80 TOPS/W is a target; foundry unnamed
 
 ## Algorithms & toolchains
 
@@ -160,6 +164,10 @@ Persistent radar for this wiki: things identified as worth tracking but not yet 
 - Scenario-aware adaptive neuromorphic multimodal fusion (2611.07830) — unread
 - ChronoProp timestep-decoupled SNN training (arXiv 2611.34381) — simulation; memory/time gains claimed
 - Error tolerance of analogue in-memory inference across ImageNet classifiers (arXiv 2612.05118) — likely analysis/simulation; pairs with the LLM read-noise page
+- 16 spike encoders for IMU activity recognition, NeuroBench metrics (NCE, 2026-12-11, doi 10.1088/2634-4386/aecdb0) — simulation; 10-30x energy is estimated, boundary unstated
+- Incremental predictive coding under analog non-idealities (NCE, 2026-12-01, doi 10.1088/2634-4386/aecaf5) — simulation; bears on analog on-chip training conflict
+- ITL-RSTDP reward-modulated STDP engine (arXiv 2612.24685) — FPGA; measured-vs-synthesis unstated
+- MatMul-free LLM on Loihi 2, journal version (Nature Comput. Sci., 2026-12-16, doi 10.1038/s43588-026-01089-4) — paywalled; check vs existing Loihi 2 page
 
 ## Benchmarks
 
@@ -179,6 +187,7 @@ Persistent radar for this wiki: things identified as worth tracking but not yet 
 - ~~BrainChip Sept-quarter 4C~~ *(captured 2026-11-26)*
 - T-Systems–Sparxity letter of intent (2026-11-03) — deployment planned 2028; not captured
 - BrainChip Private Suite always-on demos, CES 2027 (GlobeNewswire, 2026-12-09) — primary release; 403 on capture, body unread
+- BrainChip new Chairman + Section 249D notice (ASX, 2026-12-17) — filing text unread; secondary relay says 5.14% holders seek board changes; AKD2500 tape-out still unannounced
 
 ## Programmes & policy
 

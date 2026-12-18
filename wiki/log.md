@@ -217,3 +217,7 @@ Full brief: `wiki/weekly-briefs/2026-12-03.md`.
 ## [2026-12-10] weekly-brief | 5 ingested, 9 watchlisted, BSS-2 substrate-aware training / EDICT RRAM-CIM / HZO nanolaminate FeCAP / LLM analog read-noise / RTD optical cochlea
 
 Survey: two agents (literature, industry). Ingested arXiv 2612.14934, 2612.08117, 2612.12871, 2612.13774, 2612.15185. No measured silicon among them. Industry lane quiet (no ASX/feed items after 2026-11-23). Full brief: `wiki/weekly-briefs/2026-12-10.md`.
+
+## [2026-12-17] weekly-brief | 4 ingested, 9 watchlisted, CEA ReRAM write-noise / WSe2-MoS2 reservoir / FeFET-CAM delay element / snnTorch incident
+
+Survey: three agents (arXiv+aggregators, industry, toolchains+journals). Ingested EE Journal relay of CEA-Leti IEDM paper, arXiv 2612.19392, 2612.28809, snnTorch issue #507. IEDM program/coverage not found; IOP/Nature items watchlisted (walled). Full brief: `wiki/weekly-briefs/2026-12-17.md`.
