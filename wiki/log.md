@@ -396,3 +396,9 @@ Autonomous weekly sweep (week of 2026-12-05). Sources: HF daily_papers API (11-3
 Autonomous weekly sweep (week of 2026-12-12). Sources: HF daily_papers API (12-07..12-11; 12-05/06/12 empty), HF weekly W50 (truncated), alphaXiv, Latent Space RSS (partial; /archive returned HTTP 400), Thinking Machines and Anthropic indexes, arXiv, WebSearch. Reddit, X, Discord, podcasts, awesome-lists not checked.
 
 **Captured and ingested (pymupdf, audit clean, 5/5 summaries validated):** [[minimax-sparse-attention-2]] (2612.07395), [[loopmax]] (2612.11533), [[ecos-self-distillation]] (2612.09310), [[zgcm-benchmaxxing]] (2612.09708), [[rsi-exam]] (2612.12838). Updated [[conflicts/exopd-output-space-extrapolation]]. Ingest subagents skipped appendices/figures; see pages.
+
+## [2026-12-19] weekly-brief | 5 captured, 10 watchlisted
+
+Autonomous weekly sweep (week of 2026-12-19). Sources: HF daily_papers API (12-14..12-18; 12-12 empty, truncated pages), alphaXiv, Latent Space RSS (newest post only), Thinking Machines (no new post since 11-13), Anthropic research/institute, arXiv. Reddit (old.reddit.com refused), X, Discord, podcasts not fetchable.
+
+**Captured and ingested (marker, audit clean, 5/5 summaries validated):** [[artrl]] (2612.21970), [[reinforce-k]] (2612.27713), [[flex-failure-logit-extrapolation]] (2612.21487), [[recurva-nested-loop-rsi]] (2612.29132), [[sens-needs-driven-synthesis]] (2612.20551). Opened [[conflicts/reinforce-k-vs-reverse-kl-score-centering]]; added Position F to [[conflicts/sparse-policy-selection-vs-gradient-cancellation]]. 10 watchlist additions. Added The Anthropic Institute to reference-sources (probation).

@@ -1,6 +1,6 @@
 ---
 setup_approved: true
-last_reviewed: 2026-11-14
+last_reviewed: 2026-12-19
 ---
 
 # Watchlist — Identified But Not Captured
@@ -536,3 +536,28 @@ Papers and projects referenced in radar-2026-04 summaries that *would* deserve t
 
 - **MintZero: Multi-LoRA Training Without Synchronization (https://arxiv.org/abs/2612.15016)** — Asynchronous multi-GPU multi-tenant LoRA training with no collective communication; HF 40. *(weekly-brief 2026-12-12.)*
 - **Armil: Verifiable RSI of AI Infrastructure (https://arxiv.org/abs/2612.11567)** — Self-hosted model optimizes its own serving stack, gated by independent operator verification; HF 13, code. *(weekly-brief 2026-12-12.)*
+
+## Self-improving agents (continued — weekly-brief 2026-12-19)
+
+- **Sage Evolve (https://arxiv.org/abs/2612.24800)** — Self-evolving post-training with an independently evolving evaluator (Sage Atlas) to resist gaming; Sage-Evolve-35B-A3B RULER-128K 97.8; HF 37; open-source promised. Sibling of [[recurva-nested-loop-rsi]] / [[rsi-exam]]. *(weekly-brief 2026-12-19.)*
+- **Self-Induced Livelock in LLM Agent Harnesses (https://arxiv.org/abs/2612.29384)** — Context compaction triggers re-read loops in 6 released harnesses (2,452 of 6,011 issue reports loop-related); a monitor stopped 48/48 scripted loops; no code. *(weekly-brief 2026-12-19.)*
+- **Apriel Agent Preview (https://arxiv.org/abs/2612.25636)** — Open-weight MIT-licensed enterprise agent post-trained from Gemma on ~12.5k GPU-hours; HF 19; read from HF summary only. *(weekly-brief 2026-12-19.)*
+
+## Agents (weekly-brief 2026-12-19)
+
+- **What Do Additional Agents Buy? Single- vs Multi-Agent (https://arxiv.org/abs/2612.28759)** — At equal compute no multi-agent system beat the same workflow in one context on strong backbones; AINews + alphaXiv; no code. *(weekly-brief 2026-12-19.)*
+- **Evidence from scaling agents at Anthropic (https://anthropic.com/institute/scaling-agents)** — Self-reported internal data: team scaling factor 0.38–0.91; a 100-agent team hit 95% of score ~10x faster than 10 agents at ~1.14x output tokens. Company-internal. *(weekly-brief 2026-12-19.)*
+
+## Architectures & sequence models (continued — weekly-brief 2026-12-19)
+
+- **Delta-Softmax Attention (https://arxiv.org/abs/2612.20844)** — Key-selective erasure in softmax attention; state shrinks 12x in a Qwen3.5-9B adaptation; HF 12; repo unverified. *(weekly-brief 2026-12-19.)*
+
+## Computer vision / 3D (continued — weekly-brief 2026-12-19)
+
+- **360°-JEPA (https://arxiv.org/abs/2612.22573)** — Adapts frozen encoders (DINOv3, 21M–6.7B) to 360° panoramas via momentum-teacher ray-feature prediction, 1.5 GPU-hours on 85k panoramas; HF 275 (top of day); repo unverified. *(weekly-brief 2026-12-19.)*
+- **Pull-Push Vector Quantization (https://arxiv.org/abs/2612.21769)** — VQ tokenizer trained on reconstruction loss only with gradients reaching every code; HF 42; read from HF summary only. *(weekly-brief 2026-12-19.)*
+
+## Infrastructure (continued — weekly-brief 2026-12-19)
+
+- **NexTron (https://arxiv.org/abs/2612.20313)** — GPU-agnostic training engine keeping model states in host RAM; HF 108; read from HF summary only. *(weekly-brief 2026-12-19.)*
+- **Inkling Interaction (Thinking Machines)** — 410B total / 11.6B active duplex interaction model, free US preview, closed API; AINews 12-19 only, URL unverified. *(weekly-brief 2026-12-19.)*

@@ -1,6 +1,6 @@
 # Sparse Policy Selection vs Token-Gradient Cancellation
 
-**Status:** open. Positions A+B+C captured 2026-05-11; Position D added 2026-06-03; Position E added 2026-06-06.
+**Status:** open. Positions A+B+C captured 2026-05-11; Position D added 2026-06-03; Position E added 2026-06-06; Position F (weak, two sources) added 2026-12-19.
 
 ## Position A — RL touches ~1–4% of tokens; the rest is inert
 
@@ -87,6 +87,14 @@ Three live readings, both papers consistent with each:
 2. **Position B strict:** The 1–4% Reasonmaxxer measures is an artifact of *post-hoc* attribution from already-trained teachers. RL during training discovers / refines that 1–4% precisely because gradient flows cleanly through the other 96%. Predicts: training-from-scratch with ReasonMaxxer's recipe (no RL teacher to imitate) fails to find the same reranked positions.
 3. **Both partial:** RL's effect *is* concentrated in 1–4% of positions, but the path to discovering which 1–4% requires meaningful gradient flow across many tokens (Position B's regime). Predicts: ReasonMaxxer requires a teacher (which it does); a pure base-model entropy filter without any RL-derived guidance underperforms.
 
+## Position F — agentic / self-evolving RL raises the capability bound, not only sampling efficiency (weak; 2026-12-19)
+
+**Sources:** [[artrl]] (Terminal-Bench 2.1, Qwen3.5-9B, pass@20/32 lead over initial and fixed-task RL; pass@32 65.2 vs 58.4 base) and [[sens-needs-driven-synthesis]] (Qwen3-4B, 34.2% newly solved problems, pass@16 +21 pp, transfer to non-native math and zero-shot coding).
+
+**Claim:** gains persist at large k and include newly solved problems, which Position A (selection within the base distribution) would not predict at this size.
+
+**Caveat:** both are single-seed, single-base-model results; both gain from *changing the task distribution* during training, which the A-side oracle tests ([[reasonmaxxer]]) do not cover. Treat as an added data point, not a ruling.
+
 ## Resolution rule
 
 Two concrete tests, in order of cost:
@@ -96,6 +104,7 @@ Two concrete tests, in order of cost:
 
 ## Related
 
+- [[artrl]], [[sens-needs-driven-synthesis]] (Position F)
 - [[reasonmaxxer]], [[token-gradient-cancellation]], [[delta-token-credit]] (discriminator-view third frame), [[spurious-rewards-rlvr]] (clipping-bias fourth frame), [[rlvr-incentivizes-reasoning]] (metric-validity fifth frame), [[rlsd-self-distilled-rlvr]] (also questions standard GRPO from a different angle).
 - [[gepa-reflective-prompt-evolution]] — parallel "RL was over-engineering" argument from prompt-space.
 - [[conflicts/grpo-vs-evolution-strategies]] — adjacent (RL-vs-non-RL debate at the algorithm level rather than the per-token level).

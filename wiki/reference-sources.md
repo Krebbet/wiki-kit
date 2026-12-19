@@ -57,8 +57,11 @@ Fast-moving daily/weekly trending-paper feeds — checked directly rather than p
 | Hugging Face daily_papers API | https://huggingface.co/api/daily_papers?date=YYYY-MM-DD | Fetchable JSON per day with upvotes, summaries and GitHub links; worked via WebFetch in the 2026-10-24 sweep when Reddit/X/alphaXiv did not (weekly HTML view truncates after ~12 papers). | 2026-10-24 | active |
 | Thinking Machines blog | https://thinkingmachines.ai/blog | Primary-source training/interpretability write-ups that AINews pointed to repeatedly; fetchable as of 2026-12-05 (e.g. End-to-End 4-Bit Training). | 2026-11-21 | probation |
 | Anthropic research | https://www.anthropic.com/research | Primary-source lab research (pretraining-curve / capability-measurement post surfaced 2026-12-05). | 2026-12-05 | probation |
+| The Anthropic Institute | https://anthropic.com/institute/ | Newer sibling of Anthropic research: scaling-agents, recursive-self-improvement, measuring-pace-of-ai-development posts (surfaced 2026-12-19). | 2026-12-19 | probation |
 
 2026-10-17: Reddit (both domains), alphaXiv and X were not fetchable in the weekly sweep — treat as single-source HF signal until a browser route exists. 2026-10-24: same again (Reddit/X appeared only as links inside Latent Space AINews).
+
+2026-12-19: old.reddit.com refused by the fetch tool (all three subreddits); HF daily_papers pages truncate at ~100k chars, so only the first page per day is readable.
 
 2026-11-21: alphaXiv home page was reachable and useful (ordering reflects view counts, a signal HF lacks).
 

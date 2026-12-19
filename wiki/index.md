@@ -119,6 +119,10 @@ Catalog of all pages in this wiki. Updated on every ingest.
 | [[self-play-pretraining-zero-data]] | Cowsik, Dolev, Li et al. (arXiv:2609.30063). Pretrains transformers with **zero human data**: generator/learner self-play over universal-Turing-machine programs, reward = gradient-alignment with the learner's actual recent parameter movement (not raw prediction difficulty). Zero-shot loss on held-out natural data (text/image/speech/music/DNA) scales as a predictable power law purely from self-play compute; adaptive sampling is load-bearing (fixed-prior sampling scales far slower). |
 | [[ecos-self-distillation]] | arXiv:2612.09310. Entropy-calibrated extrapolated self-distillation; prevents exploration collapse; omega possibly picked on test. |
 | [[zgcm-benchmaxxing]] | arXiv:2612.09708. Failure-driven task synthesis + SFT on Qwen3.8-27B: targeted benchmarks up, held-out mixed. |
+| [[artrl]] | arXiv:2612.21970. Coding agent rewrites zero-gradient RL tasks online from rollout traces (~5% extra cost); Qwen3.5-9B Terminal-Bench 2.1 22.2→40.2% vs 31.0% fixed-task RL. Single run; code at facebookresearch/ArtRL. |
+| [[reinforce-k]] | arXiv:2612.27713. Async LLM RL stabilized by unclipped token-level IS + one reverse-KL term vs engine log-probs; beats SC+reverse-KL on Qwen3.5-35B. Single run, no code. |
+| [[flex-failure-logit-extrapolation]] | arXiv:2612.21487. Training-free contrastive decoding: extrapolate clean-context logits away from failure-conditioned logits; solve@8 42.81→46.15 over independent sampling (8 models). Code released. |
+| [[sens-needs-driven-synthesis]] | arXiv:2612.20551. Nine-round self-evolution on Qwen3-4B; pre/post-RL KL gap steers problem synthesis, alternating OPD and GRPO; math avg 43.77→68.05. Single seed, no code. |
 
 ## Self-supervised learning
 
@@ -153,6 +157,7 @@ Catalog of all pages in this wiki. Updated on every ingest.
 | [[wildawm-cua-environment-synthesis]] | WildAWM (arXiv:2610.26828): open-model synthesis of persona-driven GUI+MCP+CLI worlds and 341 gated verified tasks; GRPO lifts Qwen3.6-35B-A3B +10.58 / Qwen3.5-4B +8.21 over 8 OOD benchmarks. Code released. |
 | [[socratic-skill-learning]] | SSL (arXiv:2610.17860): Educator coaches Student mid-practice, Student authors the Agent Skill; +8.2 pp over No Skill vs +0.5 for expert authoring; ships SkillTransferBench. |
 | [[rsi-exam]] | arXiv:2612.12838. Hidden-set research-improvement benchmark, 80 tasks, 19 systems; all drop visible to hidden. |
+| [[recurva-nested-loop-rsi]] | arXiv:2612.29132. Nested-loop RSI protocol with visible/sealed feedback split; Harness² lifts CyberGym 28.47→42.87%, retention gate inside noise. Code announced, unconfirmed. |
 
 ## Computer vision / 3D
 
@@ -207,5 +212,6 @@ Catalog of all pages in this wiki. Updated on every ingest.
 | [[conflicts/sparse-policy-selection-vs-gradient-cancellation]] | Five-way mechanistic debate on why RLVR works. A: [[reasonmaxxer]] (sparse 1–4% high-entropy tokens drive gains). B: [[token-gradient-cancellation]] (gradient cancellation across shared tokens is the bottleneck). C: [[delta-token-credit]] (most tokens net-negative, discriminator reweighting). D: [[spurious-rewards-rlvr]] (GRPO clipping bias amplifies pretrained behaviors regardless of reward correctness; model-family-dependent). E: [[rlvr-incentivizes-reasoning]] (Pass@K confounded by guessing; CoT-Pass@K reveals persistent RLVR advantage; formal theorem proves GRPO incentivizes correct CoT under Logic Prior). [[thought-anchors]] corroborates sparse structure (behavioral layer). |
 | [[conflicts/pixel-space-vs-latent-space-generation]] | [[sensenova-u1]] + [[asymflow]] argue the VAE/encoder latent bottleneck is unnecessary (pixel-space matches latent at higher compression; AsymFLUX.2 pixel-finetune beats FLUX.2-klein latent base). Contradicts [[coladlm]]'s latent-VAE-is-the-scaling-direction bet. Resolved per-domain; CoLa-DLM's high-compute claim unrefuted at its own scale. |
 | [[conflicts/test-time-scaling-vs-test-time-training-terminology]] | [[test-time-scaling-taxonomy]] defines "test-time scaling" strictly as fixed-model budgeted inference; [[tempo-test-time-rl]] and the [[test-time-training]] cluster use "test-time" language for weight/state-updating mechanisms. Terminology/scope clash, not a factual dispute — resolution rule adopts the taxonomy's split wiki-wide. |
+| [[conflicts/reinforce-k-vs-reverse-kl-score-centering]] | [[reinforce-k]] beats SC+reverse-KL ablation on 35B MoE; [[regularized-score-centering]] claims SC+reverse-KL best. Soft, not like-for-like. |
 
 ---
