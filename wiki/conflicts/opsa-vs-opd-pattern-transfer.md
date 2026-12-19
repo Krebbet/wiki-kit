@@ -115,3 +115,9 @@ Two soft datapoints, neither settling the dispute:
 - [[../research/teacher-student-rl/opd-recovery-transfer-forgetting]] (2612.13544) — Position B evidence: with the same agentic prompts, the expert teacher beat the control teacher (no STEM expertise) in 13 of 14 matched pairs (+39 pts mean), so transfer is carried by the teacher's expertise, not the prompts. Caveats: RL expert training and OPD share prompts; no teacher-free or noisy-teacher arm (OPSA's ablation) was run.
 - [[../research/teacher-student-rl/teacher-mistakes-imitation-vs-selection]] (2612.11691) — Position B flavour: imitation imports a teacher's wrong procedures the student never made, so teacher content is transferred, errors included. Tracer study on weak-teacher labels, not OPD-specific. No ruling.
 - [[../weekly-briefs/2026-12-11]] — extended by the 2026-12-11 weekly sweep
+
+## Update 2026-12-18 (weekly-brief)
+
+- [[../research/teacher-student-rl/safer-saturation-aware-self-distillation]] (2612.23791) — leans Position B indirectly: student-restating collapsed positions (94.1% of support) give +0.1 pt, teacher-overruling positions (3.2%) give +6.1 pt. Self-teacher with forced-continuation probe, not cross-model. No ruling.
+- [[../research/teacher-student-rl/scout-opd-student-capability]] (2612.21617) — Top-1 vs Top-2 teacher ordering is nearly uninformative at high-entropy low-KL prefixes (16.8% vs 16.6% wins, 66.6% ties at 1.7B), mild tension with B; method still tilts the teacher prior and has no teacher-free ablation. No ruling.
+- [[../weekly-briefs/2026-12-18]] — extended by the 2026-12-18 weekly sweep

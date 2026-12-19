@@ -105,3 +105,8 @@ The cluster gives Position A in [[../../conflicts/invisible-leash-vs-spiral-tran
 
 - [[pspo-proper-scoring]] (2611.37158): pass@1 = 1/2 Brier + 1/2 $\sum_a q(a)^2$; the second term is label-free sharpening, which GRPO-style RLVR mostly optimises, so minority-correct answers collapse and pass@k stalls. Four-layer error split (L1 temperature, L2 mode, L3 minority-correct, L4 unsampled) puts the online-RL boundary at L3 vs L4. Evidence is simulation plus a 150-step GRPO diagnostic on Qwen2.5-1.5B; PSPO is not trained on a real LLM
 - [[../../weekly-briefs/2026-12-04]] — brought in by the 2026-12-04 weekly sweep
+
+## Update 2026-12-18 (weekly-brief)
+
+- [[grpo-sharpens-or-expands-exact-baselines]] (2612.19439): sharpening-vs-expansion pass@k verdicts depend on output format, token cap and exact chance baselines.
+- [[../../weekly-briefs/2026-12-18]] — brought in by the 2026-12-18 weekly sweep

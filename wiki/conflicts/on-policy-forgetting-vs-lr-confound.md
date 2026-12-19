@@ -51,3 +51,8 @@ Surfaced via the 2026-10-02 weekly sweep: arXiv:2609.35259 abstract, `raw/resear
 - [[../research/teacher-student-rl/opd-recovery-transfer-forgetting]] (2612.13544): the offline-CE arm recovers equally (93% vs 94%) and also does not forget, so on-policy data is not shown to be the protective factor there. Same-init, shared-base conditions and small forgetting benchmarks may explain it. Soft evidence.
 - Resolution rule still unmet (no matched-gain, LR-swept outcome-reward comparison). **Stays open.**
 - [[../weekly-briefs/2026-12-11]] — extended by the 2026-12-11 weekly sweep
+
+## Update 2026-12-18 (weekly-brief)
+
+- [[../research/catastrophic-forgetting/tangent-geometry-fine-tuning-forgetting]] (2612.28623) — Position B flavour: the forgetting score depends on incoming gradient and old-task Jacobian, not on on-policy-ness. No on/off-policy comparison and no RL, so it cannot adjudicate.
+- [[../weekly-briefs/2026-12-18]] — extended by the 2026-12-18 weekly sweep

@@ -193,3 +193,9 @@ The theme's load-bearing contribution to the skeleton: **the student's condition
 - [[teacher-mistakes-imitation-vs-selection]] (2612.11691): imitation imports a teacher's wrong procedures the student never made (weight $1-p$); selection is closed at $p=0$ but entrenches mistakes the student already partly gives. Also leans Position B (teacher content is imported).
 - [[hintfork-privileged-info-experiments]] (2612.09090): privileged premises as experiment designer, third use beside target (OPSD) and prompt (KnowRL); no-premises ablation costs 2.1-3.0 OOD points. Not single-sample.
 - [[../../weekly-briefs/2026-12-11]] — brought in by the 2026-12-11 weekly sweep
+
+## Update 2026-12-18 (weekly-brief)
+
+- [[safer-saturation-aware-self-distillation]] (2612.23791): SDPO-style self-distillation saturates its own supervision; most dense budget lands on inert student-restating positions. Mass-preserving reallocation fixes this at 1.7B–8B.
+- [[scout-opd-student-capability]] (2612.21617): sparse (~0.004% of tokens), continuation-estimated, outcome-corrected end of the OPD lineage beside GC-OPD, OPDVR and TGOPD.
+- [[../../weekly-briefs/2026-12-18]] — brought in by the 2026-12-18 weekly sweep

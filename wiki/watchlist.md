@@ -113,6 +113,12 @@ Persistent radar for this wiki. Populated by `/weekly-brief` (up to 10 entries p
 - Let's Fail Step by Step (2612.15491) — contrastive distillation from negatively steered self
 - Echo Distillation (2612.10980) — teacher seeing the prompt twice gives better targets
 - What Does Cross-Source OPD Transfer? (2612.06556) — transfer-analysis companion to OPD cluster
+- Encore (arXiv:2612.20324) — OPD rollout reuse with importance-ratio clip between passes
+- DIGE (arXiv:2612.20878) — two-stage granularity-decoupled privileged OPD; separates ground-truth-conditioned and student-prefix signals
+- SCS-OPD (arXiv:2612.21381) — category-wise selective OPD; keeps auxiliary updates only if a trial update helps
+- Direction-Stratified Distillation (arXiv:2612.26111) — stratifies token selection by correction direction; code released (baidu-frontier-research/DSD)
+- Merge Once, Then Distill (arXiv:2612.28478) — multi-teacher OPD: merged init beats trained baselines early, then student-exceeds-teacher imitation problem
+- MinCPSD (arXiv:2612.17933) — black-box teacher locates first wrong step for contrastive on-policy self-distillation; code released
 
 ## Process reward models
 
@@ -205,6 +211,7 @@ Persistent radar for this wiki. Populated by `/weekly-brief` (up to 10 entries p
 - Sharpening Tax in Post-Training (arXiv:2610.01509) — pretrained+harness beats post-trained on agentic pass@K; counterpoint to invisible-leash framing
 - Shortcuts and Boundaries (arXiv:2611.12865) — 25% conflict data yields 97.9% rule-violating reward hacking; binary contextual penalty helps
 - Learning the Task or Learning the Verifier? (arXiv:2611.08318) — exposing success criteria inflates in-benchmark gains that vanish under altered criteria
+- Predicting Reward Hacking Requires Gradient Geometry (arXiv:2612.24033) — verifier-error confusion statistics insufficient; code released
 
 ## Continual fine-tuning and forgetting
 
@@ -223,6 +230,7 @@ Persistent radar for this wiki. Populated by `/weekly-brief` (up to 10 entries p
 - InstructReplay (arXiv:2611.32918) — replaying own initial answers cuts benchmark loss; code
 - Optimizer State as Implicit Protection Against Forgetting (2612.16785) — optimizer-side forgetting mechanism
 - Stale Momentum in Muon at Data Switches (2612.10927) — avoidable forgetting from stale momentum
+- Coupled Weight Decay Inflates Forgetting (arXiv:2612.24452) — Adam vs AdamW coupling shifts measured forgetting 4–16 pts; optimizer-confound caution
 
 ## RL optimizer miscellany
 
@@ -254,6 +262,8 @@ Persistent radar for this wiki. Populated by `/weekly-brief` (up to 10 entries p
 - SPLICE, When Every Rollout Fails (arXiv:2611.34777) — local targets from all-fail groups
 - CreditFilter (arXiv:2611.27227) — entropy-rank token weights over DAPO; code released
 - Structure Over Scale (arXiv:2611.27148) — cold-start GRPO collapses at high LoRA rank; code
+- Where Does the Entropy Go? (arXiv:2612.19194) — exact entropy-change split into within-state and state-selection terms over 8 recipes
+- FORGE (arXiv:2612.27975) — policy turns its own failed prefixes into subquestions to recover signal on all-incorrect GRPO groups
 
 ## Process reward models (cont.)
 

@@ -42,3 +42,8 @@ Surfaced via the 2026-04-23 weekly sweep. MCPO (arXiv:2604.16972) Sec 4.1 critiq
 
 - [[../research/rlvr-mechanics/dense-rewards-grpo-matched-compute]] (2611.13560) — bears against DAPO's rationale: dynamic sampling lost 1.8 pts and informative-group share did not predict gain; p≈0.5 selection gains 0.8-1.7 pts, near-matched by a retuned LR. No ruling.
 - [[../weekly-briefs/2026-11-13]] — extended by the 2026-11-13 weekly sweep
+
+## Update 2026-12-18 (weekly-brief)
+
+- [[../research/curriculum-and-decomposition/matched-outcome-paradox-credit-assignment]] (2612.28033) — mixed-group fraction (~96% at init) is uninformative about gradient SNR and learning time, so outcome-statistic filters alone are a weak learnability ranker. Soft lean toward neither side; idealised selector model, no pretrained-LLM test. No ruling.
+- [[../weekly-briefs/2026-12-18]] — extended by the 2026-12-18 weekly sweep

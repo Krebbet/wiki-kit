@@ -47,3 +47,8 @@ Surfaced via the 2026-08-21 weekly sweep. ADRS (arXiv:2608.03223) §5.6, Conflic
 
 - [[../research/teacher-student-rl/thinking-switches-tra]] (2611.38946) — third reading of what OPSD does: length-direction control. Clip-OPSD lengthens output and lifts accuracy (Qwen3-8B Avg@16 26.3 to 49.6, length 5.8K to ~13.2K), while unclipped forward-KL shortens and degrades, so neither pure compaction nor new capability; the authors frame it as unlocking latent reasoning. Setting differs from OPSD-compresses-RLVR (non-thinking base vs post-RLVR, clipped vs unclipped objective), so it is a soft tension with Position A ([[../research/teacher-student-rl/opsd-compresses-rlvr]]), not a refutation. No ruling.
 - [[../weekly-briefs/2026-12-04]] — extended by the 2026-12-04 weekly sweep
+
+## Update 2026-12-18 (weekly-brief)
+
+- [[../research/teacher-student-rl/safer-saturation-aware-self-distillation]] (2612.23791) — partly supports both: restating positions behave like compaction (near-zero outcome change, Position A), but unsolved groups with a diffuse teacher give +13.9 pt, a real corrective regime (Position B). No ruling.
+- [[../weekly-briefs/2026-12-18]] — extended by the 2026-12-18 weekly sweep

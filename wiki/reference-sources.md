@@ -92,7 +92,7 @@ These are preferences specific to *this* wiki. The agent running `/weekly-brief`
 - **Branch policy:** weekly output goes on whatever the current branch is — no dedicated `weekly-*` branch. The brief is part of the wiki.
 - **Delivery:** email to `david.hugh.mcnamee@outlook.com`; Telegram ping enabled.
 - **Watchlist seeding policy:** user-driven only. Do not pre-populate. If the weekly sweep finds a surplus candidate worth tracking, the *agent* can add it to watchlist.md as a 1-line entry (cap 10/run) — but the *initial* watchlist state must stay empty until the user chooses what to seed.
-- **arXiv listing parsing:** the `pastweek` listing HTML uses `href ="/abs/ID"` (space before `=`); adjust link-extraction regexes accordingly.
+- **arXiv listing parsing:** the `pastweek` listing HTML uses `href ="/abs/ID"` (space before `=`); adjust link-extraction regexes accordingly. **Title parse (2026-12-18):** titles sit in `class='list-title mathjax'` (single-quoted), followed by `<span class='descriptor'>Title:</span>`; a double-quote regex returns 0 titles. For abstracts, curl `arxiv.org/abs/ID` and read `meta name="citation_abstract"`; scan for `github.com/` links for code. Use `/pdf/ID` (not `/abs/`) URLs for captures. `poetry` was not on PATH in this run; use a venv python at `~/.cache/pypoetry/virtualenvs/wiki-kit-*/bin/python -m tools...` directly.
 
 ## Related
 

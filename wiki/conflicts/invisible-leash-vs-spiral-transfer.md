@@ -112,3 +112,8 @@ Conflict between captured wiki pages (no single raw doc — this is a cross-sour
 
 - [[../research/self-play/grsp-generalization-rewarded-self-play]] (2612.09570) — GRSP reports Pass@32 on AIME24 of 53.33 (base) to 80.00 (R23) and AIME25 30.00 to 66.67, framed as true capability-boundary expansion against Yue et al. Weak evidence against the support-bound side: $k=32$ only, 30-problem sets, base is already a thinking model (Qwen3-8B), single run. No ruling.
 - [[../weekly-briefs/2026-12-11]] — extended by the 2026-12-11 weekly sweep
+
+## Update 2026-12-18 (weekly-brief)
+
+- [[../research/rlvr-mechanics/grpo-sharpens-or-expands-exact-baselines]] (2612.19439) — one recipe reproduces both positions on Qwen3-0.6B/Countdown: answer-only collapses (base ahead from k=18, Position A), reasoning prompt expands to k=1024 (counts against A), though most of that gain is within the base's reach at n=2048 and a target-blind sampler overtakes both from k=512. Sub-billion, single task. No ruling.
+- [[../weekly-briefs/2026-12-18]] — extended by the 2026-12-18 weekly sweep

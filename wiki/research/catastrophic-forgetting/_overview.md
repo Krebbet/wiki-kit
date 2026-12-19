@@ -90,3 +90,8 @@ Theme synthesised 2026-05-16 from the existing EWC seed plus 6 papers captured i
 - [[within-task-forgetting-rlvr-agn]] (2612.11064): a sampling-error-corrected count shows within-task forgetting in RLVR appears after the accuracy plateau and scales with Adam update-noise variance, not KL or the expected update. AGN (fixed-compute rollout reallocation) removes roughly two thirds at 3x default LR. Bears on [[../../conflicts/on-policy-forgetting-vs-lr-confound]] (noise variance/LR is a lever); a scope boundary against KL-minimality ([[rls-razor]]), not a ruling.
 - [[../teacher-student-rl/opd-recovery-transfer-forgetting]] (2612.13544): OPD shows no systematic forgetting, and the offline-CE arm does not forget either, a soft tension with on-policy-data-as-protector accounts. Same-init, shared-base conditions may explain it.
 - [[../../weekly-briefs/2026-12-11]] — brought in by the 2026-12-11 weekly sweep
+
+## Update 2026-12-18 (weekly-brief)
+
+- [[tangent-geometry-fine-tuning-forgetting]] (2612.28623): prospective per-capability forgetting predictor (cross-task tangent-kernel transport score) and output-space top-eigenspace anchor; valid only for short LoRA/SFT adaptations.
+- [[../../weekly-briefs/2026-12-18]] — brought in by the 2026-12-18 weekly sweep

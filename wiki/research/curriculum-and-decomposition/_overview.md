@@ -65,3 +65,8 @@ All under `../../../raw/research/rcl-gap-fillers/`:
 - [[../teacher-student-rl/_overview]] — modern teacher-student RL inherits the ACL teacher-student bandit frame ([[acl-deep-rl-survey]]) and extends it to LLM-scale
 - [[../concept-learning/_overview]] — concept-as-architectural-commitment vs concept-as-prereq-node — adjacent ontologies; RCE's spawn-on-failure is POET's mutation+filter at the concept-library level
 - [[../single-sample-rl-finetuning/data-efficiency-rft]] — the wiki's data-side curriculum coverage; this theme adds the algorithmic/methodological side
+
+## Update 2026-12-18 (weekly-brief)
+
+- [[matched-outcome-paradox-credit-assignment]] (2612.28033): provable minimax curriculum theory; reward-leap order $k$ gives optimal rate $d^k$ via peeling schedules; success-rate-band difficulty signals cannot separate $d^2$ from $d^4$ tasks.
+- [[../../weekly-briefs/2026-12-18]] — brought in by the 2026-12-18 weekly sweep
