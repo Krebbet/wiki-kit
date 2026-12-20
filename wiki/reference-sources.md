@@ -73,6 +73,8 @@ These are high-signal writeups from the labs shipping frontier agent products. W
 | claude.dev blog | https://claude.dev/blog/ | Claude Code engineering posts (code review, verification). New watch 2026-11-29. | 2026-11-29 | probation |
 | Anthropic Research | https://www.anthropic.com/research | Frontier Red Team / security research posts (honeytokens, 2026-12-03) still publish here even though engineering content moved to claude.com/blog. New watch 2026-12-06. | 2026-12-06 | probation |
 | Cloud Security Alliance AI research notes | https://labs.cloudsecurityalliance.org/research/ | Dated agent-security incident notes that cite originals (backup-skill exfiltration). Secondary. New watch 2026-12-13. | 2026-12-13 | probation |
+| The New Stack | https://thenewstack.io | Best secondary coverage of Cognition and agent-management launches (Devin Outcomes captured 2026-12-20); vendor numbers unaudited. New watch 2026-12-20. | 2026-12-20 | probation |
+| Vals.ai benchmarks | https://www.vals.ai/benchmarks | Dated agent leaderboard snapshots (Terminal-Bench 4.1; SWE-bench Verified archived). New watch 2026-12-20. | 2026-12-20 | probation |
 
 ## GitHub awesome-lists
 

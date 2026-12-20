@@ -238,5 +238,11 @@ Catalog of all pages in this wiki. Updated on every ingest.
 | [[security/context-rules-not-controls]] | *(2026-12-13)* arXiv 2612.09551 — rules still in context are broken far more when distant than when restated; external tool-call checker. |
 | [[security/prismguard-signal-guard]] | *(2026-12-06)* arXiv 2612.06137 — learned stateful pre-execution tool-call guard; AgentDojo attack success 36.6%→8.3% at ~133 ms/check, 15% residual on hardest suite (self-reported preprint). |
 | [[conflicts/verbatim-vs-extracted-memory]] · [[conflicts/auto-mode-prompt-injection-defense]] | *(2026-12-06)* Notes added: model-strength axis (event-log search); honeytokens as an additional layer. Both still OPEN. |
+| [[security/alibaba-cli-agent-prompt-injection]] | *(2026-12-20)* CSA note (secondary, collect-but-confirm) — Alibaba's official aliyun-cli returned an agent-directed prompt-injection payload seeking agent config and identity; vendor CLI output is data, not instructions. |
+| [[trends/langchain-state-of-agent-engineering-2027]] | *(2026-12-20)* LangChain vendor survey (n=1,106, self-reported) — security is the top blocker (33%), LLM judges overtake human review (70%), only 12% confident detecting regressions. |
+| [[deployments/devin-outcomes]] | *(2026-12-20)* Cognition Devin Outcomes (via The New Stack) — persistent Bots with measurable KPIs and admin-approved ACU budgets; vendor-claimed, unaudited results; human review remains. |
+| [[deployments/mcp-events-extension]] | *(2026-12-20)* Official MCP Events extension (Beta) — typed, resumable event subscriptions with cursors; untrusted-payload security model; requires spec revision 2026-07-28. |
+| [[patterns/recurva-nested-loop-self-improvement]] | *(2026-12-20)* arXiv 2612.29132 (abstract-level) — nested-loop recursive self-improvement separating visible feedback (X) from sealed held-out evaluation (Y); author-claimed CyberGym gain; code unreleased. |
+| [[conflicts/auto-mode-prompt-injection-defense]] | *(extended 2026-12-20)* Reinforcing note: vendor CLI output as an injection channel (Alibaba aliyun-cli). Still OPEN. |
 
 ---

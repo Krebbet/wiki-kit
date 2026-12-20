@@ -215,3 +215,10 @@ A standalone `audit_links.py` tool in `tools/` would be the right home for this 
 **Observation:** Recurrence of the 2026-11-22 PATH problem: `poetry: command not found` on the first capture call; `~/.local/bin` had to be exported by hand.
 **Implication:** Add `export PATH="$HOME/.local/bin:$PATH"` to weekly-brief step 0 (and the cron line).
 **Status:** open
+
+### 2026-12-20 — weekly-brief: poetry PATH problem recurs a third time; Reddit blocked; weekly-brief page-writing step unspecified
+
+**Scope:** kit
+**Observation:** `poetry: command not found` again (needs `export PATH=$HOME/.local/bin:$PATH`). `old.reddit.com` returns a "Blocked" page even with a browser UA. Also, the autonomous ingest variant doesn't say who writes the pages given main must not read raw bodies; this run used a subagent per page (reads source + summary).
+**Implication:** Put the PATH export in weekly-brief step 0; mark r/LocalLLaMA unreachable; document the page-writer-subagent step.
+**Status:** open

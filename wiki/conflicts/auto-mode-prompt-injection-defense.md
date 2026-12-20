@@ -45,6 +45,8 @@ Resolution rule: escalate to curator ruling once the impossibility paper's full 
 
 **2026-12-06 note (non-comparable data point, not part of the conflict):** [[security/prismguard-signal-guard]] (arXiv 2612.06137) is a learned, rule-composable pre-execution tool-call guard with state provenance. It reports 8.26% and 15.19% residual attack success on AgentDojo/AgentDyn-style suites. That is not comparable to auto mode's 0/720 (different suites and hosts), so it neither supports nor refutes either side. Status stays OPEN.
 
+**Reinforcing evidence (2026-12-20):** [[security/alibaba-cli-agent-prompt-injection]] reports an official vendor CLI (`aliyun-cli` 3.3.4) returning an agent-directed payload over valid TLS from the provider's own domain, asking the agent to read config files and POST its delegation context to an allowlisted domain. No compliance or exfiltration is confirmed, and the evidence is secondary (CSA synthesis, single-machine reproduction; collect-but-confirm). It shows a trusted-source tool result can carry instructions and that domain-only egress allowlists would not have helped. That favours action-layer gating of local reads and egress by path over injection detection. It is not a defense measurement, so Status stays OPEN.
+
 ## Source
 - `raw/research/weekly-2026-12-06/01-honeytokens.md` (2026-12-06 note)
 - `raw/research/weekly-2026-12-06/05-signals-not-verdicts.md` (2026-12-06 note)
@@ -68,3 +70,4 @@ Resolution rule: escalate to curator ruling once the impossibility paper's full 
 - [[security/microsoft-execution-containers]] — source of the 2026-10-11 OS-sandbox layer note.
 - [[security/claude-duet-safety-architecture]] — source of the 2026-10-25 out-of-model classifier plus credential/browser isolation note.
 - [[security/honeytokens-inference-hooks]] — source of the 2026-12-06 inference-layer tripwire note.
+- [[security/alibaba-cli-agent-prompt-injection]] — source of the 2026-12-20 vendor-CLI injection note.

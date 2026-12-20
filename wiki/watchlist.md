@@ -9,6 +9,30 @@ Surplus candidates from weekly radar sweeps that didn't make the capture cap but
 
 ---
 
+## Week of 2026-12-20
+
+Window 2026-12-13 to 2026-12-20 (thin week; some items dated earlier). Captured: Alibaba CLI injection, LangChain State of Agent Engineering 2027, Devin Outcomes, MCP Events extension, Recurva. Items below are scan-level from search snippets; numbers are vendors' or authors' own and unverified.
+
+### Coding agents / benchmarks
+- Terminal-Bench 4.1 (Vals.ai, Dec 10) — top three models within ~2 points under a fixed mini-swe-agent harness
+- Claude Code changelog (December) — MEMORY.md demoted to guidance; subagent cap 64 concurrent / 5 nesting levels; `continueOnBlock` hook
+- SWE-Marathon (arXiv 2606.07682) — ultra-long tasks; reward hacking in 13.8% of rollouts (June backfill)
+- Doc2Harness (arXiv 2610.20344) — benchmarks LLMs at engineering the coding-agent harness (October backfill)
+- OpenPhysics-Bench (arXiv 2612.18501) — open physics problems testing verifiable agent research advances; code released
+
+### Deployments / platforms
+- Cognition Devin Bots (The New Stack, Nov 17) — persistent manager agents; vendor claims 1,134 merged PRs in 44 days
+
+### Self-improvement / harness
+- Sage Evolve (arXiv 2612.24800) — self-evolving post-training from observed capability gaps; code released
+- BOXBOX (arXiv 2611.09218) — recursive harness self-improvement from trajectories; no code
+- AuraWorld (arXiv 2612.26709) — coding-agent harness authoring executable worlds; code released
+
+### Evaluation
+- FEAL (arXiv 2612.25628) — exam for agentic laboratories; no code
+
+---
+
 ## Week of 2026-12-13
 
 Window 2026-12-06 to 2026-12-13 (some items dated just before). Captured: harness anti-patterns, HarnessTax, VENDOR ONBOARDING, judge-panel majority vote, rules-in-context. Items below are scan-level; numbers are authors' or vendors' own and unverified.

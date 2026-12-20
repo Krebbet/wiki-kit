@@ -636,3 +636,8 @@ Wiki changes: 5 new pages; 1 new OPEN conflict (harness-minimalism-vs-scaffoldin
 Autonomous `/weekly-brief` sweep for week of 2026-12-13. Two scan agents (vendor/press/standards; HF papers/community). 5 captures to `raw/research/weekly-2026-12-13/`: unhobbling-agent-harnesses, remembering-not-right, harnesstax, majority-vote-hurts, i-told-you-not-to (papers via marker on CPU; two timed out when four ran at once and succeeded when run one at a time).
 
 Wiki changes: 5 new pages; 2 OPEN conflicts extended; see-also lines; watchlist.md (10 entries); reference-sources.md. Pre-existing uncommitted backlog left untouched.
+
+## [2026-12-20] weekly-brief | radar sweep
+Autonomous `/weekly-brief` sweep for week of 2026-12-20. Two scan agents (vendor/press/standards; HF daily papers; Reddit blocked). 5 captures to `raw/research/weekly-2026-12-20/`: alibaba-cli-injection, langchain-state-agent-eng, devin-outcomes, mcp-events-extension, recurva (summaries via subagents; pages via subagents).
+
+Wiki changes: 5 new pages; 1 OPEN conflict extended; see-also on mcp-infrastructure; watchlist.md (10 entries); reference-sources.md. Pre-existing uncommitted backlog (incl. deployments/cognition-cloud-agents) left untouched, so no see-also was added there.

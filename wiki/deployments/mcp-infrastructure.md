@@ -108,3 +108,4 @@ Note (2026-10): Sierra and Meta's announced [[patterns/personal-agent-protocol]]
 - [[governance/aaif]] — AAIF is now the upstream governance body for MCP; the all-maintainer bottleneck risk this page identified is structurally addressed by Linux Foundation neutral stewardship.
 - [[patterns/agent-plugins-spec]] — Agent Plugins v1.0 explicitly defers a permission/secrets/signing model; MCP's 2026-08 agent-identity roadmap is the protocol-layer standardization work that spec would eventually sit on top of.
 - [[patterns/agent-communication-protocols]] — MCP's 2026-08 "agentic messaging primitives" workstream is a live data point for that page's predicted federated, OSI-style layered protocol stack.
+- [[deployments/mcp-events-extension]] — official Events extension (Beta, needs revision 2026-07-28+): resumable event subscriptions with cursors; the shipped form of the roadmap's event-driven triggers item.
