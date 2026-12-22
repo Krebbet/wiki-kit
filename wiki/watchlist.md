@@ -1,6 +1,6 @@
 ---
 setup_approved: true
-last_reviewed: 2026-12-14
+last_reviewed: 2026-12-21
 ---
 
 # Watchlist
@@ -467,3 +467,16 @@ Format per item: `- <title> — <≤8-word tag>`. No URLs, no multi-sentence des
 - Hisense TV content fingerprinting (Tom's Hardware, Dec 6) — persists with ads disabled
 - Flock ALPR search reasons like "Because" (EFF) — log-audit method
 - DAWI worker-ownership conversion campaigns (thenews.coop) — federation-side exit pathway
+
+## Recent additions (2026-12-21 weekly-brief overflow)
+
+- arXiv 2612.20527 audit-backed contracts for LLM advertising — problem-side mechanism design; code unknown
+- EFF "Reclaiming Control" zine — user-facing privacy guidance, unread
+- noyb court action vs Luxembourg/Austrian DPAs over Amazon — enforcement, no tooling hook seen
+- Brazil digital competition law (EFF, Dec 17) — first-of-kind, no tooling hook
+- Cloudflare blocking anti-fingerprinting users (HN, screenshot-only) — obfuscation-vs-anti-bot tension
+- OpenTermsArchive engine v17.1.0 — tracked-tool release; changelog unchecked
+- coopcycle-web v7.1.0-rc2 — federation stack release candidate
+- uBlock Origin 1.78.1b0 / AdGuard 5.6.4-beta.13 — tracked-tool betas
+- OpenDingo Report 2 — SPF/DMARC across 100K domains; out of core scope
+- "Share your traces" essay (HN 763) — grassroots data-pooling framing

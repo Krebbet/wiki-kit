@@ -1011,3 +1011,6 @@ Week of 2026-12-07: 5 captures (pymupdf for PDFs): (1) agent-targeted cloaking (
 
 ## [2026-12-14] weekly-brief
 Week of 2026-12-14: 5 captures: (1) EFF Just the Links extension; (2) bank application-form tracker leak (Malwarebytes on Melurna); (3) NYC personalized-pricing ban (Reuters); (4) AlgorithmWatch FOCiS credit-scoring proposal (German); (5) LLM collusion-detector controls (2612.08633, folded into collusion-enforcement-audit). 4 new pages, 6 extended; no conflicts; 10 watchlisted.
+
+## [2026-12-21] weekly-brief
+Week of 2026-12-21: 5 captures: (1) OpenDingo "Reject all" consent audit; (2) AI Now / MPU Clipboard Health algorithmic wages; (3) ADTT interaction-triggered tracker detection (2612.30492); (4) PrivGate on-device disclosure control (2612.23838); (5) LLM privacy agents and interdependent privacy (2612.31206). 5 new pages, 0 extended; no conflicts; 10 watchlisted. Light week for tool launches.

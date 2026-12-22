@@ -152,6 +152,11 @@ Catalog of all pages below. Updated on every ingest, research run, and strategy 
 | [[mechanisms/star-rating-goodhart-audit]] | Fire (arXiv 2612.04378, preprint): detailed reviews diverge from headline stars and insurer scores for Israeli garages; Goodhart Distortion Index. |
 | [[organizations/data-workers-united]] | DAIR / SUPERRR / 17 data workers' global organising network, launched 2026-11-26; 20-month programme; no tool or legal form stated. |
 | [[tools/just-the-links]] | EFF open-source extension (Dec 2026) suppressing Google/Bing AI Overviews by URL rewrite; managed-device lock; no efficacy data. |
+| [[mechanisms/reject-all-consent-noncompliance]] | OpenDingo EU crawl (40,215 sites): trackers still loaded after a confirmed "Reject all" on 42% of 9,260 sites; click-and-diff audit method (medium trust). |
+| [[mechanisms/clipboard-health-algorithmic-wages]] | AI Now / MPU participatory audit: per-user wage variation on 88% of gig-nursing shifts, reverse auctions, score gamification; replicable audit protocol and retaliation lessons. |
+| [[mechanisms/adtt-interaction-taint-tracker-detection]] | ADTT (arXiv 2612.30492): interaction simulation + taint tracking finds ATS scripts filter lists miss (1,282 found, 583 incorporated); anonymous code mirror. |
+| [[tools/privgate-disclosure-control]] | PrivGate (arXiv 2612.23838): on-device ledger blocking cumulative identifying disclosure to LLMs; unique identity resolution 91.2% to 9.4% (synthetic); code released. |
+| [[mechanisms/llm-privacy-agent-idp-decisions]] | arXiv 2612.31206: LLM privacy agents on 1,620 vignettes; conservative, persona-steerable, size-gated third-party nuance; code and data released. |
 | [[mechanisms/bank-application-tracker-leakage]] | Melurna research via Malwarebytes: trackers on 8 US bank/credit-union application forms sent hashed SSNs and IDs to X, Reddit, Acoustic, even unsubmitted; secondary source. |
 | [[regulatory/nyc-personalized-pricing-ban]] | Reuters: NYC ban on personal-data pricing passed into law 2026-12-14, effective late 2027; loyalty exemption; consumer data-use request right; bill text not captured. |
 | [[regulatory/focis-fair-open-credit-scoring]] | AlgorithmWatch proposal (Germany): public credit-data pool with competing, audited scoring models as an alternative to Schufa; nothing built. |

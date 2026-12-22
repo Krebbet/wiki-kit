@@ -52,6 +52,8 @@ Replaces the AI/ML-coded selection heuristic in `/weekly-brief` step 3. In order
 - **Scan method (updated 2026-12-07):** release-atom `updated` dates can differ from actual release dates (AdGuard 5.6.2) — check the release page. `iter.ca/feed.xml` 404s. AlgorithmWatch and The Markup still quiet.
 - **Scan method (updated 2026-12-14):** one HN Algolia `search_by_date` call with `numericFilters=points>40,created_at_i>…` and `hitsPerPage=1000` returns the whole week, better than keyword queries. DAIR feed 404, Techdirt 403.
 
+- **Scan method (updated 2026-12-21):** HN Algolia with unencoded `>` returns 400 — use `curl -G --data-urlencode "numericFilters=points>40,created_at_i>T"` plus `tags=story`. noyb feed includes old-year items (filter by year). platform.coop quiet since 16 Nov. ainowinstitute.org 403s plain curl but `capture_url` succeeded.
+
 ## Sources
 
 The trend-scan source set, grouped by stream. Update freely as outlets prove valuable or noisy. Ordered tiers reflect the signal hierarchy below — **counter-algorithmic tooling surfaces come first**.
@@ -81,6 +83,8 @@ The trend-scan source set, grouped by stream. Update freely as outlets prove val
 - **Citizen Lab** — ad-tech / spyware findings (e.g. AdFection); primary reports behind EFF write-ups.
 - **Melurna** research (melurna.com) — tracker-leak research behind the bank-form story; returned 403 to the 2026-12-07 check (added 2026-12-14).
 - **consumerrights.wiki** — consumer-extraction incident write-ups; community-edited, discovery only (added 2026-12-14).
+- **OpenDingo research** (opendingo.com/research) — EU consent/tracker crawl audits; vendor-published (added 2026-12-21).
+- **AI Now Institute publications** — worker-side algorithmic-wage audits (added 2026-12-21).
 - **The Markup privacy section** — Blacklight-style scan outcomes (e.g. tracker-removal after investigation).
 
 ### Platform / federation / cooperative builds
