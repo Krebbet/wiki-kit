@@ -121,6 +121,7 @@ captured title before ingesting.
 | OPM CHCOC memos / Federal Register (opm.gov/chcoc/latest-memos) | Primary reform documents for the US federal civil service | 2026-09-29 | active (2026-09-29) — one capture; PDFs need curl + `capture_pdf` (see Local conventions) |
 | IMF Working Papers (imf.org/wp) | Institutional-design content; open-PDF route around NBER blocks | 2026-10-06 | probation — direct PDF 403'd (2026-10-06, curl + browser UA too); try author/RePEc mirrors |
 | IGC (theigc.org) lectures and working papers | Open-access state-capacity/development material | 2026-11-17 | active (2026-12-15) — Besley slides; Kenema brief |
+| International IDEA (idea.int/publications) | Policy briefs on democracy, constitution-building and statebuilding; direct PDFs capture with pymupdf | 2026-12-22 | probation — one capture (2026-12-22), assertion-tier |
 | IZA discussion papers (docs.iza.org) | Open-access mirror for CEPR/NBER papers that are gated | 2026-09-29 | active (2026-09-29) — recovered the CEPR-blocked Ukraine war paper |
 
 **Capture note (2026-08-25):** `oecd.org`/`oecd-ilibrary.org` and `gao.gov` both returned hard 403s to every
@@ -269,6 +270,8 @@ survey subagent.
   returned a different brief from the one its publication page names; check the captured title before ingesting. NBER, SSRN
   and IZA were not meaningfully surveyed (unconfirmed, not dry). Africa gap partly closed again by
   [[property-tax-enforcement-kenema-sierra-leone]]; Latin America by [[brazilian-rubber-biopiracy-and-institutional-change]].
+
+- Seventeenth sweep, 2026-12-22: 5 ingested. arXiv econ.GN December list (curl) gave four captures (Japan licensing, occupational-regulation dataset, mass-privatization auction, Rights a la Carte); a December International IDEA policy brief (direct PDF, pymupdf capture) gave the fifth. A thin month for institutions preprints persists. RePEc JIE had nothing new; NBER, IZA, IfG and Statecraft returned nothing dated in window (unconfirmed, not dry). International IDEA added as a watched source.
 
 ## Related
 

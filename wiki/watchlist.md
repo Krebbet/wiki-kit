@@ -1,6 +1,6 @@
 ---
 setup_approved: true
-last_reviewed: 2026-12-15
+last_reviewed: 2026-12-22
 ---
 
 # Watchlist
@@ -457,7 +457,6 @@ Thin week. 1 captured (see `wiki/weekly-briefs/2026-11-03.md`). Search surfaced 
 
 ### Working-paper and preprint feeds
 
-- Rights a la Carte (arXiv 2612.02510) — title only; check whether it concerns unbundled institutional rights.
 - Socio-Governance Factors and Crop Price Volatility: Madhya Pradesh (arXiv 2612.04239) — sub-national India evidence; title only.
 
 ### Journals
@@ -478,7 +477,6 @@ Thin week. 1 captured (see `wiki/weekly-briefs/2026-11-03.md`). Search surfaced 
 
 ### Working-paper and preprint feeds
 
-- Rights a la Carte (arXiv 2612.02510) — already listed 2026-12-08; still the strongest unpicked preprint (model of elites unbundling property rights from political rights).
 
 ### Journals
 
@@ -496,6 +494,28 @@ Thin week. 1 captured (see `wiki/weekly-briefs/2026-11-03.md`). Search surfaced 
 - How Legal Reformers Broke America (Statecraft, 9 Dec) — procedural-law design failure; fit unconfirmed.
 - Macron greenbelt piece (Works in Progress, Dec 2026) — planning and state capacity; unread.
 - Brazilian competition-authority hearings (ProMarket, 8 Dec) — camp-balancing antitrust institutions.
+
+## Week of 2026-12-22
+
+5 captured, 5 ingested (see `wiki/weekly-briefs/2026-12-22.md`). Rights a la Carte promoted and ingested.
+
+### Working-paper and preprint feeds
+
+- Defense Dynamics: A Quantitative Model of War (arXiv 2612.00224) — macro model of interstate war; loose institutional link.
+- Between AI colonialism and intelligence import substitution (arXiv 2612.29680) — dependency-theory camp, non-Anglosphere; conceptual, weak fit.
+- Regional Integration of Landlocked Small Open Economies: Mongolia, Central Asia, Caucasus (arXiv 2612.04867) — non-Anglosphere; trade-focused, fit unconfirmed.
+- Revealed history in Andean quipus and the design of memory (arXiv 2612.31802) — Inca administrative record-keeping; marginal fit.
+
+### Data, indices and multilateral output
+
+- NAO: Planning for provider failure in the higher education market (Dec 2026) — exit/failure regime design; PDF URL not yet found.
+- NAO: Digital patient records and NHS productivity (Dec 2026) — public-IT delivery post-mortem; cost figures unverified.
+- NAO: Future of public service pensions (2 Dec 2026) — weak institutional fit.
+- IGC India evidence paper on state effectiveness (theigc.org) — bureaucratic incentives; undated, second-hand synthesis.
+
+### Blogs, essays and commentary
+
+- Why won't California burn? (Works in Progress, 18 Dec) — fire governance; fit unchecked.
 
 ## Related
 
