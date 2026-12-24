@@ -427,3 +427,6 @@ Weekly radar sweep (window 2026-12-02 → 2026-12-09). 5 captured/ingested: Bedr
 
 ## 2026-12-16 — weekly-brief
 Weekly radar sweep (window 2026-12-09 → 2026-12-16). 5 captured/ingested: Replit/Cline, Claude Enterprise model router, Gemini agent rollout, Codex usage-limit issue, GitLab hidden agent instructions. 2 pages new, 3 extended. No conflicts opened.
+
+## 2026-12-23 — weekly-brief
+Weekly radar sweep (window 2026-12-16 → 2026-12-23). 5 captured, 4 pages written (Claude 5.6 retention + structured-outputs captures merged into one page): Unity Ontology, Claude 5.6 policy, JFrog LeaderboardCoup, Earendil. 10 watchlisted. No conflicts opened; Unity Ontology supersedes two older Genie Ontology statements in databricks-data-ai-summit-2026-06 (not edited).

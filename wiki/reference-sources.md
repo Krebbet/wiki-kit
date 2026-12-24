@@ -202,3 +202,10 @@ The `git checkout` step ensures the run lands on the intended weekly-brief branc
 - **hn.algolia.com API with a date filter** — reliable in-window HN discovery.
 - **socket.dev/blog** — first-party supply-chain research touching agent credentials.
 - **Scan note:** opening first-party newsrooms directly fixed most of the earlier in-window gap (Azure and Salesforce newsrooms still unopened).
+
+## Additions (2026-12-23)
+- **claude.com/changelog** — first-party Anthropic policy/retention changes; directly capturable.
+- **platform.claude.com/docs** — first-party API contract docs; directly capturable.
+- **research.jfrog.com** — agent-skills supply-chain research (vendor-interested); directly capturable.
+- **metr.org/blog** — independent agent-control and capability assessments.
+- **Scan caveat:** Snowflake, Salesforce, Azure, Google Cloud, Oracle, SAP, ServiceNow newsrooms still returned nothing in-window via search; open directly next run. status.openai.com Atom feed failed to parse.

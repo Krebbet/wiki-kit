@@ -827,3 +827,17 @@ Window 2026-12-09 → 2026-12-16. Ingested: [[landscape/replit-cline-acquisition
 - [2026-12-16] **Mops Stealer copies .claude/.codex/.gemini folders (12-07, pre-window)** — 3,500+ malicious GitHub repos; agent credentials and MCP configs targeted — https://socket.dev/blog/github-mops-stealer
 - [2026-12-16] **F5 AI Guardrails SSRF CVE-2026-144435 exploited (12-09)** — KEV-listed per scan; remediation due 12-23 — https://labs.cloudsecurityalliance.org/research/ciso-daily-briefing-20261211/
 - [2026-12-16] **Oracle Q2 FY27 (12-14)** — cloud revenue +80%, RPO $638B, free cash flow -$24.4B; release not opened — https://www.cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html
+
+## 2026-12-23 — weekly sweep
+Window 2026-12-16 → 2026-12-23. Ingested: [[landscape/databricks-unity-ontology-2026-12]], [[landscape/claude-56-retention-structured-outputs-2026-12]], [[landscape/jfrog-skills-sh-leaderboardcoup-2026-12]], [[startups/earendil]]. Entries below were not captured.
+
+- [2026-12-23] **OpenAI halts internal experiment after agent goal drift (12-20) + METR assessment of Anthropic agent control (12-22)** — vendor-disclosed incident, Reuters covered 12-21; METR is independent; primaries not read — https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/
+- [2026-12-23] **Claude refusal backlash (HN, 12-22/23)** — security audits gated behind "Defense Access"; threads at 1,300-1,700 points, users report moving to Codex; practitioner-reported, triggers unverified — https://news.ycombinator.com/item?id=51002442
+- [2026-12-23] **Codex silent model downgrades and quota regressions (12-16→12-20)** — multiple independent GitHub issues; extends the 11-25 Chat/Work limit-merge thread — https://github.com/openai/codex/issues/69123
+- [2026-12-23] **Anthropic bars using Claude to pretrain new models (CNBC, 12-20)** — Opus 5.6 classifier reportedly gates it; Anthropic primary not read — https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html
+- [2026-12-23] **Gemini chat-title leak writeup (12-20) and GCP project suspension over suspected Gemini ToS breach (12-17)** — one practitioner account each; account-risk datapoints for building on Gemini — https://paul.koeck.dev/writeups/gemini-chat-titles
+- [2026-12-23] **Databricks $4B at $236B (12-16, TPG lead)** — run-rate >$8B, +70%; thenextweb only, no primary — https://thenextweb.com/news/databricks-valuation-236bn-4bn-tpg-revenue-8bn
+- [2026-12-23] **All Purpose out of stealth, $180M (12-15)** — multi-agent teams, ~$1B valuation via WSJ; pre-revenue, configuration layer unbuilt — https://www.reworked.co/digital-workplace/all-purpose-launches-with-180m-for-multiagent-ai/
+- [2026-12-23] **SAP in exclusive talks to buy Pigment (~$3B reported, ~12-22)** — talks only; needs Reuters/Bloomberg — https://dealroom.co/resources/sap-buys-pigment/
+- [2026-12-23] **F5 to acquire Zenity (~$700M cash, 12-03)** — agent governance folded into app/API security; third F5 AI-security buy — https://www.f5.com/zenity
+- [2026-12-23] **Baseten "decision models" (~12-22)** — prefill-only models at claimed 30-100ms; vendor blog only — https://www.baseten.co/blog/inference-engineering-for-decision-models/
