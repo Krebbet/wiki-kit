@@ -221,3 +221,7 @@ Survey: two agents (literature, industry). Ingested arXiv 2612.14934, 2612.08117
 ## [2026-12-17] weekly-brief | 4 ingested, 9 watchlisted, CEA ReRAM write-noise / WSe2-MoS2 reservoir / FeFET-CAM delay element / snnTorch incident
 
 Survey: three agents (arXiv+aggregators, industry, toolchains+journals). Ingested EE Journal relay of CEA-Leti IEDM paper, arXiv 2612.19392, 2612.28809, snnTorch issue #507. IEDM program/coverage not found; IOP/Nature items watchlisted (walled). Full brief: `wiki/weekly-briefs/2026-12-17.md`.
+
+## [2026-12-24] weekly-brief | 2 ingested, 10 watchlisted, Loihi 2 seismic encoder / Firefly spiking SSM on FPGA
+
+Survey: three agents (arXiv+aggregators, journals+venues, vendors+industry). Ingested arXiv 2612.40014, 2612.36394. Dropped: FeFET-CAM delay element (already ingested 2026-12-17), UCSC Loihi 2 LLM release (403). Nature/IOP items watchlisted (walled). IEDM/ISSCC coverage still not found. Full brief: `wiki/weekly-briefs/2026-12-24.md`.

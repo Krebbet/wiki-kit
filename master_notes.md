@@ -165,3 +165,9 @@ Confirms the same `/abs/` vs `/pdf/` failure recurred on the 2026-09-24 run: `ca
 **Observation:** `audit_captures` reported 11 "broken image refs" for pymupdf captures, but all referenced PNGs exist under assets/ (refs are repo-relative; audit resolves them differently). Text bodies were complete.
 **Implication:** Check with `ls` before dropping a source on that audit line.
 **Status:** open
+
+### 2026-12-24 — weekly-brief selection again lacks a dedup check against the previous week's captures
+**Scope:** kit
+**Observation:** A survey lane re-surfaced arXiv 2612.28809 (FeFET-CAM delay element), already ingested 2026-12-17; caught only by grepping the wiki/raw after capture, wasting a marker run.
+**Implication:** Grep candidate arXiv IDs/URLs against `wiki/`, `raw/research/weekly-*` before capture (extends the 2026-09-24 entry).
+**Status:** open

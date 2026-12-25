@@ -1,7 +1,7 @@
 ---
 setup_approved: 2026-08-19
 seeded: false
-last_reviewed: 2026-12-17
+last_reviewed: 2026-12-24
 ---
 
 # Watchlist
@@ -69,6 +69,12 @@ Persistent radar for this wiki: things identified as worth tracking but not yet 
 - Hybrid-perovskite opto-ionic physical reservoir, nine decades of time (arXiv 2612.17082) — measured substrate; phenomenological model
 - Ultra-small MTJs by electrodeposition (arXiv 2612.28240) — <10 nm electrical diameter, TMR >100%; MRAM process, yield unreported
 - High-resistance low-current memristor arrays for IMC (Nature Materials, 2026-12-14) — paywalled; find arXiv version
+- Nature Electronics: fully integrated memristor compute-in-memory for parallel LLM retrieval augmentation (doi 10.1038/s41928-026-01763-5, 2026-12-21) — title suggests integrated chip; abstract unread, nature.com 503 + likely paywalled
+- Nature Electronics: unified memory framework for the "entropy wall" in probabilistic AI (s41928-026-01741-x, 2026-12-21) — device type/measured status unverified
+- Aqueous-operable organic neuromorphic devices for biointerfaced sensing (Nat. Commun. s41467-026-80856-3, 2026-12-22) — CC BY-NC-ND; abstract unread
+- STAR astrocyte-inspired repair for memristive crossbars (NCE aed03b, 2026-12-17) — stuck-at-fault recovery on EqProp learning; likely simulation
+- Self-oscillatory device stability mapping via impedance spectroscopy (NCE aed24a, 2026-12-22) — measured thyristor S-type NDR; device physics, no chip
+- YIG magnon parametric generation for reservoir computing (arXiv 2612.39127) — measured thin-film delay line, 2 kHz linewidth; no network task
 
 ## Chips & systems
 
@@ -121,6 +127,7 @@ Persistent radar for this wiki: things identified as worth tracking but not yet 
 - BrainChip AKD2500 tape-out — still unconfirmed in ASX/press as of 2026-12-10; Dec-2026 target is BrainChip's
 - SpiNNaker 2 dynamic neural manifolds, closed-loop control (NCE, 2026-12-11, doi 10.1088/2634-4386/aecdb1) — on-chip, but simulated maze; no energy figures
 - TetraMem MLX300 12 nm analog-IMC tapeout (2026-10-27) — 50-80 TOPS/W is a target; foundry unnamed
+- UCSC/Intel billion-parameter LLM on Loihi 2 press release (news.ucsc.edu, 2026-12-18) — ~100 tok/s at 2.5 W claimed; capture 403, paper paywalled (see Algorithms entry)
 
 ## Algorithms & toolchains
 
@@ -167,6 +174,7 @@ Persistent radar for this wiki: things identified as worth tracking but not yet 
 - 16 spike encoders for IMU activity recognition, NeuroBench metrics (NCE, 2026-12-11, doi 10.1088/2634-4386/aecdb0) — simulation; 10-30x energy is estimated, boundary unstated
 - Incremental predictive coding under analog non-idealities (NCE, 2026-12-01, doi 10.1088/2634-4386/aecaf5) — simulation; bears on analog on-chip training conflict
 - ITL-RSTDP reward-modulated STDP engine (arXiv 2612.24685) — FPGA; measured-vs-synthesis unstated
+- ClockRace learned-lag-clock SNN on NeuroBench/event cameras (arXiv 2612.34537) — 94.18% keyword accuracy claimed; simulation only
 - MatMul-free LLM on Loihi 2, journal version (Nature Comput. Sci., 2026-12-16, doi 10.1038/s43588-026-01089-4) — paywalled; check vs existing Loihi 2 page
 
 ## Benchmarks
@@ -188,6 +196,7 @@ Persistent radar for this wiki: things identified as worth tracking but not yet 
 - T-Systems–Sparxity letter of intent (2026-11-03) — deployment planned 2028; not captured
 - BrainChip Private Suite always-on demos, CES 2027 (GlobeNewswire, 2026-12-09) — primary release; 403 on capture, body unread
 - BrainChip new Chairman + Section 249D notice (ASX, 2026-12-17) — filing text unread; secondary relay says 5.14% holders seek board changes; AKD2500 tape-out still unannounced
+- BrainChip new Independent Non-Executive Director (ASX, 2026-12-20) + App. 3Z director interest notice (2026-12-23) — headline only; governance churn continues, AKD2500 tape-out still unannounced
 
 ## Programmes & policy
 

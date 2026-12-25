@@ -68,6 +68,8 @@ Catalog of all pages in this wiki. Updated on every ingest.
 
 | Page | Summary |
 |---|---|
+| [[chips/loihi2-distributed-seismic-encoder]] | Loihi 2 SNN edge encoder for distributed seismic inversion vs Raspberry Pi 5 CNN, measured on silicon: 9× chip, 31× dynamic, but only 3.4× at complete-node boundary; 8-receiver board limit, 84% static floor. |
+| [[chips/firefly-mindcore-spiking-ssm]] | Spiking SSM bit-exact on the MindCore FPGA prototype (not silicon). "1–3 orders lower energy" is a 45 nm op-count estimate; measured FPGA dynamic energy 54–81 mJ/sample, 2.2× worse than iTransformer on Jetson. |
 | [[chips/loihi2-persistent-monitoring]] | Intel Loihi 2 — acoustic anomaly detection on a 16-chip VPX system. The wiki's first primary Loihi 2 source. Headline "two orders of magnitude" efficiency claim is dynamic-energy-only (474–496×); boundary-honest total-energy figure is 2.1–40.2×. |
 | [[chips/loihi-birdsong-axonal-delays]] | Loihi 1 (not 2) birdsong syllable recognition by axonal-delay template matching. 8.71 J / 0.75 W is Loihi network only, no CPU baseline; ~17 ms/syllable is throughput; no numeric on-chip WER. |
 | [[chips/texel-gas-classification]] | Groningen TEXEL mixed-signal chip, fly-inspired 1-bit Hebbian gas classifier: 74.6% at 482 nJ/inference (dynamic, read-out only) and 27 µW static; "matches SVM" holds only for a 64-bit read-out; no on-chip baseline. |
