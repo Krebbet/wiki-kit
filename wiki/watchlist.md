@@ -75,6 +75,8 @@ Persistent radar for this wiki: things identified as worth tracking but not yet 
 - STAR astrocyte-inspired repair for memristive crossbars (NCE aed03b, 2026-12-17) — stuck-at-fault recovery on EqProp learning; likely simulation
 - Self-oscillatory device stability mapping via impedance spectroscopy (NCE aed24a, 2026-12-22) — measured thyristor S-type NDR; device physics, no chip
 - YIG magnon parametric generation for reservoir computing (arXiv 2612.39127) — measured thin-film delay line, 2 kHz linewidth; no network task
+- Chemomechanical artificial synapses (Research Square preprint, 2026-12-18) — device-level; unread
+- Reconfigurable neuromorphic hypervision hardware system (Nano Research, 2026-12-21) — hardware system; measured-vs-simulated unchecked
 
 ## Chips & systems
 
@@ -175,6 +177,7 @@ Persistent radar for this wiki: things identified as worth tracking but not yet 
 - Incremental predictive coding under analog non-idealities (NCE, 2026-12-01, doi 10.1088/2634-4386/aecaf5) — simulation; bears on analog on-chip training conflict
 - ITL-RSTDP reward-modulated STDP engine (arXiv 2612.24685) — FPGA; measured-vs-synthesis unstated
 - ClockRace learned-lag-clock SNN on NeuroBench/event cameras (arXiv 2612.34537) — 94.18% keyword accuracy claimed; simulation only
+- SEAL single-event in-sensor visual localization architecture (arXiv 2612.14425, 2026-12-09) — event-vision hardware; title only, status unknown
 - MatMul-free LLM on Loihi 2, journal version (Nature Comput. Sci., 2026-12-16, doi 10.1038/s43588-026-01089-4) — paywalled; check vs existing Loihi 2 page
 
 ## Benchmarks

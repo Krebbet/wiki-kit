@@ -225,3 +225,7 @@ Survey: three agents (arXiv+aggregators, industry, toolchains+journals). Ingeste
 ## [2026-12-24] weekly-brief | 2 ingested, 10 watchlisted, Loihi 2 seismic encoder / Firefly spiking SSM on FPGA
 
 Survey: three agents (arXiv+aggregators, journals+venues, vendors+industry). Ingested arXiv 2612.40014, 2612.36394. Dropped: FeFET-CAM delay element (already ingested 2026-12-17), UCSC Loihi 2 LLM release (403). Nature/IOP items watchlisted (walled). IEDM/ISSCC coverage still not found. Full brief: `wiki/weekly-briefs/2026-12-24.md`.
+
+## [2026-12-24] weekly-brief (second pass, gap sources) | 0 ingested, 3 watchlisted
+
+Incremental re-run same day: two survey agents on sources the first pass missed (trade/vendors/IEDM; Open Neuromorphic/GitHub/new arXiv queries). Nothing new passing the threshold; CEA-Leti ReRAM item already ingested 2026-12-17. Semiconductor Engineering, Spectrum, Sparxity, IEDM program not retrievable via search. No captures; brief `2026-12-24.md` unchanged.
