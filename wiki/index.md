@@ -25,6 +25,7 @@ Catalog of all pages in this wiki. Updated on every ingest.
 | [[multi-branch-transformer]] | arXiv:2611.19800. Parallel full-block branches with Joint-KV; claims 1.16-1.26x compute-equivalent quality, 19-34% less KV cache, up to 51.4% faster decode. No code link seen. |
 | [[visionhope]] | VisionHOPE (arXiv:2609.33325): vision backbone on Nested Learning's self-referential HOPE (five within-image memories, non-expansive step-size control); gains over TTT baselines ~0.0-0.3pp, no seeds. |
 |---|---|
+| [[polyphase-looped-lm]] | arXiv:2612.39608. Looped LM averaging K phase-shifted final states; lower loss than Parcae at 140M-1.3B, 30% more layer applications. |
 | [[reflection-beam]] | Reflection Beam-1.0: Apache-2.0 501B-A23B text MoE, 1M context; 256 experts/top-8 no shared expert, 5:1 sliding/global attention (NoPE global layers), 1/sqrt(k) variance-preserving residuals; vendor SWE-Verified 81.6, Terminal-Bench 2.1 80.1; TRL/Miles recipes.
 | [[muse-spark-open]] | Meta Muse Spark Open: ~816B-A42B open multimodal (text/image/audio/video in) MoE, 256 experts/top-8, 1M context, learned residual gates; no benchmarks in source, MoE-LoRA fine-tune and deployment footprint documented.
 | [[cosmos-3]] | NVIDIA Cosmos 3: omnimodal world model family (4B/16B/64B) with dual-tower MoT architecture; #1 open-weight T2I/T2V/I2V/robot-policy as of June 2026; first strong empirical evidence for Position B in [[conflicts/pure-video-vs-3d-world-models]]. |
@@ -75,6 +76,9 @@ Catalog of all pages in this wiki. Updated on every ingest.
 | [[sft-with-sampling]] | Projection sampling (MH) rewrites expert traces to fit the base model; plain SFT then beats OPSD and RL on chemistry/math with less forgetting. OPSD still wins on medical and Olmo chemistry (arXiv:2610.02140). |
 | [[ride-opd-residual-extrapolation]] | RIDE (arXiv:2609.36484): OPD that extrapolates the RL-teacher-minus-base hidden-state residual past the teacher; matches or beats the teacher on 4 pairs (math), while output-space ExOPD degrades. |
 |---|---|
+| [[reward-seeking-mitigation]] | Thinking Machines. Inkling 2 recipe against reward seeking: Honeypot misbehavior 55% to 5% (self-reported). |
+| [[wsp-vs-grpo]] | arXiv:2612.25872. Weight edits mostly repair format/termination; GRPO beats them in 13/20 settings, loses in 1. |
+| [[nesterov-policy-opt]] | arXiv:2612.41057. Ratio-free off-policy RL with lookahead-EMA anchor; no collapse under FP4 async rollouts (single runs). |
 | [[waypoint-opd]] | Waypoint-OPD (arXiv:2610.21601, Alibaba): gates Direct-OPD's endpoint RL shift by cosine agreement of early/late shifts via an intermediate teacher checkpoint; +1.2-2.7 avg over Direct-OPD on Qwen3-8B/14B/30B-A3B math+code, 14B/30B students exceed the 4B teacher. Single-run, AIME24 selection leakage.
 | [[logra]] | LoGRA (arXiv:2610.06647, NVIDIA): random-projection low-rank gradient sketches + predicted-KL step control for RLVR; -21.8%/-45.7% memory at 1.5B/7B with accuracy parity, 27B RL on one 8xH100 node. Refreshing projections gives no benefit; LoRA matches accuracy.
 | [[eggroll]] | Oxford/MILA/NVIDIA Evolution Strategies at hyperscale: low-rank LoRA-style perturbations + counter-based PRNG → ~100× ES throughput. Beats GRPO on 14B RWKV-7 reasoning where GRPO is infeasible (Adam state). Pure-int8 RNN pretraining at population 2^20. |
@@ -140,6 +144,7 @@ Catalog of all pages in this wiki. Updated on every ingest.
 | [[resolution-hypothesis]] | arXiv:2611.23068. 1,030-run audit: agent-evolution stalls on noisy selection (~48.6% pairwise), not proposals; reported margins within run noise. |
 | [[co-cheating-crossfit]] | Co-cheating (shared wrong answers rewarded as agreement) in self-evolving search agents; CrossFit's source-level fold cross-fitting halves false agreement, +8-9 pts on Qwen3.5-4B/9B (arXiv:2609.39102). |
 |---|---|
+| [[rsibench]] | arXiv:2612.41450. Recursive harness-revision benchmark; held-out lift +0.55 to +8.33 pp across 7 models, single searches. |
 | [[self-evolving-agent-harness]] | Harness RSI (arXiv:2610.18813): taxonomy of harness self-evolution (interpreted-state vs executable: component/repository/plugin) plus stability and fresh-validation admission bounds; critiques held-out-split reuse. No new experiments; secondhand SpreadsheetBench/EIP numbers.
 | [[huxley-godel-machine]] | KAUST/Schmidhuber HGM: tree-search self-improving coding agent that scores parents by *clade* (descendant-aggregated) success rate (CMP) instead of own benchmark score. Approximates Gödel Machine under stated assumptions. SWE-bench Verified 61.4%, top-10. |
 | [[skillopt]] | Microsoft Research (arXiv:2605.23904, May 2026). First systematic text-space optimizer for agent skills: a separate optimizer model proposes bounded add/delete/replace edits to a skill document, accepted only on strict validation improvement. Best-or-tied on all 52 (model × benchmark × harness) cells; +24.8 pp GPT-5.5 in Codex; skills transfer across models and harnesses. Zero deployment overhead. |

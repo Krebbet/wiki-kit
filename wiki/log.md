@@ -402,3 +402,9 @@ Autonomous weekly sweep (week of 2026-12-12). Sources: HF daily_papers API (12-0
 Autonomous weekly sweep (week of 2026-12-19). Sources: HF daily_papers API (12-14..12-18; 12-12 empty, truncated pages), alphaXiv, Latent Space RSS (newest post only), Thinking Machines (no new post since 11-13), Anthropic research/institute, arXiv. Reddit (old.reddit.com refused), X, Discord, podcasts not fetchable.
 
 **Captured and ingested (marker, audit clean, 5/5 summaries validated):** [[artrl]] (2612.21970), [[reinforce-k]] (2612.27713), [[flex-failure-logit-extrapolation]] (2612.21487), [[recurva-nested-loop-rsi]] (2612.29132), [[sens-needs-driven-synthesis]] (2612.20551). Opened [[conflicts/reinforce-k-vs-reverse-kl-score-centering]]; added Position F to [[conflicts/sparse-policy-selection-vs-gradient-cancellation]]. 10 watchlist additions. Added The Anthropic Institute to reference-sources (probation).
+
+## [2026-12-26] weekly-brief | 5 captured, 10 watchlisted
+
+Autonomous weekly sweep (week of 2026-12-26). Sources: HF daily_papers API (12-21..12-25; 12-19/20/26 empty), HF weekly W52 (truncated), alphaXiv, Latent Space RSS (partial), Thinking Machines, Anthropic research/institute, arXiv. Reddit, X, Discord, podcasts, awesome-lists not checked.
+
+**Captured and ingested (pymupdf, audit clean, 5/5 summaries validated):** [[nesterov-policy-opt]] (2612.41057), [[wsp-vs-grpo]] (2612.25872), [[rsibench]] (2612.41450), [[polyphase-looped-lm]] (2612.39608), [[reward-seeking-mitigation]] (Thinking Machines blog). Notes added to [[conflicts/looped-parameter-sharing-benefit]] and [[conflicts/reinforce-k-vs-reverse-kl-score-centering]].

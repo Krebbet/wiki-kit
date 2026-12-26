@@ -28,3 +28,6 @@ Run SC + reverse-KL and REINFORCE-K on the same async harness (same staleness, s
 
 - [[regularized-score-centering]], [[reinforce-k]], [[llamarl]], [[magistral]]
 - [[conflicts/sparse-policy-selection-vs-gradient-cancellation]] — adjacent RLVR-mechanism debate.
+
+## Update 2026-12-26
+[[nesterov-policy-opt]] (arXiv:2612.41057) offers a third route (lookahead-EMA anchor, no importance ratios). Its baselines include SC and TIS-SC but neither reverse-KL method, so it does not discriminate between Positions A and B.

@@ -41,3 +41,4 @@ Weight-Space Programming (Takehi, Teoh, Zhang, Khattab; MIT CSAIL, blog post 202
 - [[program-as-weights]]
 - [[evolution-fine-tuning]]
 - [[evolutionary-search-eval-rigor]]
+- [[wsp-vs-grpo]] - matched GRPO comparison (2026-12): WSP gains are mostly format and termination repair.

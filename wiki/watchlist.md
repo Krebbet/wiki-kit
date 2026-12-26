@@ -1,6 +1,6 @@
 ---
 setup_approved: true
-last_reviewed: 2026-12-19
+last_reviewed: 2026-12-26
 ---
 
 # Watchlist — Identified But Not Captured
@@ -561,3 +561,31 @@ Papers and projects referenced in radar-2026-04 summaries that *would* deserve t
 
 - **NexTron (https://arxiv.org/abs/2612.20313)** — GPU-agnostic training engine keeping model states in host RAM; HF 108; read from HF summary only. *(weekly-brief 2026-12-19.)*
 - **Inkling Interaction (Thinking Machines)** — 410B total / 11.6B active duplex interaction model, free US preview, closed API; AINews 12-19 only, URL unverified. *(weekly-brief 2026-12-19.)*
+
+## Architectures & sequence models (continued — weekly-brief 2026-12-26)
+
+- **OmegaLoop (https://arxiv.org/abs/2612.35519)** — Cross-loop residuals plus stochastic loop training, reused for speculative decoding; 4.8B / 0.46B-active MoE; no code listed; HF 14. *(weekly-brief 2026-12-26; abstract only.)*
+- **ReSink (https://arxiv.org/abs/2612.32186)** — Resets linear state for the boundary token only, stopping repetition loops after KV eviction in hybrid models; <0.7% latency overhead, loop-free to 1M tokens; no code listed; HF 75. *(weekly-brief 2026-12-26; abstract only.)*
+
+## Computer vision / 3D (continued — weekly-brief 2026-12-26)
+
+- **ConvNets Beat Transformers in Looped Vision Models (https://arxiv.org/abs/2612.37755)** — Parameter-matched looped ConvNeXt V2 81.53% ImageNet top-1 vs 79.50% looped ViT at ~10 GFLOPs; project page only. *(weekly-brief 2026-12-26; abstract only.)*
+
+## Self-improving agents (continued — weekly-brief 2026-12-26)
+
+- **Self-Managing Agent Teams (https://arxiv.org/abs/2612.34628)** — Every member can add/remove agents and curate shared context; +8.9 points over 32-agent teams at 43% lower cost on ProgramBench; no code listed; HF 203. *(weekly-brief 2026-12-26; abstract only.)*
+- **Recursive Task Evolution (https://arxiv.org/abs/2612.10994)** — New terminal tasks built from the learner's failures; Qwen3.5-27B Terminal-Bench 2.1 pass@1 42.70% to 62.64% (SFT); code; HF 62. *(weekly-brief 2026-12-26; abstract only.)*
+- **Learning What to Remember (MemoraX W1) (https://arxiv.org/abs/2612.37536)** — 9B memory writers (SFT + two RL phases); 52.1% fewer memory tokens for 3.13 points lower offline QA; no code listed; HF 213. *(weekly-brief 2026-12-26; abstract only.)*
+
+## RL / post-training (continued — weekly-brief 2026-12-26)
+
+- **INTELLECT-4 (https://arxiv.org/abs/2612.35428)** — 284B MoE, 1,130 async RL steps inside a recursive-LM harness; beats DeepSeek-V4-Flash-0731 on 13/14 suites; weights and stack released; HF 37. *(weekly-brief 2026-12-26; abstract only.)*
+- **EpiC: What Drives On-Policy Self-Distillation? (https://arxiv.org/abs/2612.40749)** — Teacher-student reflection gap predicts OPSD gains; distills a deliberative-vs-direct contrast, better than OPSD across 14 configurations; no code listed. *(weekly-brief 2026-12-26; abstract only.)*
+
+## Benchmarks & evaluation (continued — weekly-brief 2026-12-26)
+
+- **End-to-End Scaling Ladders via Item-Response Scaling Laws (https://arxiv.org/abs/2612.36051)** — Latent capability log-linear in compute; SFT+GRPO acts as a 1.84x compute multiplier over SFT; no code. *(weekly-brief 2026-12-26; abstract only.)*
+
+## Infrastructure (continued — weekly-brief 2026-12-26)
+
+- **Nested-MoE (https://arxiv.org/abs/2612.37744)** — Nested intact-expert sub-models from one MoE; Qwen3.5-35B-A3B at half capacity keeps 97.1% accuracy with 45.9% less weight memory; code and models; HF 44. *(weekly-brief 2026-12-26; abstract only.)*

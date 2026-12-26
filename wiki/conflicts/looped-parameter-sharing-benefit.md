@@ -31,3 +31,6 @@ A dense looped design must beat an unshared model at matched training FLOPs, wit
 - [[looptitan]]
 - [[loopback-transformer]]
 - [[hyperloop-transformers]]
+
+## Update 2026-12-26
+[[polyphase-looped-lm]] (arXiv:2612.39608) reports a 12-block Transformer at val loss 2.6775 vs Parcae 2.6150 (370M). Parcae runs 40 layer applications to the Transformer's 12, so this is not a matched-compute control and does not move the resolution rule. Its finding that Parcae at 11 rounds (2.6186) is no better than at 8 shows extra compute via extra rounds alone saturates there.

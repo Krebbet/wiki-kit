@@ -38,3 +38,4 @@ Proofs are in the paper (convergence in Appendix A). No code. Incident claims re
 - [[rlvr-incentivizes-reasoning]] - incentive theorems analogous in form to its GRPO result.
 - [[spurious-rewards-rlvr]] - reward-correctness assumptions in GRPO.
 - [[polar-rl-harness]] - async agentic RL with monitors and graders.
+- [[reward-seeking-mitigation]] - production detected-violation penalty; no obfuscation observed so far (self-reported, not a refutation).
