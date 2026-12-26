@@ -57,3 +57,8 @@ See individual paper pages.
 ## Update 2026-12-04: label-free N=1 beyond math
 
 [[../teacher-student-rl/abstention-opsd]] (arXiv:2611.36016) adds a non-RL, label-free N=1 data point outside math: 10 steps of reverse-KL self-distillation on one unanswerable arithmetic prompt (prompted frozen self as teacher, no verifier or labels) lifts Qwen3-4B/8B calibrated abstention to 86.6 / 87.4 overall, transferring to history and GPQA. Caveats: +0.6 over an oracle-filtered unanswerable-only regime, no seed variance, 1.7B regresses, and the update is near rank-1 (erank about 1.5), consistent with the latent-capability-surfaced-by-one-example thesis. Partially answers the open question on non-verifiable concepts above, for a behavior with a checkable target rather than style or tone. Soft tension with [[../rlvr-mechanics/wrong-votes-right-gradients]] ("N=1 needs gold labels") is noted on the new page.
+
+## Update 2026-12-25 (weekly-brief)
+
+- [[label-to-identify-majority-lock-in]] (2612.37014): when the majority answer is systematically wrong, one label used to *select a procedure* fixes the whole task family (14/14 cells); the same label as one-problem RLVR or training example mostly does not. Short checkable answers only; effectively verifier selection.
+- [[../weekly-briefs/2026-12-25]] — brought in by the 2026-12-25 weekly sweep

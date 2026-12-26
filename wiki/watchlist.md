@@ -119,6 +119,12 @@ Persistent radar for this wiki. Populated by `/weekly-brief` (up to 10 entries p
 - Direction-Stratified Distillation (arXiv:2612.26111) — stratifies token selection by correction direction; code released (baidu-frontier-research/DSD)
 - Merge Once, Then Distill (arXiv:2612.28478) — multi-teacher OPD: merged init beats trained baselines early, then student-exceeds-teacher imitation problem
 - MinCPSD (arXiv:2612.17933) — black-box teacher locates first wrong step for contrastive on-policy self-distillation; code released
+- On-policy distillation theory (arXiv:2612.33415) — KL proximal update can raise Pass@1, lower Pass@k
+- Judging the Thinking Pattern (arXiv:2612.35406) — base-model judge trains the self-teacher
+- Self-distillation initialization (arXiv:2612.31820) — stronger starts need not distill better; code released
+- SelfSCRIBE (arXiv:2612.34439) — verified teacher rollouts; LiveCodeBench 55.0 vs 51.5 SDPO
+- COGENT (arXiv:2612.30374) — learned privileged-hint generator for OPSD
+- MOPD-Bench (arXiv:2612.36522) — multi-teacher OPD degrades multi-turn agentic performance; code
 
 ## Process reward models
 
@@ -231,6 +237,8 @@ Persistent radar for this wiki. Populated by `/weekly-brief` (up to 10 entries p
 - Optimizer State as Implicit Protection Against Forgetting (2612.16785) — optimizer-side forgetting mechanism
 - Stale Momentum in Muon at Data Switches (2612.10927) — avoidable forgetting from stale momentum
 - Coupled Weight Decay Inflates Forgetting (arXiv:2612.24452) — Adam vs AdamW coupling shifts measured forgetting 4–16 pts; optimizer-confound caution
+- Catalyzed Finetuning (arXiv:2612.34081) — simulated-pretrained update transplant aids continual learning
+- Optimizer choice in continual learning (arXiv:2612.38495) — Muon retains more, adapts less
 
 ## RL optimizer miscellany
 
@@ -264,6 +272,8 @@ Persistent radar for this wiki. Populated by `/weekly-brief` (up to 10 entries p
 - Structure Over Scale (arXiv:2611.27148) — cold-start GRPO collapses at high LoRA rank; code
 - Where Does the Entropy Go? (arXiv:2612.19194) — exact entropy-change split into within-state and state-selection terms over 8 recipes
 - FORGE (arXiv:2612.27975) — policy turns its own failed prefixes into subquestions to recover signal on all-incorrect GRPO groups
+- Diversity-preserving RLVR via information projection (arXiv:2612.38168) — better large-budget Pass@k
+- CIPS prefix-score baseline (arXiv:2612.36549) — matches Dr. GRPO, ~25% less training time
 
 ## Process reward models (cont.)
 
@@ -298,6 +308,7 @@ Persistent radar for this wiki. Populated by `/weekly-brief` (up to 10 entries p
 
 ## Related
 
+- [[weekly-briefs/2026-12-25]] — most recent weekly sweep (5 captures: EpiC OPSD, one-label majority lock-in, storage-precision forgetting, isothermal policy gradients, sparse OPD gradients; 10 watchlist additions)
 - [[weekly-briefs/2026-12-04]] — most recent weekly sweep (5 captures: AbstentionOPSD, thinking-switches TRA, endogenous forgetting, OPSE, PSPO; 10 watchlist additions)
 - [[weekly-briefs/2026-11-27]] — most recent weekly sweep (5 captures: rollout-replay recovery, corrupted-SFT recovery, retention-tuned SFT, VOPD, weight-space task vectors; 10 watchlist additions)
 

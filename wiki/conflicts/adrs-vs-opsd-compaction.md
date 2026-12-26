@@ -52,3 +52,8 @@ Surfaced via the 2026-08-21 weekly sweep. ADRS (arXiv:2608.03223) §5.6, Conflic
 
 - [[../research/teacher-student-rl/safer-saturation-aware-self-distillation]] (2612.23791) — partly supports both: restating positions behave like compaction (near-zero outcome change, Position A), but unsolved groups with a diffuse teacher give +13.9 pt, a real corrective regime (Position B). No ruling.
 - [[../weekly-briefs/2026-12-18]] — extended by the 2026-12-18 weekly sweep
+
+## Update 2026-12-25 (weekly-brief)
+
+- [[../research/teacher-student-rl/epistemic-contrast-opsd]] (2612.40749) — capability-gain side, weakly: contrast self-distillation (no solutions) puts T→NT students 2.7–5.3 pts above the same model's native thinking, so a single self-teacher is not the ceiling. Against that reading for plain privileged OPSD: it falls below base in 11/14 configurations, T→T gains are small (competition-math CIs span zero on Qwen3-4B/8B), and much of the non-thinking gain looks like think-mode recovery. Not an RLVR-compaction setting. No ruling.
+- [[../weekly-briefs/2026-12-25]] — extended by the 2026-12-25 weekly sweep

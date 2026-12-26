@@ -199,3 +199,9 @@ The theme's load-bearing contribution to the skeleton: **the student's condition
 - [[safer-saturation-aware-self-distillation]] (2612.23791): SDPO-style self-distillation saturates its own supervision; most dense budget lands on inert student-restating positions. Mass-preserving reallocation fixes this at 1.7B–8B.
 - [[scout-opd-student-capability]] (2612.21617): sparse (~0.004% of tokens), continuation-estimated, outcome-corrected end of the OPD lineage beside GC-OPD, OPDVR and TGOPD.
 - [[../../weekly-briefs/2026-12-18]] — brought in by the 2026-12-18 weekly sweep
+
+## Update 2026-12-25 (weekly-brief)
+
+- [[epistemic-contrast-opsd]] (2612.40749): pre-training reflection-marker gap predicts OPSD outcomes; solution content is not the driver; EpiC distils a deliberative-vs-direct contrast with no labels. Correlational law; much of the gain looks like think-mode recovery.
+- [[sparse-opd-gradient-analysis]] (2612.40441): top 5% of tokens by gradient norm carry >90% of the net full-OPD gradient; NormProxy $|A_t|(1-p_S)$ picks them without backprop. No seeds; one pair per task.
+- [[../weekly-briefs/2026-12-25]] — brought in by the 2026-12-25 weekly sweep

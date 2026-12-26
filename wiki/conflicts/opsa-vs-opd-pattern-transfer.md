@@ -121,3 +121,9 @@ Two soft datapoints, neither settling the dispute:
 - [[../research/teacher-student-rl/safer-saturation-aware-self-distillation]] (2612.23791) — leans Position B indirectly: student-restating collapsed positions (94.1% of support) give +0.1 pt, teacher-overruling positions (3.2%) give +6.1 pt. Self-teacher with forced-continuation probe, not cross-model. No ruling.
 - [[../research/teacher-student-rl/scout-opd-student-capability]] (2612.21617) — Top-1 vs Top-2 teacher ordering is nearly uninformative at high-entropy low-KL prefixes (16.8% vs 16.6% wins, 66.6% ties at 1.7B), mild tension with B; method still tilts the teacher prior and has no teacher-free ablation. No ruling.
 - [[../weekly-briefs/2026-12-18]] — extended by the 2026-12-18 weekly sweep
+
+## Update 2026-12-25 (weekly-brief)
+
+- [[../research/teacher-student-rl/epistemic-contrast-opsd]] (2612.40749) — Position A flavour on content: unrelated text beats full reference solutions as privileged context. The teacher signal is still a frozen model under a context, so teacher-free supervision is not tested.
+- [[../research/teacher-student-rl/sparse-opd-gradient-analysis]] (2612.40441) — adjudicates neither. The logit-gradient norm $\propto |A_t|(1-p_S)$ makes OPSA's inert high-log-prob tokens expected mechanically; $1-p_S$ alone is a usable selector but trails the product with the teacher gap $|A_t|$. Selector gains lie along the full-OPD update direction. No teacher-free or cross-origin arm.
+- [[../weekly-briefs/2026-12-25]] — extended by the 2026-12-25 weekly sweep

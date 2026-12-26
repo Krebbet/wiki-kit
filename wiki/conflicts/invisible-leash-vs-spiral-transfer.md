@@ -117,3 +117,8 @@ Conflict between captured wiki pages (no single raw doc — this is a cross-sour
 
 - [[../research/rlvr-mechanics/grpo-sharpens-or-expands-exact-baselines]] (2612.19439) — one recipe reproduces both positions on Qwen3-0.6B/Countdown: answer-only collapses (base ahead from k=18, Position A), reasoning prompt expands to k=1024 (counts against A), though most of that gain is within the base's reach at n=2048 and a target-blind sampler overtakes both from k=512. Sub-billion, single task. No ruling.
 - [[../weekly-briefs/2026-12-18]] — extended by the 2026-12-18 weekly sweep
+
+## Update 2026-12-25 (weekly-brief)
+
+- [[../research/single-sample-rl-finetuning/label-to-identify-majority-lock-in]] (2612.37014) — supports Position A narrowly: under a vote or label reward, a rollout group that never samples the truth cannot raise its logit (Theorem 7c). Does not test game self-play or support extension over training. No ruling.
+- [[../weekly-briefs/2026-12-25]] — extended by the 2026-12-25 weekly sweep

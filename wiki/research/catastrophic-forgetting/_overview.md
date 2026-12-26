@@ -95,3 +95,9 @@ Theme synthesised 2026-05-16 from the existing EWC seed plus 6 papers captured i
 
 - [[tangent-geometry-fine-tuning-forgetting]] (2612.28623): prospective per-capability forgetting predictor (cross-task tangent-kernel transport score) and output-space top-eigenspace anchor; valid only for short LoRA/SFT adaptations.
 - [[../../weekly-briefs/2026-12-18]] — brought in by the 2026-12-18 weekly sweep
+
+## Update 2026-12-25 (weekly-brief)
+
+- [[storage-precision-forgetting]] (2612.39602): bf16 vs float32 weight/optimizer storage shifts forgetting by up to 16 points at matched hyperparameters. Methodological confound for cross-paper forgetting comparisons.
+- [[../rl-optimizers/isothermal-policy-gradients]] (2612.34288): replay-free layer-wise projection of GRPO updates orthogonal to the entropy gradient; single seed, fails at high LR.
+- [[../weekly-briefs/2026-12-25]] — brought in by the 2026-12-25 weekly sweep

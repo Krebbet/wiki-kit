@@ -56,3 +56,8 @@ Surfaced via the 2026-10-02 weekly sweep: arXiv:2609.35259 abstract, `raw/resear
 
 - [[../research/catastrophic-forgetting/tangent-geometry-fine-tuning-forgetting]] (2612.28623) — Position B flavour: the forgetting score depends on incoming gradient and old-task Jacobian, not on on-policy-ness. No on/off-policy comparison and no RL, so it cannot adjudicate.
 - [[../weekly-briefs/2026-12-18]] — extended by the 2026-12-18 weekly sweep
+
+## Update 2026-12-25 (weekly-brief)
+
+- [[../research/catastrophic-forgetting/storage-precision-forgetting]] (2612.39602) — Position B flavour, plus a second confound: at matched LR/batch/precision, SDFT (on-policy) and SFT differ little where SFT loses under 5 points, and storage precision can move forgetting more than the method does (~11.8 vs <0.4 pts, Science Q&A). Some higher-loss settings (mainly Countdown) still show an SDFT advantage. No RL, one model. Any resolving comparison must now also fix storage precision. **Stays open.**
+- [[../weekly-briefs/2026-12-25]] — extended by the 2026-12-25 weekly sweep

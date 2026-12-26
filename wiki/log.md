@@ -1119,3 +1119,7 @@ Autonomous sweep. 5 captures from `raw/research/weekly-2026-12-11/`: `self-play/
 ## [2026-12-18] weekly-brief | 2026-12-18 sweep
 
 Autonomous sweep. 5 captures from `raw/research/weekly-2026-12-18/` (pymupdf, text only; 10 missing figure refs): `curriculum-and-decomposition/matched-outcome-paradox-credit-assignment`, `teacher-student-rl/safer-saturation-aware-self-distillation`, `rlvr-mechanics/grpo-sharpens-or-expands-exact-baselines`, `teacher-student-rl/scout-opd-student-capability`, `catastrophic-forgetting/tangent-geometry-fine-tuning-forgetting`. Scan: arXiv pastweek cs.LG/CL/AI (~3,000 titles → 267 keyword hits → ~37 abstracts). 10 watchlist additions; 5 conflicts extended (no rulings).
+
+## [2026-12-25] weekly-brief | 2026-12-25 sweep
+
+Autonomous sweep. 5 captures from `raw/research/weekly-2026-12-25/`: `teacher-student-rl/epistemic-contrast-opsd` (2612.40749), `single-sample-rl-finetuning/label-to-identify-majority-lock-in` (2612.37014), `catastrophic-forgetting/storage-precision-forgetting` (2612.39602), `rl-optimizers/isothermal-policy-gradients` (2612.34288), `teacher-student-rl/sparse-opd-gradient-analysis` (2612.40441). The 2612.40441 HTML capture was truncated; a `pdftotext` of the PDF was added alongside it. Four open conflicts extended (adrs-vs-opsd-compaction, opsa-vs-opd-pattern-transfer, on-policy-forgetting-vs-lr-confound, invisible-leash-vs-spiral-transfer); no rulings, no new conflict files.

@@ -119,3 +119,8 @@ The lineage of policy-optimisation algorithms used to post-train LLMs. This them
 - [[../teacher-student-rl/_overview]] — teacher-optimisation uses GRPO/RLOO-family inner loops
 - [[../teacher-student-rl/rlt-followups-2026]] — GSPO, DAPO commercial adoption at Qwen3/MiMo/GLM-5
 - [[../synthesis/proposed-method]] — project roadmap uses GRPO as host loop; selection among GRPO/DAPO/Dr. GRPO/GSPO is an open choice
+
+## Update 2026-12-25 (weekly-brief)
+
+- [[isothermal-policy-gradients]] (2612.34288): an update-geometry modification of GRPO (not a reward or baseline change) that removes the entropy-gradient component per layer to limit cross-task sharpening. Single seed; Section 5.4 prose overstates Table 2.
+- [[../weekly-briefs/2026-12-25]] — brought in by the 2026-12-25 weekly sweep
