@@ -322,3 +322,13 @@ Only 1 of 5 was a real broken link (an aspirational page that didn't exist). Net
 **Implication:** weekly-brief step 4 should use `https://arxiv.org/pdf/<id>` or fall back to `tools.capture_url` on `arxiv.org/html/<id>v1`; `audit_captures` should flag abstract-only captures as thin; export `PATH=$HOME/.local/bin:$PATH`.
 
 **Status:** open
+
+### 2026-12-25 — capture_pdf (pymupdf) can stall on a single PDF; HTML fallback can truncate
+
+**Scope:** kit
+
+**Observation:** `capture_pdf --engine pymupdf` on `arxiv.org/pdf/2612.40441` did not finish in 180 s or 540 s. The `arxiv.org/html/<id>v1` fallback cut off in Section 6 with equations stripped, and `audit_captures` did not flag it. `pdftotext -layout` recovered the full text.
+
+**Implication:** `capture_pdf` should time out and fall back to `pdftotext`; `audit_captures` should flag captures with no conclusion or references.
+
+**Status:** open
